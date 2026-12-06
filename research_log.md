@@ -688,3 +688,438 @@ Retain DINOv2 visual features, then investigate how semantic text/morphology inf
 Provenance verification before this edit: 144 numeric/identity/hash checks passed. Supplied values agree with repository outputs at their stated rounded precision; no numerical discrepancy was found. Checks covered V1–V5 and individual V2 fields, previous-60 metrics/paired counts and retention, blocked-120 validity/failure word counts, exploratory-115 metrics/recalls/confusion trends, 14-cue counts, 28D metrics/sparsity, information-loss families/features, pairwise source-sample disjointness, frozen prompt/validator/helper hashes, and chained audit input hashes. Actual result files and static scripts were inspected; no experiment was rerun to obtain these results. Historical error-analysis source hashes are snapshots at the time of that analysis, including its earlier research-log version; they do not assert that this subsequently appended log is unchanged.
 
 Existing result directories retain the detailed manifests, summaries, descriptions, error analysis, and audits referenced above. Future checkpoint inclusion should be limited to the four V2–V5 prompts, seven completed generation/encoding scripts, three morphology-analysis scripts, relevant source-side JSON/JSONL/CSV results in the seven semantic-morphology result directories, and this log. Generated `.pt` embeddings/model artifacts and any PD data/results must remain outside that checkpoint. This pass performs no staging, commit, or push.
+
+
+## 2026-12-01 — Expanded Ontology v1: source-side development representation feasibility and ablations
+
+Experiment identity: `pv_v2_expanded_morphology_geometry_ontology_v1`. This is an exploratory source-side, development-set representation feasibility / ablation study, not confirmation. The previous checkpoint above is preserved as the historical state before this experiment.
+
+### Motivation and hypothesis
+
+The initial 14-cue/28D canonical representation did not match V2 natural-text overall_summary→SigLIP on the original development sample (accuracy 0.4000 versus 0.5667). The information-loss audit found geometry/distribution information in 27/30 descriptions, spatial/location information in 25/30, count/density in 24/30, size in 17/30, additional texture in 17/30 and organization in 8/30. Those overlapping text inventories motivated this frozen expansion; they did not establish feature utility.
+
+Hypothesis: **An expanded morphology+geometry ontology may preserve information already present in V2 descriptions that was discarded by the initial pathology-focused ontology.**
+
+Only the canonical semantic ontology / representation changed. The original 30 V2 images, existing V2 generated text/GPT outputs, labels, source split and LOO prototype protocol remained fixed. No OpenAI/VLM inference, SigLIP inference, text regeneration, classifier training, threshold fitting, confirmation-set access or PlantDoc access occurred. This concerns the future teacher's semantic branch; canonical vectors are not intended to replace DINOv2 or become the final standalone classifier.
+
+### Inputs, validation and reproducibility
+
+The script opens only the existing development descriptions, coverage audit, canonical diagnostic, information-loss audit and stored V2 field diagnostics. All 30 original neutral IDs (`pv_desc_001`–`pv_desc_030`) match across the three audits and descriptions, labels agree, six classes each contain five images, and 30 source-image identities are unique. The coverage→V2, canonical→coverage and information-loss input hash chains match. No image file is opened. The V2 experiment ID and all completed/parse-valid/validation-pass flags and six text fields are checked. The existing V2 field result supplies the summary→SigLIP reference without opening embeddings or running an encoder.
+
+Extraction receives only the six text fields. Labels enter only validation, aggregation and prototype diagnostics. The script reproduces all 420 historical 14-cue states with **zero disagreements**, and reproduces the old 28D metrics, confusion matrix, all predictions and all six prototype scores per image exactly. The 13 identically named old cues retain their assignments unchanged. Historical files are not rewritten.
+
+Run: `python3 -B scripts/analyze_expanded_morphology_ontology_v1.py` (standard library only). The JSON records all five input SHA-256 hashes, the experiment script and three reused dependency script hashes, source identities, cue/channel order, rule version, exact regex rules, rejected/negated matches, states, vectors, predictions, all prototype scores, coverage, block sparsity, pair geometry, ablations, profiles and limitations. Rules and masks are defined before extraction/metrics and their serialized freeze hash is printed before execution. No post-result rule tuning was performed.
+
+### Frozen ontology, encoding and extraction policy
+
+The five families and exact 28-cue order are:
+
+- **pathology_appearance (12)**: `small_dark_spots`, `circular_spots`, `dark_borders`, `lighter_gray_centers`, `surrounding_yellowing`, `concentric_ring_pattern`, `large_irregular_blotches`, `water_soaked_appearance`, `yellowish_patches`, `olive_brown_surface_growth`, `mosaic_mottled_green_pattern`, `dark_brown_black_discoloration`.
+
+- **count_size (5)**: `multiple_lesions`, `numerous_lesions`, `small_lesion_size`, `medium_lesion_size`, `mixed_lesion_sizes`.
+
+- **distribution_geometry (4)**: `scattered_distribution`, `clustered_distribution`, `localized_distribution`, `widespread_distribution`.
+
+- **leaf_relative_location (2)**: `margin_associated`, `vein_associated`.
+
+- **organization_texture_deformation (5)**: `coalescing_lesions`, `rough_surface_texture`, `leaf_curling`, `leaf_narrowing`, `other_leaf_deformation`.
+
+Each cue has adjacent supported then uncertain binary channels: supported→[1,0], uncertain→[0,1], not_observed→[0,0]. Thus 28 cues produce exactly 56 dimensions, without weights, a 0.5 uncertainty scalar or learning. The JSON saves the complete channel order. `not_observed` means no positive textual support under the rules, **never biological absence**.
+
+The unchanged historical engine preserves full/partial matches and conservative clause negation for the 13 shared cues. This explicitly retains an inherited semantic exception: partial composite evidence can be uncertain without an explicit hedge (e.g. yellowing without halo geometry). Changing those assignments would confound historical comparability. For expanded cues, explicit positive vocabulary is required, with faint/slight/possible/weak/unclear and related wording treated as uncertain; explicit negation wins. Aggregation is supported > uncertain > not_observed across fields; contradictory or rejected matches remain inspectable.
+
+New rules reuse the information-loss inventory's vocabulary and clause splitting where appropriate, with frozen exclusions. Count requires explicit cardinality/qualitative count wording; a plain plural alone is insufficient. The same explicit high-count vocabulary independently supports both multiple_lesions and numerous_lesions by policy, rather than propagating one cue state into another. Small dark spots can legitimately support both the compound pathology cue and independent small size. Distribution states are not logical opposites. Margins require leaf context and lesion/color association, excluding image edges and deformation-only location; vein association must be explicit. Coalescence requires merging/coalescing plus lesion/spot/blotch context. Roughness is not inferred from wrinkling, lighting or raised texture. No feature encodes image top/center/bottom or image left/right, even though such words can remain in quoted source evidence.
+
+`other_leaf_deformation` requires explicit wrinkling/puckering/shriveling/buckling/twisting. Generic deformation, irregular margins, curling and narrowing alone are excluded to prevent counting curling/narrowing twice. This intentionally differs from historical leaf_deformation: 13 images change from old supported/uncertain to new not_observed. The JSON lists every change separately from replay discrepancies. Consequently this comparison evaluates a revised ontology, **not a pure append-only addition of 14 independent cues**. Ablation E is also not identical to the historical 14-cue reference: it includes dark_brown_black_discoloration and the revised other-deformation cue.
+
+Before experiment metrics, 12 targeted text fixtures checked explicit multiplicity/high count, negative roughness, slight/weak roughness, curling/narrowing exclusion, explicit wrinkling, lesion-context coalescence, rejection of merging color patches, image-edge rejection, leaf-edge support and lack of high-count inference from multiplicity.
+
+Deferred candidates were deliberately excluded before metrics:
+
+| Candidate | Reason |
+|---|---|
+| `uneven_distribution` | Too generic; overlaps several distribution states. |
+| `large_lesion_size` | Redundant with compound large_irregular_blotches in v1. |
+| `upper_leaf_associated` | Orientation/framing shortcut risk; ambiguous leaf-relative meaning. |
+| `central_associated` | Leaf center versus lesion center and framing ambiguity. |
+| `tip_associated` | Deferred to avoid uncertain tip/edge distinctions in this first expansion. |
+| `interveinal_associated` | Deferred pending cleaner distinction from vein association and mottling. |
+| `raised_surface_texture` | Lighting, relief and deformation ambiguity. |
+| `single_large_contiguous_lesion` | Compound/redundant with size, blotch and organization concepts. |
+| `patch_like_discoloration` | Generic and overlaps yellowish patches and discoloration. |
+
+### Coverage and sparsity
+
+Counts are text assignments, not independently verified image annotations. S=supported, U=uncertain, N=not_observed; each row sums to 30.
+
+| Cue | S | U | N | S+U coverage |
+|---|---:|---:|---:|---:|
+| `small_dark_spots` | 6 | 6 | 18 | 40.0% |
+| `circular_spots` | 0 | 0 | 30 | 0.0% |
+| `dark_borders` | 10 | 0 | 20 | 33.3% |
+| `lighter_gray_centers` | 8 | 2 | 20 | 33.3% |
+| `surrounding_yellowing` | 2 | 16 | 12 | 60.0% |
+| `concentric_ring_pattern` | 0 | 3 | 27 | 10.0% |
+| `large_irregular_blotches` | 4 | 4 | 22 | 26.7% |
+| `water_soaked_appearance` | 0 | 0 | 30 | 0.0% |
+| `yellowish_patches` | 5 | 13 | 12 | 60.0% |
+| `olive_brown_surface_growth` | 0 | 0 | 30 | 0.0% |
+| `mosaic_mottled_green_pattern` | 7 | 1 | 22 | 26.7% |
+| `dark_brown_black_discoloration` | 6 | 0 | 24 | 20.0% |
+| `multiple_lesions` | 22 | 0 | 8 | 73.3% |
+| `numerous_lesions` | 13 | 0 | 17 | 43.3% |
+| `small_lesion_size` | 14 | 0 | 16 | 46.7% |
+| `medium_lesion_size` | 7 | 0 | 23 | 23.3% |
+| `mixed_lesion_sizes` | 9 | 0 | 21 | 30.0% |
+| `scattered_distribution` | 19 | 0 | 11 | 63.3% |
+| `clustered_distribution` | 1 | 0 | 29 | 3.3% |
+| `localized_distribution` | 3 | 0 | 27 | 10.0% |
+| `widespread_distribution` | 6 | 0 | 24 | 20.0% |
+| `margin_associated` | 9 | 0 | 21 | 30.0% |
+| `vein_associated` | 3 | 1 | 26 | 13.3% |
+| `coalescing_lesions` | 4 | 0 | 26 | 13.3% |
+| `rough_surface_texture` | 10 | 2 | 18 | 40.0% |
+| `leaf_curling` | 8 | 18 | 4 | 86.7% |
+| `leaf_narrowing` | 8 | 1 | 21 | 30.0% |
+| `other_leaf_deformation` | 3 | 1 | 26 | 13.3% |
+
+| Block | Mean S/image | Mean U/image | Mean total active | Total sample SD | Total min–max |
+|---|---:|---:|---:|---:|---:|
+| pathology_appearance | 1.6000 | 1.5000 | 3.1000 | 1.6263 | 0–7 |
+| count_size | 2.1667 | 0.0000 | 2.1667 | 1.7036 | 0–5 |
+| distribution_geometry | 0.9667 | 0.0000 | 0.9667 | 0.6149 | 0–2 |
+| leaf_relative_location | 0.4000 | 0.0333 | 0.4333 | 0.5040 | 0–1 |
+| organization_texture_deformation | 1.1000 | 0.7333 | 1.8333 | 1.0199 | 0–4 |
+| all_28_cues | 6.2333 | 2.2667 | 8.5000 | 3.7852 | 2–14 |
+
+All SDs use ddof=1; the JSON also saves S and U SD/min/max separately for each block. Overall supported activity is 6.2333 ± 3.2977 (1–13); uncertain activity is 2.2667 ± 1.4368 (0–6). Total activity is 8.5 ± 3.7852 (2–14), compared with 4.6333 active channels/image in the old encoding. Mean active-cue fraction is 30.36% and mean 56-channel occupancy is 15.18%; no image exceeds 50% active cues. This does not suggest near-saturation, but there is no validated excessive-density threshold and overlapping count/size cues can overweight related wording under equal channel weights.
+
+Three cues remain constant zero: circular_spots, water_soaked_appearance, olive_brown_surface_growth; 20 individual channels are constant zero. No complete 56D image vector is zero. All five ablations also contain no zero query vectors, so all cosine diagnostics are defined. Highest semantic activity: pv_desc_009 and pv_desc_022, 14 channels each. Lowest: pv_desc_021, two channels. Zero coverage does not establish image-level absence or cue uselessness.
+
+### Full diagnostic, fixed comparisons and pair geometry
+
+The diagnostic excludes the query from its own class prototype (remaining four raw vectors averaged); other prototypes average five. Cosine is taken against arithmetic-mean prototypes. Exact maximum ties use the first class in sorted historical class order. Full 56D has no exact prediction ties. Matrices below use rows=true and columns=predicted in **BS, EB, LB, LM, SP, MV** order.
+
+| Representation | Accuracy | Macro-F1 | Balanced accuracy |
+|---|---:|---:|---:|
+| Frozen old 14 cues / 28D | 0.400000 | 0.377104 | 0.400000 |
+| Expanded 28 cues / 56D | 0.400000 | 0.373016 | 0.400000 |
+| Existing V2 overall_summary→SigLIP | 0.566667 | 0.554690 | 0.566667 |
+
+Full 56D gets 12/30 correct: unchanged accuracy/balanced accuracy versus old 28D, Macro-F1 lower by 0.004089. It remains five correct images below the natural-summary reference. These are descriptive comparisons on the same development sample, not confirmatory comparisons.
+
+| Class | Old 28D recall | Expanded 56D recall |
+|---|---:|---:|
+| BS | 0.60 | 0.80 |
+| EB | 0.80 | 0.80 |
+| LB | 0.40 | 0.40 |
+| LM | 0.00 | 0.00 |
+| SP | 0.60 | 0.40 |
+| MV | 0.00 | 0.00 |
+
+BS→SP changes 1→0, while SP→BS changes 1→2 (combined pair confusion stays two). EB→LB stays 1→1; LB→EB changes 2→1 (combined three→two). LM→MV changes 4→3, while MV→LM changes 2→3 (combined remains six). LM and MV recall both remain zero despite their predictions redistributing; fewer errors in one direction does not imply better recall for either class.
+
+Unique unordered pairs (no diagonal): same-class n=60, cosine 0.401897 ± 0.255872; different-class n=375, cosine 0.312335 ± 0.211725; gap 0.089562. Sample SD uses ddof=1. Pairs are dependent. The old 28D gap was 0.122624; a cross-space gap difference is not evidence for representation superiority or inferiority.
+
+### Predefined family ablations
+
+All ablations zero channels of the same frozen 56D vectors, preserving original dimensional order, encoding and LOO/tie rules. D keeps all deformation cues active. E retains only the 12 pathology cues and three deformation cues. No ontology, rule, weight or threshold was selected using these results.
+
+| Variant | Accuracy | Macro-F1 | Balanced accuracy | Recalls BS/EB/LB/LM/SP/MV |
+|---|---:|---:|---:|---|
+| full | 0.400000 | 0.373016 | 0.400000 | 0.80/0.80/0.40/0.00/0.40/0.00 |
+| A_remove_count_size | 0.300000 | 0.280828 | 0.300000 | 0.40/0.80/0.40/0.00/0.20/0.00 |
+| B_remove_distribution | 0.433333 | 0.403439 | 0.433333 | 0.80/1.00/0.40/0.00/0.40/0.00 |
+| C_remove_leaf_relative_location | 0.433333 | 0.407191 | 0.433333 | 0.80/0.80/0.40/0.00/0.40/0.20 |
+| D_remove_organization_texture | 0.433333 | 0.415608 | 0.433333 | 0.80/0.80/0.40/0.00/0.40/0.20 |
+| E_pathology_deformation_only | 0.466667 | 0.465559 | 0.466667 | 0.60/0.80/0.60/0.20/0.40/0.20 |
+
+All full/ablation confusion matrices (BS/EB/LB/LM/SP/MV columns):
+
+full:
+
+```text
+BS  4 1 0 0 0 0
+EB  0 4 1 0 0 0
+LB  1 1 2 1 0 0
+LM  1 0 0 0 1 3
+SP  2 0 0 0 2 1
+MV  1 1 0 3 0 0
+```
+
+A_remove_count_size:
+
+```text
+BS  2 0 1 1 1 0
+EB  0 4 1 0 0 0
+LB  1 1 2 0 0 1
+LM  1 0 0 0 1 3
+SP  3 0 1 0 1 0
+MV  1 1 0 3 0 0
+```
+
+B_remove_distribution:
+
+```text
+BS  4 0 1 0 0 0
+EB  0 5 0 0 0 0
+LB  1 1 2 1 0 0
+LM  1 0 1 0 0 3
+SP  2 0 0 0 2 1
+MV  1 1 0 3 0 0
+```
+
+C_remove_leaf_relative_location:
+
+```text
+BS  4 0 1 0 0 0
+EB  0 4 1 0 0 0
+LB  1 1 2 1 0 0
+LM  1 0 0 0 1 3
+SP  2 0 0 0 2 1
+MV  1 1 0 2 0 1
+```
+
+D_remove_organization_texture:
+
+```text
+BS  4 0 0 0 1 0
+EB  0 4 1 0 0 0
+LB  1 1 2 1 0 0
+LM  1 0 0 0 2 2
+SP  2 0 0 0 2 1
+MV  1 0 0 3 0 1
+```
+
+E_pathology_deformation_only:
+
+```text
+BS  3 0 1 0 1 0
+EB  0 4 1 0 0 0
+LB  0 1 3 0 0 1
+LM  1 0 0 1 0 3
+SP  2 0 0 0 2 1
+MV  2 0 0 2 0 1
+```
+
+Removing count/size reduces accuracy to 9/30; removing distribution, leaf location, or organization/texture separately gives 13/30; E gives 14/30. This non-monotonic pattern describes how these masks change prototype geometry on five images/class. It does not establish causal feature importance or justify selecting E as a validated replacement. E's two-correct-image gain over full includes the changed pathology/deformation definitions relative to old 28D. The result does not support a simple claim that adding more geometry consistently improves structure.
+
+### Descriptive class profiles
+
+The JSON retains the 56D per-class mean vector, top supported/uncertain frequencies and strongest expanded-only cues (S+U frequency). Top-five lists include all fifth-place ties; expanded-only excludes renamed other_leaf_deformation. Labels are used only after extraction. The following are examples, not pathology truth:
+
+- BS: multiple and scattered each supported in 5/5; size/mixed-size cues in 4/5; yellowish patches uncertain in 5/5.
+- EB: dark discoloration and multiple each supported in 5/5; scattered, margin association and roughness in 4/5; small-dark-spots uncertain in 3/5.
+- LB: dark borders, lighter centers, multiple and curling each supported in 3/5; surrounding yellowing uncertain in 2/5. Expanded size-range/roughness coverage is 2/5 each.
+- LM: mosaic, multiple and scattered each supported in 3/5; surrounding yellowing uncertain in 4/5; small size, vein association and roughness each represented in 2/5.
+- SP: multiple/scattered each supported in 4/5; numerous/small size in 3/5; yellowish patches uncertain in 4/5.
+- MV: mosaic supported in 3/5; several expanded count/size/scattered/vein/roughness cues represented in 2/5; curling uncertain in 4/5.
+
+### Observation, hypothesis, limitations and next step
+
+**Observation:** expansion captures additional explicit text information but does not improve full LOO accuracy/balanced accuracy over old 28D, slightly reduces Macro-F1 and still fails to recall LM/MV. Several related count/size dimensions activate together. The ablations change source-development geometry in mixed directions. Existing natural-text SigLIP remains descriptively stronger on this sample.
+
+**Hypothesis:** ontology scope alone may not explain the natural-text/canonical gap. Richer language, relations lost by bag-of-cue states, overlapping dimensions, uncertainty encoding or text-observation errors could matter. These mechanisms are not isolated here. Failure of this frozen expansion does not establish that canonical morphology is inherently unsuitable.
+
+**Limitations:** n=30 with five examples/class; repeated development reuse; no independent validation or significance claim; dependent pair geometry; bounded regex/object/negation/hedge scope; incomplete synonym coverage; conservative exclusions; inherited partial-evidence semantics; intentional narrowing of the old deformation definition; cue redundancy and equal channel weighting; descriptions not image-verified; no biological absence inferred from missing text. Family ablations are exploratory diagnostics, not causal tests. No field robustness, domain-gap reduction, fusion quality or distillation benefit is established.
+
+**Consequence:** retain the natural-text SigLIP branch as an important semantic comparator. Further canonical-branch investigation is reasonable only with its limitations explicit and a separately frozen future protocol, rather than selecting cues/masks from these development scores. Eventually compare canonical and natural-text branches and their combination with DINOv2 using source-only method development; multimodal-teacher fusion, distillation into an image-only student and external PlantDoc evaluation remain future work. None is implemented here.
+
+Provenance: `scripts/analyze_expanded_morphology_ontology_v1.py` and `docs/experiment_results/pv_vlm_expanded_ontology_v1/expanded_ontology_v1_diagnostic.json`. Only those two files are created and this log is appended. No staging, commit or push.
+
+
+## 2026-12-01 — First DINOv2 + V2 SigLIP teacher baseline: mandatory coverage preflight
+
+Experiment: `dino_v2_siglip_fusion_teacher_v1`. Status: **blocked_insufficient_v2_semantic_coverage**. No model was trained, no inference/encoding was run, and no API data were generated. This is a preflight result, not a completed fusion experiment or a negative result about semantic complementarity.
+
+### Motivation and question
+
+Standalone semantic diagnostics suggested useful class-related structure in V2 natural text, but those diagnostics are not the thesis endpoint. The actual hypothesis is complementarity with DINOv2 visual information.
+
+> Does frozen V2 SigLIP morphology information improve a matched frozen-DINO visual classifier when fused in a simple multimodal teacher?
+
+The intended change is fusion of V2 overall_summary semantics with DINOv2 CLS visual features. That change has not yet been executed because required semantic data are missing. The planned fixed controls are the established PV source-domain train/validation/test protocol, six-class taxonomy, frozen DINOv2 and SigLIP encoders, seeds `[42,0,1]`, and exclusion of PlantDoc from development. No prompt revision, canonical vector, architecture search, patch attention or distillation is introduced.
+
+### Coverage and admissibility
+
+The preflight reads only the three known V2 text collections: original development, previous 60-image confirmation and the V2-only output of confirmation2. It does not use their diagnostic performance for selection or read V3/V4/V5 descriptions. The original development has 30 valid summaries, the previous confirmation has 60, and confirmation2 has 115 valid plus five invalid summaries. All 210 unique source IDs belong to PV train and use the same frozen V2 prompt hash.
+
+| Split | Established total | Valid V2 overall_summary | Valid coverage | Nonempty raw summaries | Missing valid summaries |
+|---|---:|---:|---:|---:|---:|
+| train | 5692 | 205 | 3.6015% | 210 | 5487 |
+| validation | 1221 | 0 | 0% | 0 | 1221 |
+| test | 1219 | 0 | 0% | 0 | 1219 |
+
+Overall, 205/8132 images have admissible text (2.5209%). There are **7927 missing valid semantic records**: 7922 images without any existing V2 summary plus five existing failed records needing explicit resolution. Those five (`pv_confirm2_018`, `045`, `087`, `094`, `117`) parsed successfully but failed the frozen combined 150-word rule (`over_150_words`). They are not silently admitted, overwritten or treated as absent raw text. There is no validation/test semantic coverage, so neither semantic-only nor fusion training under the required full split is possible. No descriptions from unrelated images are reused and no vectors are fabricated.
+
+### Alignment, overlap and feature provenance
+
+PV-filtered manifest membership is exactly 5692/1221/1219, 8132 unique IDs, six classes. Source image IDs and content SHA-256 groups do not cross splits. All 8132 PV cache metadata IDs match the manifest exactly, with matching splits, canonical labels and numeric class indices. Every semantic source ID maps uniquely to a cached metadata row and matching label; the report preserves original row indices, including offsets in the shared cache. There are no duplicate source IDs across these semantic collections and no conflicting valid summaries.
+
+The existing visual cache is `artifacts/dinov2_raw/cls_features.pt`, expected frozen DINOv2 ViT-B/14 CLS, 768D. It was not recomputed or loaded. The shared CSVs are filtered immediately to PV; no PlantDoc images, labels, feature values or metrics are inspected. Therefore alignment is **metadata-level only**: actual tensor dimensions, finite PV values, tensor-to-metadata content consistency and encoder provenance remain to be verified after coverage is complete. Existing notebook provenance indicates a shared cache; loading it is unnecessary at this failed gate.
+
+The intended semantic encoder is frozen `google/siglip-base-patch16-224`, 768D, using only V2 overall_summary and `scripts/siglip_text_encoding.py`: `lossless_token_chunks_l2_each_equal_mean_final_l2_v1`. No text truncation, GPT regeneration or new SigLIP encoding occurs. Valid text availability is not a claim that all corresponding embeddings are already verified for this training experiment. The report stores V2 input hashes, manifest hash, filtered PV cache-metadata hash, prompt/helper hashes and experiment script hash.
+
+### Planned baselines and protocol — not executed
+
+- Visual-only: frozen DINO CLS 768 → Linear(768,6), with a matched training run unless the historical probe is proven directly comparable.
+- Semantic-only: frozen V2 summary SigLIP 768 → Linear(768,6).
+- Fused teacher: each 768D branch → Linear(768,256) → LayerNorm → GELU; concatenate into 512D → Linear(512,256) → GELU → Dropout → Linear(256,6). Both encoders remain frozen.
+
+Architectures are specifications only, not instantiated/trained models. The focused script implements the coverage gate and deliberately does not contain an untested training path. Even if future coverage passes, it reports training-not-implemented rather than implying a completed run. Optimizer, learning rate, batch size, epochs, early stopping, weight decay, dropout value and initialization are not selected at this blocked gate. No training budget or historical baseline comparability is assumed.
+
+Future matched runs use seeds `[42,0,1]`, select checkpoints solely on PV validation Macro-F1, and evaluate PV test after selection once per model/seed. Report Accuracy, Macro-F1, Balanced Accuracy, per-class recall and confusion matrices, plus mean ± sample SD (ddof=1). Required paired comparisons are fusion−visual and fusion−semantic, with fusion−visual recall deltas and both-correct / DINO-only / fusion-only / both-wrong counts. Three seeds do not establish significance.
+
+### Results and interpretation
+
+Per-seed visual-only, semantic-only and fused metrics, aggregates, per-class recall deltas and complementarity counts are **unavailable (null in summary.json)** because training did not start. Historical LOO diagnostics and old visual results are not substituted for these missing results. No claim can yet be made about source-domain fusion improvement, redundancy, misalignment, field robustness or domain-gap reduction. Existing texts have been used in semantic development, and their small train-only coverage cannot replace full held-out validation/test semantics.
+
+### Next decision
+
+First obtain a separately authorized/budgeted completion of V2 summaries for the 7922 uncovered images, and resolve the five failed records under an explicit unchanged validation protocol. Keep prompt/model and split membership fixed, preserve stable source IDs and hashes, then encode approved summaries with the existing lossless SigLIP helper. No generation is authorized or launched by this preflight. After exact text/vector/CLS alignment and full coverage checks pass, implement and run the matched three-seed teacher baseline. If fusion adds stable complementary source-side signal, the next main step is distillation into an image-only student; otherwise inspect semantic redundancy/alignment before considering architecture changes. PlantDoc remains excluded from this development task.
+
+Provenance: `scripts/train_dino_v2_siglip_fusion_teacher.py` and `docs/experiment_results/dino_v2_siglip_fusion_teacher/summary.json`. Run with `python3 -B scripts/train_dino_v2_siglip_fusion_teacher.py`; Python standard library only at preflight. The earlier expanded-ontology files and prior log text remain unchanged. No staging, commit or push.
+
+
+## 2026-12-01 — Frozen V2 full semantic coverage pipeline: dry-run production gate
+
+Experiment identity: `pv_v2_full_semantic_coverage_v1`. Production generation has **NOT started**. Fusion training has **NOT started**. No new semantic embeddings or model checkpoints were created. This section records preparation and offline validation, not a performance experiment.
+
+### Motivation and selected protocol
+
+The first DINOv2 + V2 semantic teacher preflight was blocked by incomplete semantic coverage: valid V2 summaries existed for only 205/5692 train images and no validation/test images. The main research line requires a matched full-split source-domain fusion comparison before distillation. This preparation adds neither a fusion architecture nor another semantic variant.
+
+The selected prompt remains `data/pv_vlm_description_prompt_structured.txt`, SHA-256 `4a5150a8b66d27b132a0be35816b9fcf15592531fb552538886312fbd770935c`. The selected downstream field is `overall_summary`. This choice follows the strongest existing development semantic representation and the small directional advantage over V1 in the independent 60-image PV source confirmation. No further prompt tuning or V3/V4/V5 comparison is performed.
+
+The exact six-field schema remains color_pattern, lesions_spots, center_border_internal_pattern, distribution, surface_deformation, overall_summary. The implementation imports the existing `parse_and_validate` function unchanged and replays it against every historical raw response. All stored schema, word count, leakage, error and field outcomes reproduce exactly. The combined 150-word rule is unchanged; outputs are never truncated, manually repaired or silently admitted after validation failure. Validator and leakage-dependency script hashes are frozen in the production manifest.
+
+### Recomputed coverage and queue
+
+| Split | Total | Already valid | Generation required | Coverage |
+|---|---:|---:|---:|---:|
+| train | 5692 | 205 | 5487 | 3.6015% |
+| validation | 1221 | 0 | 1221 | 0% |
+| test | 1219 | 0 | 1219 | 0% |
+
+The three V2-only source collections contain 210 unique existing records: original development 30/30 valid, previous source confirmation 60/60 valid, and confirmation2 V2 115/120 valid. The five invalid outputs fail **only** `over_150_words`; none is newly invalidated by a changed validator. Historical model aliases, observed snapshot versions, prompt hashes, source IDs and labels match. All 205 valid historical records are reused by provenance reference and excluded from the queue.
+
+Queue size is **7927**: 7922 missing records and five previous validation failures. Queue ordering is fixed to train, validation, test, then lexical source_image_id within each split. Neutral IDs are sequential `pv_v2_prod_00001`–`pv_v2_prod_07927`. Each entry records source identity, split, hidden class, image path/content SHA-256, DINO metadata row index, previous status and generation reason. Labels, source paths and source IDs remain local metadata; API model content consists only of the frozen prompt, neutral ID and cleaned image bytes. Neutral IDs contain no disease information.
+
+The established split has 8132 unique source IDs and six classes; no source identity or image-content SHA-256 group crosses splits. All 8132 PV image paths exist under the PV processed root. Every PV cache metadata ID, label, numeric class index and split agrees with the manifest. All historical semantic identities map uniquely. No source semantic duplicates or conflicting reuse were allowed. Shared CSVs are filtered immediately to PV before examining their labels/paths; no PlantDoc images, labels, tensors or metrics are used. Actual DINO tensors are not opened: these checks establish metadata alignment, not numerical tensor integrity.
+
+### Model identity gate
+
+Historical configured model: `gpt-4.1-mini`; historical observed version: `gpt-4.1-mini-2025-04-14`. Production requests pin **`gpt-4.1-mini-2025-04-14`** explicitly, retaining temperature=0, store=False and the same strict schema. `OPENAI_MODEL` may name only the historical alias or that exact snapshot; another value is rejected rather than substituted.
+
+The official model page, checked on 2026-12-01, lists the historical snapshot and marks it deprecated: https://developers.openai.com/api/docs/models/gpt-4.1-mini . This is public documentation evidence, **not account-specific access confirmation**. Dry-run compatibility status is `publicly_documented_account_access_unverified`. No authenticated Models API lookup or inference call was made. The local Python environment also lacks the OpenAI SDK; installation from the existing requirements is a later execution prerequisite, not performed here.
+
+Before any production response request, the execution path must retrieve the exact snapshot ID successfully. Every response must then report exactly the historical snapshot; a mismatch halts the job without fallback or retry. If snapshot access cannot be confirmed, large-scale generation must not begin. The dry run does not establish that this account can currently request the model.
+
+### Frozen retry policy and resume design
+
+Maximum total **production** attempts per unresolved image = **3**, excluding its historical development/confirmation attempt. The maximum theoretical production budget is **23781 API response attempts** (7927 × 3); it is an upper bound, not a forecast. Already valid outputs are skipped on every resume, including newly valid production outputs. Only a completed exact-snapshot response failing the unchanged V2 validator permits another attempt. Prompt, schema, model configuration and validator remain identical on retries. Transport errors, incomplete responses and snapshot mismatches stop execution without automatic retry; SDK network retries are disabled.
+
+The script defaults to offline dry run; API client construction occurs only with explicit `--execute`. Manifest and summary writes use fsynced temporary files and atomic replacement. The manifest freezes input hashes, all reused-valid identities, queue, schema, retry rules and model identity; an incompatible rerun fails instead of overwriting it. An exclusive OS file lock on the script inode serializes dry runs and executions; the script must not be replaced while an execution is running.
+
+The future journal target is `docs/experiment_results/pv_v2_full_semantic_coverage/attempts.jsonl`; **it does not exist after this dry run**. Execution would durably reserve each attempt before any request, persist raw response/model identity before validation, then append the exact validation outcome. Every journal append is flushed/fsynced, with parent-directory syncing. On restart, a persisted response can be validated locally without another API call; a completed valid result is skipped and the max-three counter survives restart.
+
+Exactly-once remote delivery cannot be guaranteed across an interrupted network request. Therefore a reserved attempt with no durable response, a transport error, an incomplete response or a returned-model mismatch blocks automatic continuation and requires explicit reconciliation. A torn journal line, protocol mismatch or impossible event sequence also fails closed; no journal tail is silently discarded. This conservative policy prevents accidental duplicate API calls after restart at the cost of manual recovery for ambiguous outcomes. No such production attempts were created in this task.
+
+### Offline verification and status
+
+Twelve focused mocked-client tests passed: valid-result resume skip; identical retry payload; max-three cap across restarts; durable-raw-response recovery without resend; reservation-only interruption; transport failure; model mismatch; incomplete response; exact-snapshot access failure before journal creation; torn journal rejection; protocol/unreserved-event rejection; and model-content exclusion of labels/source metadata. These tests use temporary journals and fake image bytes and make no network calls. Run with `python3 -B -m unittest discover -s tests -p 'test_pv_v2_full_semantic_coverage.py' -v`.
+
+Default dry run: `python3 -B scripts/run_pv_v2_full_semantic_coverage.py`. It prints split coverage, unresolved queue size, invalid count, theoretical attempts, prompt hash, requested/historical model, compatibility status and PV/DINO alignment checks. The two JSON reports contain no fabricated model outputs. No performance or complementarity conclusion is available; no field robustness or domain-gap improvement is claimed.
+
+### Next step
+
+Review the frozen manifest and retry policy, prepare the execution environment, and confirm exact historical snapshot access. If dry-run and account snapshot compatibility are clean, the next authorized task can execute the frozen V2 production coverage run. If the snapshot is unavailable, stop and report the incompatibility rather than switching models. After complete valid semantic coverage, the separate lossless SigLIP encoding and matched teacher training tasks can proceed; neither is implemented by this production preparation.
+
+Files created in this task: `scripts/run_pv_v2_full_semantic_coverage.py`, `tests/test_pv_v2_full_semantic_coverage.py`, `docs/experiment_results/pv_v2_full_semantic_coverage/generation_manifest.json`, `docs/experiment_results/pv_v2_full_semantic_coverage/coverage_summary.json`. This log is appended. Existing ontology and teacher-preflight files remain unchanged. No staging, commit or push.
+
+
+## 2026-12-01 — Single-record live production canary: operational gate blocked
+
+Status: `PRODUCTION_CANARY_BLOCKED`. The first deterministic unresolved manifest entry is `pv_v2_prod_00001`, source `plantvillage_002c0a1bcf210ccae72de5bc218a9c3060e095d4c440ecacef3ac70fb1b53533`, PV train, hidden metadata label `Tomato___Bacterial_spot`. No favorable-image selection was performed. Requested snapshot remains `gpt-4.1-mini-2025-04-14`; the frozen prompt hash, schema, validator, max-three policy and queue were unchanged.
+
+The active process has no nonempty OPENAI_API_KEY and its Python environment lacks the OpenAI SDK. Therefore no authenticated snapshot lookup or response request was possible; model access and returned-version identity remain unverified, rather than rejected or mismatched. Actual attempts used: zero. No reservation, response or validation journal was created. Schema validity, word count, validation outcome and overall_summary are unavailable. Actual live persistence and completed-record resume checks could not be performed and are not represented as passed; no simulated result substitutes for a live response.
+
+The existing default offline dry run passed with unchanged coverage: train 205/5692, validation 0/1221, test 0/1219; total valid 205, unresolved 7927, attempts reserved zero. No ambiguous request exists. Existing fail-closed reservation replay logic remains unchanged, but its live behavior was not tested here. The canary can proceed only after credentials and the existing SDK dependency are available, using this same first unresolved record and a strict one-image execution bound. Technical readiness for the full production run is not established. No second image, full queue, PlantDoc, embeddings, fusion training or scientific assessment was undertaken. Only this short operational log entry was appended; the coverage summary was refreshed by the unchanged dry run. No staging, commit or push.
+
+
+### 2026-12-01 — Single-record canary retry: credential gate still blocked
+
+`PRODUCTION_CANARY_BLOCKED`. OpenAI SDK is now importable, but OPENAI_API_KEY remains absent from the active execution process. No project .env file or key assignment in checked shell startup files was found. The deterministic first unresolved record remains `pv_v2_prod_00001` (train); requested snapshot remains `gpt-4.1-mini-2025-04-14`. No API lookup or response request was issued, and attempts used remain zero. Returned model, schema/word-count validation and overall_summary are unavailable. No attempt journal exists, so actual response persistence and valid-record resume behavior remain unverified. The unchanged dry run passes: valid train 205/5692, validation 0/1221, test 0/1219; total valid 205 and unresolved 7927. Frozen scripts, prompt, schema, validator, retry policy, queue and persistence logic are unchanged. No second image, production run, PlantDoc access, staging, commit or push. This is an operational block, with no scientific conclusion.
+
+
+### Execution-source provenance correction
+
+The frozen manifest runner SHA-256 is historical protocol evidence, not the identity of the current runner after the operational record-limit change. Before a future live model lookup, execution durably writes a content-addressed provenance record containing the dynamically computed current runner SHA-256, historical runner and protocol identities, frozen prompt and validator hashes, model, execution limit, first selected record, and retry policy. Each new attempt reservation embeds and references that record; replay checks its hash. The historical manifest and protocol identity are unchanged. `--max-records` counts visited unresolved records, including an exhausted record, so a limited run may make no generation request and will not advance past that record. No API call was made for this correction; frozen V2 generation semantics, queue membership and ordering are unchanged. The current and historical runners are not claimed to be byte-equivalent.
+
+
+### Replay provenance integrity tightening
+
+Replay now requires a versioned current reservation with both provenance fields and verifies the embedded object, the content-addressed durable provenance file, its hash and equality before accepting it. Unversioned legacy reservations are accepted only by an explicit independently verified event-hash allowlist; it is currently empty because no historical production attempts were recorded. This prevents missing provenance from silently appearing legacy. Retries in one invocation share provenance; a retry after restart may record a new execution identity. No API call was made, and frozen V2 generation semantics were unchanged.
+
+
+### Execution source snapshots
+
+The frozen protocol identity remains the historical manifest protocol hash, and its runner hash remains the historical implementation identity. Each execution separately computes its current runner identity and durably preserves the exact source bytes in a SHA-256-addressed source snapshot before any model-access request. Current-version reservation replay fails closed when required provenance is absent, its durable JSON differs or fails its hash, or the referenced source snapshot is missing or fails its runner hash. Unversioned legacy reservations require explicit verification by event-hash allowlist; they are not inferred from missing fields. A restarted execution may record a new identity and snapshot. No API call was made; frozen V2 generation semantics were unchanged.
+
+
+### Successful one-record live V2 canary
+
+The user reported and the durable production journal replay confirms a successful live canary for `pv_v2_prod_00001`: one reserved attempt, completed response from `gpt-4.1-mini-2025-04-14`, validation passed, 118 total words, and no detected leakage. Train valid coverage increased from 205 to 206 and unresolved queue count decreased from 7927 to 7926; the one-record limit did not advance to a second record. Execution provenance and source snapshot are recorded and replay verification passed. This is an operational check, not a semantic quality or scientific performance result. Pillow is already declared as `Pillow==11.1.0` in requirements.txt; the active environment reports 13.0.0. Frozen generation decisions are unchanged.
+
+
+### Live coverage reporting and runtime provenance
+
+Coverage reporting now distinguishes a journal with live production events from a dry run and records when a completed response reported the exact requested snapshot; this historical observation does not assert current account access. New execution provenance records Python, OpenAI SDK and Pillow versions without changing frozen generation semantics. Historical provenance remains valid. Pillow remains pinned as `Pillow==11.1.0` in requirements.txt. The existing canary journal was replayed and the coverage summary refreshed offline; no API calls or new production attempts were made.
+
+
+### Interrupted frozen V2 production — read-only reconciliation
+
+The complete production journal replayed successfully, including reservation provenance and source-snapshot checks. Journal SHA-256: `5678d6edce98d895dc0906ed48805599642f0bd9ca0cc1c806f6aa6f6771595e`. Current valid coverage is train 699/5692 (205 historical + 494 production), validation 0/1221, test 0/1219; 7433 of 7927 queued records remain unresolved. There are 522 reservations, 521 completed responses, 494 passing validations, 27 validation failures (26 `over_150_words`, one `explicit_diagnosis_language`), 25 retry reservations, one transport error, zero incomplete responses and zero model mismatches. Every recorded response used `gpt-4.1-mini-2025-04-14`. No persisted response awaits validation.
+
+Blocked `plantvillage_16ad05516fb96d1e45b94e6e64c245bb908bbb037339def3e333ab57a39d99d9` (`pv_v2_prod_00497`) has attempt 1 reserved then `APIConnectionError` with null HTTP status; no response or validation event and no server response ID are recorded. Its local request payload SHA-256 is `76bdd00414b7472e4b56212bc5f396d85ba730a5e6de76414d995b400788e94f`, not a server request identifier. The journal cannot establish whether the remote request completed; automatic resend remains prohibited.
+
+Exhausted `plantvillage_10484a77d3637ea51f7912e7cd0285aac5238d3f26ba5c73601232a075a9f946` (`pv_v2_prod_00349`) had three completed exact-snapshot responses, all validation failures `over_150_words`, with 159, 152 and 155 words respectively. Exhausted `plantvillage_13e49cc98bd222f976198f14f74e356c747d721df13ea488dcbed4fa861ced6b` (`pv_v2_prod_00431`) likewise had three completed exact-snapshot responses, all `over_150_words`, with 157, 156 and 152 words. All observed retries complied with the frozen completed-response validation-failure policy and three-attempt cap.
+
+Existing execution fails closed globally before processing another record when any blocked ID exists. Continuing other unresolved records would require a separately reviewed operational quarantine mechanism that keeps the blocked attempt and unresolved status intact, forbids its resend, preserves ordinary queue order and the existing retry cap, and reports quarantine and exhausted records explicitly. No such change was implemented. No API call, production rerun, staging, commit or push was made during this audit.
+
+
+### Interrupted production checkpoint before quarantine implementation
+
+Frozen V2 production remains incomplete: 205 historical valid records reused, 494 new production-valid records, train 699/5692, validation 0/1221, test 0/1219, 7433 unresolved queue records, 522 reservations, 521 completed responses, 27 validation failures, 25 retries and one transport error with unknown remote outcome. The exact observed model is `gpt-4.1-mini-2025-04-14`. Blocked `plantvillage_16ad05516fb96d1e45b94e6e64c245bb908bbb037339def3e333ab57a39d99d9` (`pv_v2_prod_00497`) has attempt 1 reserved followed by `APIConnectionError` with null HTTP status; no response or validation exists, so the remote outcome is unknown and no automatic resend occurred. Exhausted `plantvillage_10484a77d3637ea51f7912e7cd0285aac5238d3f26ba5c73601232a075a9f946` and `plantvillage_13e49cc98bd222f976198f14f74e356c747d721df13ea488dcbed4fa861ced6b` each reached three completed attempts, all failing the unchanged 150-word rule. This interruption is operational and does not change the scientific hypothesis. It implies no conclusion about semantic quality, fusion, robustness or PlantDoc.
+
+
+### Explicit unknown-outcome quarantine
+
+A durable `quarantine_unknown` journal event was appended for `pv_v2_prod_00497`, attempt 1, bound to its source and production IDs, frozen protocol SHA, original request SHA and reservation SHA. Replay accepts quarantine only for the matching unresolved connection/timeout error with null HTTP status, unknown remote outcome and explicit automatic-resend prohibition; later events for that attempt are rejected. The record remains unresolved and is skipped on production traversal. The two exhausted records remain unresolved at three attempts; newly unquarantined unknown outcomes and other fail-closed conditions still stop execution. Offline replay after the event found 7433 unresolved: 7430 ordinary, one quarantined, two exhausted, zero unquarantined blocked and zero pending validation; reservations remain 522. The next request-eligible production ID is `pv_v2_prod_00498` after traversing the earlier exhausted entries. No API call or production restart occurred; the frozen V2 generation protocol and scientific interpretation remain unchanged.
+
+
+### Continuation provenance selection labels
+
+Execution provenance preserves the historical `first_selected_production_id` and now separately identifies `first_visited_unresolved_production_id` and `first_request_eligible_production_id`; the latter examines the full queue independently of `max_records`. For the current interrupted continuation, offline replay identifies `pv_v2_prod_00349` as the first visited unresolved record (exhausted) and `pv_v2_prod_00498` as the first request-eligible record. Bounded `max_records` continues to count visited unresolved records, including exhausted and excluding quarantined records; a bounded run may stop before reaching that request candidate. This clarification is operational only; frozen V2 generation semantics and queue ordering are unchanged. No API call or production resume was made.
+
+
+### Second interrupted production checkpoint — explicit server error
+
+Read-only journal replay confirms 205 historical valid and 1458 new production-valid records: train 1663/5692, validation 0/1221, test 0/1219; 6469 unresolved, consisting of 6462 ordinary, one quarantined unknown, five exhausted and one blocked unclassified. There are 1530 reservations, 1528 response and validation events, two transport-error events, and one earlier unknown-outcome quarantine. All recorded returned models are `gpt-4.1-mini-2025-04-14`. The new blocked record is `plantvillage_445508ec16575f03e410d0e145f96e06c074abf810f6606584ab6df63d2daac8` (`pv_v2_prod_01465`): attempt 1 was reserved, then `InternalServerError` with HTTP 500 was recorded, with no response or validation event. This explicit server error is distinct from the earlier APIConnectionError with null HTTP status and unknown remote outcome. The frozen policy does not automatically retry either. Production remains incomplete; this operational interruption does not imply full coverage or a scientific conclusion.
+
+
+### Explicit HTTP 500 terminal classification
+
+A `terminal_nonretryable` event was appended for `plantvillage_445508ec16575f03e410d0e145f96e06c074abf810f6606584ab6df63d2daac8` (`pv_v2_prod_01465`), attempt 1, binding the reservation, request, protocol, `InternalServerError` and HTTP 500, and prohibiting automatic retry. This explicit server-error classification is distinct from the earlier null-status unknown-outcome quarantine; neither record is valid or automatically resent. Journal replay and the offline coverage report show 6469 unresolved: 6462 ordinary, one quarantined unknown, one terminal nonretryable, five exhausted, zero unclassified blocked and zero pending validation. Reservations remain 1530; the next request-eligible production ID is `pv_v2_prod_01466`. Frozen scientific generation semantics are unchanged and coverage is not complete. No API call or production resume occurred in this task.
+
+
+### Manual shutdown interruption and open-reservation quarantine
+
+After the user reported stopping production with Ctrl+C before shutdown, read-only replay found a sole open trailing reservation: `plantvillage_5dc0a9de3096e2e05954705f8e3b8de75f2737a07205188d4b6f56d5bcd75986` (`pv_v2_prod_01963`), attempt 1. The immediately preceding responses had validation events; no response is pending validation. No response, validation or transport-error event exists for this reservation, so its remote outcome is unknown. This was a user-reported operational client interruption, not an observed model failure.
+
+A distinct durable `quarantine_manual_interruption` event binds the exact reservation, request and protocol with reason `manual_client_interruption_after_reservation`, unknown remote outcome and automatic resend prohibited; no transport error was fabricated. Replay verifies the open reservation and rejects later events for it. Coverage remains incomplete: train 2156/5692, validation 0/1221, test 0/1219; 5976 unresolved include 5964 ordinary, one connection-error quarantine, one manual-interruption quarantine, one terminal nonretryable, nine exhausted, zero unclassified blocked and zero pending validation. The next request-eligible record is `pv_v2_prod_01964`. No API call or production resume occurred during this work; frozen generation semantics remain unchanged.
+
+
+### 2026-12-06 — Semantic coverage session handoff
+
+Offline journal replay confirms 8096/8132 valid V2 records (205 historical, 7891 new): train 5670/5692, validation 1219/1221 and test 1207/1219. The remaining 36 are 33 exhausted, one connection-error unknown quarantine, one manual-interruption unknown quarantine and one terminal HTTP 500; ordinary unresolved, unclassified blocked and pending validation are zero. `first_request_eligible` is `None`: production is operationally complete under the frozen retry/error policy, but literal coverage is incomplete; no missing-at-random or performance conclusion is warranted. The earlier apparent selector inconsistency was an outdated 5976-unresolved checkpoint compared against a later journal, not a traversal defect. The next task is to verify and finalize the matched 8096-image dataset and exact exclusion accounting before SigLIP encoding. Full protocol, provenance and next-session instructions: `docs/session_handoffs/2026-12-06_semantic_coverage_checkpoint.md`. No API call, production execution, staging, commit or push occurred during this documentation checkpoint.

@@ -1,0 +1,128 @@
+{
+  "experiment_id": "pv_v2_full_semantic_coverage_v1",
+  "status": "execution_finished_or_stopped_review_journal",
+  "protocol_sha256": "a89d2f25e877eb3dbbaa765683d53faa93a06824ecdb4eb9529830e0672a4427",
+  "coverage": [
+    {
+      "split": "train",
+      "total": 5692,
+      "already_valid": 5670,
+      "reused_historical_valid": 205,
+      "new_production_valid": 5465,
+      "generation_required": 22,
+      "coverage_percent": 99.61349262122278
+    },
+    {
+      "split": "validation",
+      "total": 1221,
+      "already_valid": 1219,
+      "reused_historical_valid": 0,
+      "new_production_valid": 1219,
+      "generation_required": 2,
+      "coverage_percent": 99.83619983619984
+    },
+    {
+      "split": "test",
+      "total": 1219,
+      "already_valid": 1207,
+      "reused_historical_valid": 0,
+      "new_production_valid": 1207,
+      "generation_required": 12,
+      "coverage_percent": 99.01558654634947
+    }
+  ],
+  "initial_generation_queue_size": 7927,
+  "unresolved_queue_size": 36,
+  "previous_invalid_count": 5,
+  "existing_record_count": 210,
+  "existing_valid_count": 205,
+  "maximum_theoretical_production_attempts": 23781,
+  "attempts_reserved": 8264,
+  "blocked_unknown_or_nonretryable_ids": [],
+  "exhausted_unresolved_ids": [
+    "plantvillage_10484a77d3637ea51f7912e7cd0285aac5238d3f26ba5c73601232a075a9f946",
+    "plantvillage_13e49cc98bd222f976198f14f74e356c747d721df13ea488dcbed4fa861ced6b",
+    "plantvillage_1b0894cbb3bfd6c6c55c35c617c18ad145ecce10292e69055093568c48c78dab",
+    "plantvillage_3f6e3d33f9031cc4f655444dd1850a31ea2fb5abfab32dd44bccaef1da867120",
+    "plantvillage_43eef8ec7c57d9c2ea93158746f10b0bea6bbc062c3032094bb5666350feae74",
+    "plantvillage_456d7f5018e0f488bb068d544463e97b1db06149848def948f6b67702925e4eb",
+    "plantvillage_554d004f8f2ace1bb5e741882b05b9bf32d350ffad474d36e8957254ba331190",
+    "plantvillage_5c9e1de2ba72fda2fcadc4f3a3ed74ff927c00a01ea231cbeb32647935a5cb57",
+    "plantvillage_5d069429f2875ff411466e8085f3f78ba0b4b84052c9b3fa2a3b6824b33b7896",
+    "plantvillage_674b284e4715c3a39d1d833f2acf44a2d1e7dc05ffae61939186f723db96f102",
+    "plantvillage_67b17be327d9dbd0bb79ebbab2716663815940e4379002c8cf6babe70b69bf25",
+    "plantvillage_8135c1b6a6c8ee9f2896732fe1a663064401770ba68fdf76c96cc0c6c3fdd9f6",
+    "plantvillage_9d2c7f3ef70fbeb2d67862e3b7c38629875c733502d4611f353f08c52328917f",
+    "plantvillage_9f6e8e745ca8bc3c9960d7dfb6d97f45baa3627f5039f6b325ee5d26eba2fac8",
+    "plantvillage_af5222d3b3b3654f9009c116af9a1ce23749ad203ea910b4f90b8114d9b49684",
+    "plantvillage_ba50fd20f30dfda856c0051da64948511b2bfd8a0335d1b7c9463e95add0a9d8",
+    "plantvillage_d0b617d1e5b5fe1c48adec5a3d8119dc92cb66cdd3a963a5482382d78612c5d0",
+    "plantvillage_e71a8e3bc3eef511b5b0398cb60a109bab0da5d0d30c31c4c908ff605caa0a8d",
+    "plantvillage_fdebac7921ce30b5aea0709850eb02773f3f9955f17dc242eb158608590b266b",
+    "plantvillage_7041be27471d9d9db4299b0bd562e6698a67060c05f7d18c64bccdf9a255ac84",
+    "plantvillage_fef3fb208ef55280a5cbac49af12caafebb1684d6b3d5f328d0d76c7ec487cc5",
+    "plantvillage_04534ccd0693370fb30d289785d34ae24e8d46817923c19a0389d6b2e15b953d",
+    "plantvillage_05a39ce8531a40e6f85f2ea43bc4bf90f1e0eb9cff70e0902fabd1fcb515462d",
+    "plantvillage_211306acb7cb1d465a8c94262cb3da711614ed316e7059e8e847c61e5bcd5f1d",
+    "plantvillage_255e5ea437c5d012b0f6044d22f5d14ad2f752500984d39837901b55d3d45ee4",
+    "plantvillage_302f69123bcb51a9feed6a1bc4105d401c30ce3c62de931c171504ce5a0a19ac",
+    "plantvillage_341676a2a759d27eb9f6e4fd15d5f7591d9c8ed4827a6fa95b8814117a8ab301",
+    "plantvillage_4de1b1b8baf557aaf34d689499378f7ec79ef18c9964f99c9551bb8385a54de7",
+    "plantvillage_913ba3fd0a5520e5b21b5293b956204abb0c91d3009d0295a9bfc71cb7e450e4",
+    "plantvillage_a2e929be83d3d268074da30ccc9600879acdc58e153c3c4ce8a7b6d84f557e8b",
+    "plantvillage_b05a3e2ded7dea59f6adc150e1a4bf593b42ed9b5926500cadc3d75072046563",
+    "plantvillage_e0761e24aa3c13fa4d74d2093b2269a0b5a5dc75d06d8891f3c545c1f41c0a14",
+    "plantvillage_eb64df7379f1adc717924aebea1eb865ca8454beef1f23641c9bc63a0b74001e"
+  ],
+  "quarantined_unknown_ids": [
+    "plantvillage_16ad05516fb96d1e45b94e6e64c245bb908bbb037339def3e333ab57a39d99d9"
+  ],
+  "quarantined_manual_interruption_ids": [
+    "plantvillage_5dc0a9de3096e2e05954705f8e3b8de75f2737a07205188d4b6f56d5bcd75986"
+  ],
+  "terminal_nonretryable_ids": [
+    "plantvillage_445508ec16575f03e410d0e145f96e06c074abf810f6606584ab6df63d2daac8"
+  ],
+  "ordinary_unresolved_count": 0,
+  "persisted_response_pending_validation_ids": [],
+  "snapshot_compatibility": {
+    "status": "exact_snapshot_observed_in_completed_response",
+    "historical_alias": "gpt-4.1-mini",
+    "historical_observed_version": "gpt-4.1-mini-2025-04-14",
+    "requested_model": "gpt-4.1-mini-2025-04-14",
+    "observed_model_versions": [
+      "gpt-4.1-mini-2025-04-14"
+    ],
+    "official_reference": "https://developers.openai.com/api/docs/models/gpt-4.1-mini",
+    "documentation_checked_date": "2026-12-01",
+    "note": "A completed exact-snapshot response is recorded in the journal; current account access must still be checked on execution.",
+    "production_gate": "Retrieve exact model ID before generation; every response.model must equal historical snapshot; no fallback."
+  },
+  "prompt_sha256": "4a5150a8b66d27b132a0be35816b9fcf15592531fb552538886312fbd770935c",
+  "checks": {
+    "pv_split_totals": {
+      "train": 5692,
+      "validation": 1221,
+      "test": 1219
+    },
+    "pv_images_exist": 8132,
+    "unique_source_ids": true,
+    "no_source_split_overlap": true,
+    "no_content_hash_split_overlap": true,
+    "dino_metadata_alignment": true,
+    "historical_validator_replay": true,
+    "plantdoc_excluded": true,
+    "feature_tensors_opened": false
+  },
+  "attempt_storage": "docs/experiment_results/pv_v2_full_semantic_coverage/attempts.jsonl",
+  "production_started": true,
+  "embeddings_created": false,
+  "fusion_training_started": false,
+  "limitations": [
+    "A dry run does not check current authenticated snapshot access.",
+    "Remote exactly-once delivery cannot be guaranteed; reserved attempts with unknown outcomes require manual reconciliation, never automatic resend.",
+    "DINO alignment is PV cache-metadata alignment only; no shared tensor values are loaded.",
+    "Shared source CSVs are immediately filtered to PV before examining labels/paths; no PlantDoc data or metrics used.",
+    "No semantic quality, complementarity, classification, robustness or domain-gap conclusion."
+  ]
+}

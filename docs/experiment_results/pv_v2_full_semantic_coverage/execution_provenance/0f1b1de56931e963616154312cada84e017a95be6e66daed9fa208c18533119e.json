@@ -1,0 +1,24 @@
+{
+  "current_runner_sha256": "36376349a28674f9eec71b0d45e7e2ecc76b896bc318323294ae17a78891fc59",
+  "source_snapshot_sha256": "36376349a28674f9eec71b0d45e7e2ecc76b896bc318323294ae17a78891fc59",
+  "runtime_dependencies": {
+    "python_version": "3.13.2",
+    "openai_version": "3.61.0",
+    "pillow_version": "11.1.0"
+  },
+  "historical_manifest_runner_sha256": "7cf33b01c5fd690e97da68734bf1c00c2c437408ea022db6a2d56a43fa5d369d",
+  "protocol_sha256": "a89d2f25e877eb3dbbaa765683d53faa93a06824ecdb4eb9529830e0672a4427",
+  "prompt_sha256": "4a5150a8b66d27b132a0be35816b9fcf15592531fb552538886312fbd770935c",
+  "validator_sha256": "c8f300c90f396bcbf8d3c4f4af37d2369363c94a2b68c7e9f35b768a1ffcc3ca",
+  "requested_model": "gpt-4.1-mini-2025-04-14",
+  "cli_execution_mode": "execute",
+  "max_records": null,
+  "first_selected_production_id": "pv_v2_prod_00002",
+  "retry_policy": {
+    "description": "Only completed, exact-snapshot responses failing frozen validation; no transport/incomplete/model-mismatch retry.",
+    "max_attempts": 3
+  },
+  "canary_limited": false,
+  "source_identity_relationship": "Current runner includes the operational record-limit change and is not byte-identical to the historical runner.",
+  "byte_identical_to_historical": false
+}
