@@ -1,0 +1,180 @@
+{
+  "experiment": "plantdoc_external_frozen_v1",
+  "status": "cohort_frozen_generation_not_started",
+  "counts": {
+    "total": 603,
+    "by_class": {
+      "Tomato___Septoria_leaf_spot": 150,
+      "Tomato___Tomato_mosaic_virus": 54,
+      "Tomato___Bacterial_spot": 109,
+      "Tomato___Leaf_Mold": 91,
+      "Tomato___Early_blight": 88,
+      "Tomato___Late_blight": 111
+    }
+  },
+  "class_order": [
+    "Tomato___Bacterial_spot",
+    "Tomato___Early_blight",
+    "Tomato___Late_blight",
+    "Tomato___Leaf_Mold",
+    "Tomato___Septoria_leaf_spot",
+    "Tomato___Tomato_mosaic_virus"
+  ],
+  "source_manifest_path": "manifests/primary_split_manifest.csv",
+  "source_manifest_sha256": "cd5a0d164611498629189b5e071ade0dc5266c6647a9e6cbb622affff5d8d482",
+  "cohort_sha256": "edc62b79ba33714baeb4534c459f857b38352a2191200cea22eb50c2d700b4bc",
+  "input_image_bytes_all_verified": true,
+  "checkpoints": {
+    "A_42": {
+      "path": "artifacts/pv_matched_abc_v1/A_seed_42.pt",
+      "sha256": "70c794276460e518e18246f04fcdfed87e85348188c1a58ee672616fa0f1f126",
+      "selection_epoch": 27,
+      "selection_val_macro_f1": 0.9812163750111867
+    },
+    "A_0": {
+      "path": "artifacts/pv_matched_abc_v1/A_seed_0.pt",
+      "sha256": "5a8de22b96a1f86e7ab57ced86435123aeeb344a9e69840162f2249a6eb96625",
+      "selection_epoch": 13,
+      "selection_val_macro_f1": 0.975374483953603
+    },
+    "A_1": {
+      "path": "artifacts/pv_matched_abc_v1/A_seed_1.pt",
+      "sha256": "29ed1c7b1f673c7bb97d8ef46102574532fa7a10b7806410dde7731ba3048dde",
+      "selection_epoch": 30,
+      "selection_val_macro_f1": 0.9796191248028773
+    },
+    "B_42": {
+      "path": "artifacts/pv_matched_abc_v1/B_seed_42.pt",
+      "sha256": "bd37876651cdee9324f552e5068566bd6f99ef98047842dcad66f1f4a72a9fff",
+      "selection_epoch": 49,
+      "selection_val_macro_f1": 0.44530444906977484
+    },
+    "B_0": {
+      "path": "artifacts/pv_matched_abc_v1/B_seed_0.pt",
+      "sha256": "3252bbb21885a574704fcf02ce6a858613e6016cc15f4ad7f31aaef0607b211f",
+      "selection_epoch": 50,
+      "selection_val_macro_f1": 0.44971752309076646
+    },
+    "B_1": {
+      "path": "artifacts/pv_matched_abc_v1/B_seed_1.pt",
+      "sha256": "2658ced05daca863dcae803c665c4772833738d04b8380bfca75065518a80fc7",
+      "selection_epoch": 50,
+      "selection_val_macro_f1": 0.44850910321109033
+    },
+    "C_42": {
+      "path": "artifacts/pv_matched_abc_v1/C_seed_42.pt",
+      "sha256": "67f0bab1fff40f88d61019ef10ee0b2f95ea5c9be7336524eb2d452f200ac174",
+      "selection_epoch": 14,
+      "selection_val_macro_f1": 0.9873245587550367
+    },
+    "C_0": {
+      "path": "artifacts/pv_matched_abc_v1/C_seed_0.pt",
+      "sha256": "f8aa79162f893fbc4ae45401151afea4c4601414f022280d44524c98ce7f5e67",
+      "selection_epoch": 14,
+      "selection_val_macro_f1": 0.9864920801961432
+    },
+    "C_1": {
+      "path": "artifacts/pv_matched_abc_v1/C_seed_1.pt",
+      "sha256": "5a491a39cc1e1dbb63ccf6bc0dd5778a151147ac5d156f57ae8fc0d0d499191f",
+      "selection_epoch": 5,
+      "selection_val_macro_f1": 0.9825195113712576
+    },
+    "F_42": {
+      "path": "artifacts/pv_matched_controls_v1/F_seed_42.pt",
+      "sha256": "509163f15eb8f7e87e98fc42be4ba74bbb62de3f8961b181e21c163091040d14",
+      "selection_epoch": 6,
+      "selection_val_macro_f1": 0.9840558723299182
+    },
+    "F_0": {
+      "path": "artifacts/pv_matched_controls_v1/F_seed_0.pt",
+      "sha256": "616b9fa0dab119a229dc560c1c6cec9ed4159c0b6b9ff437fbb7fe19045f3ffa",
+      "selection_epoch": 9,
+      "selection_val_macro_f1": 0.9835084430811176
+    },
+    "F_1": {
+      "path": "artifacts/pv_matched_controls_v1/F_seed_1.pt",
+      "sha256": "cb63c6f4dd7b7022332790f92af1c26300b69679075e04e402448ea0a96ff375",
+      "selection_epoch": 8,
+      "selection_val_macro_f1": 0.981308320540264
+    },
+    "H_42": {
+      "path": "artifacts/pv_matched_exact_controls_v1/H_seed_42.pt",
+      "sha256": "7c28119a47a77f6a82aa567c38fafeb655a762aacf7f6754810e878154dc238c",
+      "selection_epoch": 17,
+      "selection_val_macro_f1": 0.9890747901480655
+    },
+    "H_0": {
+      "path": "artifacts/pv_matched_exact_controls_v1/H_seed_0.pt",
+      "sha256": "a2cb3778c59b0d4130c56fc341fc6d0697dcb542b5e2380d5995038a430ea144",
+      "selection_epoch": 19,
+      "selection_val_macro_f1": 0.9881218629876601
+    },
+    "H_1": {
+      "path": "artifacts/pv_matched_exact_controls_v1/H_seed_1.pt",
+      "sha256": "75c7709dd771b5e57986e9e0ef35c3a77f8cf52d1537de1ad3988d0fd5a3aa2c",
+      "selection_epoch": 9,
+      "selection_val_macro_f1": 0.9844378102646081
+    },
+    "G_42": {
+      "path": "artifacts/pv_matched_exact_controls_v1/G_seed_42.pt",
+      "sha256": "ba62bf241f76995ac5b477d0586691773754ab1b108c0705dcd6b54adccf51c0",
+      "selection_epoch": 11,
+      "selection_val_macro_f1": 0.9894063997019024
+    },
+    "G_0": {
+      "path": "artifacts/pv_matched_exact_controls_v1/G_seed_0.pt",
+      "sha256": "3bb8c71cb8ecbf17fc6e12464049658bb899f6bb83960c114241532822bfad4f",
+      "selection_epoch": 15,
+      "selection_val_macro_f1": 0.9846295894407412
+    },
+    "G_1": {
+      "path": "artifacts/pv_matched_exact_controls_v1/G_seed_1.pt",
+      "sha256": "956d09ed599346869a0e61872475db0d77c0bb6d635b7475261a05b8b7525caf",
+      "selection_epoch": 15,
+      "selection_val_macro_f1": 0.9855042677223415
+    }
+  },
+  "source_config_sha256": "9386bf5b2f7eb2001b37cd5913be2682682dec960b1716d74efbdf1904ddb5c6",
+  "dependencies": {
+    "prompt": {
+      "path": "data/pv_vlm_description_prompt_structured.txt",
+      "sha256": "4a5150a8b66d27b132a0be35816b9fcf15592531fb552538886312fbd770935c"
+    },
+    "validator": {
+      "path": "scripts/run_pv_vlm_description_structured_pilot.py",
+      "sha256": "c8f300c90f396bcbf8d3c4f4af37d2369363c94a2b68c7e9f35b768a1ffcc3ca"
+    },
+    "leakage_dependency": {
+      "path": "scripts/run_pv_vlm_description_pilot.py",
+      "sha256": "af2626382cfab2d52f443100de28ee2c89312a8ca06b8372a947488eeb6580ad"
+    },
+    "dino_weights": {
+      "path": "artifacts/dinov2_pv_canonical/checkpoint/model.safetensors",
+      "sha256": "d73036b56966966d07975d696bde331762f37297e2f095de8cea0040c3aa0841"
+    },
+    "siglip_helper": {
+      "path": "scripts/siglip_text_encoding.py",
+      "sha256": "f0e19faac750db70f39555815f50f67b53903b9678ea330bb5753433d7f7856a"
+    }
+  },
+  "dino": {
+    "model": "facebook/dinov2-base",
+    "revision": "f9e44c814b77203eaa57a6bdbbd535f21ede1415",
+    "processor": "RGB; bicubic shortest edge 256; center crop 224; rescale 1/255; ImageNet mean/std; no augmentation",
+    "representation": "last hidden state token 0"
+  },
+  "semantic": {
+    "model": "gpt-4.1-mini-2025-04-14",
+    "encoder": "google/siglip-base-patch16-224",
+    "encoder_revision": "7fd15f0689c79d79e38b1c2e2e2370a7bf2761ed",
+    "field": "overall_summary",
+    "encoding_rule": "lossless_token_chunks_l2_each_equal_mean_final_l2_v1",
+    "retry": "maximum 3 attempts; retry only completed exact-snapshot validation failures; no automatic retry for transport, incomplete or mismatch",
+    "image_cleaning": "EXIF transpose, RGB, cleaned original dimensions, PNG; same encode_image helper"
+  },
+  "evaluation": "A/B/C/H/G/F on same valid semantic subset; A full cohort sensitivity; no selection or tuning on target",
+  "disclosure": "PlantDoc was historically used for visual baselines and domain-shift diagnostics; not used for current prompt/semantic representation/ontology/fusion/control/hyperparameter/distillation design.",
+  "generation_status": "not_started",
+  "metrics_computed": false,
+  "preparation_script_sha256": "5c641c72a6e12c96d95e4d2ae66040fa2c990f2de926a6a0465064d9e61a763f"
+}

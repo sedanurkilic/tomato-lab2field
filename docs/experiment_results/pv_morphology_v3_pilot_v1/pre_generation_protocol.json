@@ -1,0 +1,60 @@
+{
+  "status": "PREGENERATION_FROZEN_GENERATION_BLOCKED_NO_API_KEY",
+  "cohort_salt": "pv-morphology-v3-pilot-cohort-2026-12-10-v1",
+  "selection": "seed 42 A2/B2 PV validation. Per class include all visual-wrong/semantic-correct; reserve 20 semantic errors selected by SHA256(salt + newline + source_image_id); fill to 50 with remaining IDs by same hash. Counts can include additional semantic errors in fill.",
+  "image_hash_verification": "all 300 file SHA256 match existing frozen manifest",
+  "prompt_sha256": "f42b34b78bbee134e22f7aca9ada79bc1c7794a915c1e736645e09c264341f84",
+  "cohort_sha256": "90e5ef91df562f588ee308a4b41322de3b11abd847f8225100fec69e0c08ef5c",
+  "audit_ids_sha256": "64cf9f3ad9f87db9bac42a2bb2afd20ef2c1b192ad4993c709629df163557354",
+  "probe_split_sha256": "0c92d6cc332755edf68f896d79489eb511ec6a5d8260d23067591b299a06a102",
+  "grounding": "30 images, five/class, all six rescue cases; rest semantic errors first, hash sorted; independent blinded reviewer sees image and neutral-ID descriptions without labels/predictions. Check all specified fields. Complete before any evaluation.",
+  "model": "gpt-4.1-mini-2025-04-14",
+  "temperature": 0,
+  "store": false,
+  "max_output_tokens": 1200,
+  "api_sdk_retries": 0,
+  "max_attempts_per_image": 3,
+  "retry": "Only completed exact-snapshot structured response failing schema or leakage validation; transport, incomplete, refusal or model mismatch stops generation and requires documented intervention.",
+  "v3_semantic_serialization": "overall_summary followed by newline-separated literal field names and values in order lesion_count, lesion_relative_size, symptom_distribution, lesion_organization, boundary_definition, mottling_scale; list values sorted by enum order and joined by comma+space. visibility omitted. V2 control remains existing overall_summary byte-for-byte.",
+  "encoder": "Alibaba-NLP/gte-base-en-v1.5@a829fd0e060bb84554da0dfd354d0de0f7712b7f",
+  "encoding": "same tokenizer, final hidden CLS, row-wise L2 normalization, no truncation; report token counts and tensor hashes",
+  "strict_swap": "Existing B2 seeds 42, 0, 1, identical matched valid IDs; report original V2-only subset metrics as sanity check after grounding",
+  "probe": "stratified fixed split 35 train / 15 evaluation per class; standardized input not fitted separately; torch Linear(768,6), AdamW lr 0.001 weight_decay 0.01, batch size 32, 100 epochs, cross entropy, seeds 42,0,1; no early stopping or tuning; identical ordering and initialization; exploratory. Each seed initializes the same weights for paired V2 and V3 and uses identical seeded batch order; no feature standardization; fixed 100 epochs and use final checkpoint.",
+  "limitations": "Small enriched PV subset; same B2 trained on V2; V3 formatting shifts input; results are diagnostic, not population validation.",
+  "counts_by_class_and_reason": {
+    "0": {
+      "hash_fill": 29,
+      "semantic_error_reserve": 20,
+      "visual_wrong_semantic_correct_reserve": 1
+    },
+    "1": {
+      "hash_fill": 26,
+      "visual_wrong_semantic_correct_reserve": 4,
+      "semantic_error_reserve": 20
+    },
+    "2": {
+      "semantic_error_reserve": 20,
+      "hash_fill": 30
+    },
+    "3": {
+      "semantic_error_reserve": 20,
+      "hash_fill": 30
+    },
+    "4": {
+      "semantic_error_reserve": 20,
+      "hash_fill": 29,
+      "visual_wrong_semantic_correct_reserve": 1
+    },
+    "5": {
+      "hash_fill": 30,
+      "semantic_error_reserve": 20
+    }
+  },
+  "source_files_sha256": {
+    "matched_records": "58e8da6bcf6cf73db1f7f1a05681d42dda24fd375787fa93764fd36a93c7f42d",
+    "A2_validation_seed42": "9d4ab70346317510a11992a92b8623aa2deef1992274f401bfe1b8d9bf3c00d7",
+    "B2_validation_seed42": "65c75b082629dbb4e1bf4047b09fc507856f02345b172aded76c8f159bccd6c1"
+  },
+  "schema_sha256": "94228b58665afec808b67755aa31dbd6866d98d3d9657e730b1072197734d8dc",
+  "validation": "Strict exact keys/types/enums, nonempty prose, unique nonempty distribution with unknown alone, <=150 total words across six prose fields, no disease/pathogen names, model snapshot exact; invalid response counts as failed attempt. Additional grounding checks are manual; validation does not establish grounding."
+}

@@ -1,0 +1,48 @@
+{
+  "status": "pass",
+  "source_ids_unique_and_ordered": true,
+  "cohort_size": 8096,
+  "all_float32_finite_nonzero": true,
+  "features": {
+    "dinov2_b": {
+      "shape": [
+        8096,
+        768
+      ],
+      "sha256": "5e6ae9e7e4e49586440a3fa42993ea257f78c4f2062d8157a34cdca7d761f8d4",
+      "model": "facebook/dinov2-base",
+      "revision": "f9e44c814b77203eaa57a6bdbbd535f21ede1415",
+      "repeat_first_batch_exact": true
+    },
+    "dinov2_l": {
+      "shape": [
+        8096,
+        1024
+      ],
+      "sha256": "bc11d9b6753bd705b3754581df235f36585b8aed083ed35bd14224f9e056e85f",
+      "model": "facebook/dinov2-large",
+      "revision": "47b73eefe95e8d44ec3623f8890bd894b6ea2d6c",
+      "repeat_first_batch_exact": true
+    },
+    "dinov3_l": {
+      "shape": [
+        8096,
+        1024
+      ],
+      "sha256": "9c9b17865ebd0f7ae92d770503e75b4c905a6331f02985abae5a2c1fa4bfe37e",
+      "model": "facebook/dinov3-vitl16-pretrain-lvd1689m",
+      "revision": "ea8dc2863c51be0a264bab82070e3e8836b02d51",
+      "repeat_first_batch_exact": true
+    },
+    "clip_l": {
+      "shape": [
+        8096,
+        768
+      ],
+      "sha256": "dfa8ad8c9ec5187554a58d162efa89fe2b0eab29ddb6ce20d889482b39c98d9a",
+      "model": "openai/clip-vit-large-patch14",
+      "revision": "32bd64288804d66eefd0ccbe215aa642df71cc41",
+      "repeat_first_batch_exact": true
+    }
+  }
+}

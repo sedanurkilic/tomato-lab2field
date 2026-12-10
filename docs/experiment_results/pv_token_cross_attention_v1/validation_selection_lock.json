@@ -1,0 +1,72 @@
+{
+  "config_sha256": "d5cc49e22b6bfbca3f5fe02f1e984c1c3c5f2f400348e4b9fa609f9a0ebec8df",
+  "training_code_sha256": "5ddba36683cf25a8ec55c9190a8ef441175bd26c33f28f54303e26ab0c254eea",
+  "model_code_sha256": "2a92085e30f97b84ced4ecea908ba59a24e0b9a471c62606dca5ec178eb2cfdd",
+  "permutation_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "selection_rule": "strict validation macro-F1 improvement; earliest epoch on ties; stop after five consecutive non-improvements",
+  "models": [
+    {
+      "kind": "V",
+      "seed": 42,
+      "epoch": 8,
+      "checkpoint": "artifacts/pv_token_cross_attention_v1/checkpoints/V_seed_42.pt",
+      "sha256": "407c2be844d1ae108f7ccdb6db40023091c8d352f10cff22a187fa79bfc49278"
+    },
+    {
+      "kind": "V",
+      "seed": 0,
+      "epoch": 9,
+      "checkpoint": "artifacts/pv_token_cross_attention_v1/checkpoints/V_seed_0.pt",
+      "sha256": "20e72d1e1e40f526e1a06d162a602448fe3d801b1196938571b8092fcbc36831"
+    },
+    {
+      "kind": "V",
+      "seed": 1,
+      "epoch": 5,
+      "checkpoint": "artifacts/pv_token_cross_attention_v1/checkpoints/V_seed_1.pt",
+      "sha256": "aa3dfa1e07b7fc5a1da85e68d4a49210f9c7337fea35cb7f8863c13a806299f8"
+    },
+    {
+      "kind": "M",
+      "seed": 42,
+      "epoch": 16,
+      "checkpoint": "artifacts/pv_token_cross_attention_v1/checkpoints/M_seed_42.pt",
+      "sha256": "287720a3406e5e0b3f81c010b2de8fc7a8266b94ff496530f05e789d0567f8c4"
+    },
+    {
+      "kind": "M",
+      "seed": 0,
+      "epoch": 10,
+      "checkpoint": "artifacts/pv_token_cross_attention_v1/checkpoints/M_seed_0.pt",
+      "sha256": "41da178eac3e3be59037a756f417bf9568133cc02e9f6de2ee50fecea823d579"
+    },
+    {
+      "kind": "M",
+      "seed": 1,
+      "epoch": 5,
+      "checkpoint": "artifacts/pv_token_cross_attention_v1/checkpoints/M_seed_1.pt",
+      "sha256": "d7a8b8b588b4f89fac090d06a42cac8a27a4face4e15498889d48e05d3c4f111"
+    },
+    {
+      "kind": "S",
+      "seed": 42,
+      "epoch": 12,
+      "checkpoint": "artifacts/pv_token_cross_attention_v1/checkpoints/S_seed_42.pt",
+      "sha256": "7ad43738da9323f5b3eba0a764fe5fef37072ac565819b097c7046c33ea2c780"
+    },
+    {
+      "kind": "S",
+      "seed": 0,
+      "epoch": 10,
+      "checkpoint": "artifacts/pv_token_cross_attention_v1/checkpoints/S_seed_0.pt",
+      "sha256": "63b5292eb59cf378ba15d50166102b50febae537c739b06d3bf246f1b13102fc"
+    },
+    {
+      "kind": "S",
+      "seed": 1,
+      "epoch": 7,
+      "checkpoint": "artifacts/pv_token_cross_attention_v1/checkpoints/S_seed_1.pt",
+      "sha256": "79e6e747471d13802510f80ba81c6f64f8af6c53678c6a916c9cf2d6f81b3e85"
+    }
+  ]
+}

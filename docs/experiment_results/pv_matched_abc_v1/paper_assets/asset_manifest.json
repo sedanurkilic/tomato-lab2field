@@ -1,0 +1,94 @@
+{
+  "main_results.csv": {
+    "source": [
+      "../summary.json",
+      "../config.json"
+    ],
+    "generator": "scripts/build_pv_matched_abc_assets.py",
+    "caption": "Matched PV test results across three seeds.",
+    "interpretation": "C has a larger head.",
+    "limitation": "Three seeds do not establish significance."
+  },
+  "seed_results.csv": {
+    "source": [
+      "../summary.json",
+      "../config.json"
+    ],
+    "generator": "scripts/build_pv_matched_abc_assets.py",
+    "caption": "Matched PV test and selected validation scores per seed.",
+    "interpretation": "Selection uses validation macro-F1.",
+    "limitation": "Same test images recur across seeds."
+  },
+  "per_class.csv": {
+    "source": [
+      "../summary.json",
+      "../config.json"
+    ],
+    "generator": "scripts/build_pv_matched_abc_assets.py",
+    "caption": "Per-class PV test recall and F1, mean \u00b1 sample SD.",
+    "interpretation": "Class-level changes are descriptive.",
+    "limitation": "Small class-specific differences may be unstable."
+  },
+  "sensitivity.csv": {
+    "source": [
+      "../summary.json",
+      "../config.json"
+    ],
+    "generator": "scripts/build_pv_matched_abc_assets.py",
+    "caption": "Visual-only matched versus full PV test performance.",
+    "interpretation": "Same selected models and predictions are used.",
+    "limitation": "Subset difference is descriptive and not random missingness."
+  },
+  "macro_f1": {
+    "source": [
+      "../summary.json",
+      "../config.json"
+    ],
+    "generator": "scripts/build_pv_matched_abc_assets.py",
+    "caption": "Matched PV test macro-F1 by method; points are seeds, error bars sample SD.",
+    "interpretation": "Compare seeds and capacity jointly.",
+    "limitation": "Points reuse the same test images; n=3."
+  },
+  "per_class_recall": {
+    "source": [
+      "../summary.json",
+      "../config.json"
+    ],
+    "generator": "scripts/build_pv_matched_abc_assets.py",
+    "caption": "Matched PV test recall by class; error bars sample SD over seeds.",
+    "interpretation": "Class gains and losses are descriptive.",
+    "limitation": "The same images recur across seeds."
+  },
+  "confusion_matrices": {
+    "source": [
+      "../summary.json",
+      "../config.json"
+    ],
+    "generator": "scripts/build_pv_matched_abc_assets.py",
+    "caption": "Row-normalized confusion counts pooled across three seeds.",
+    "interpretation": "Rows are true classes; values are proportions.",
+    "limitation": "Each test image appears three times; pooled counts are not independent observations."
+  },
+  "learning_curves": {
+    "source": [
+      "../summary.json",
+      "../config.json",
+      "../{A,B,C}_seed_<seed>_history.json"
+    ],
+    "generator": "scripts/build_pv_matched_abc_assets.py",
+    "caption": "Training and validation cross-entropy and validation macro-F1 by epoch and seed.",
+    "interpretation": "Solid loss is train, dashed loss is validation; selection uses validation macro-F1.",
+    "limitation": "Loss scales differ across panels; curves are descriptive."
+  },
+  "cohort_exclusions": {
+    "source": [
+      "../../pv_v2_matched_semantic_dataset/summary.json"
+    ],
+    "generator": "scripts/build_pv_matched_abc_assets.py",
+    "caption": "Frozen PV cohort inclusion and exclusions by split.",
+    "interpretation": "Numbers above bars are included + excluded.",
+    "limitation": "Exclusions need not be missing at random."
+  },
+  "_generator_sha256": "cebc24509936d504643af250d5ffa1ad1d7c1b6b60cfb46da0f545f3afafef77",
+  "_config_sha256": "9386bf5b2f7eb2001b37cd5913be2682682dec960b1716d74efbdf1904ddb5c6"
+}

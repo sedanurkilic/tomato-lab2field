@@ -1,0 +1,120 @@
+{
+  "total": 603,
+  "valid": 599,
+  "unresolved": 4,
+  "journal_sha256": "1d04891461ae74efc88d361571a2bba5ba520fe3fd521f953e14f3a6a3f29244",
+  "embedding_sha256": "63a811553ec151d0766e88aace442467bfdd1edb45c9854b80e4eab6a1970180",
+  "embedding_shape": [
+    599,
+    768
+  ],
+  "dtype": "torch.float32",
+  "matched_ids_unique": true,
+  "all_finite": true,
+  "unit_norm": true,
+  "zero_discarded_tokens": true,
+  "one_chunk": 586,
+  "multi_chunk": 13,
+  "max_chunks": 2,
+  "events": {
+    "reserved": 642,
+    "response": 642,
+    "validation": 642
+  },
+  "all_responses_exact_model_and_completed": true,
+  "repeat_first_three_exact": true,
+  "excluded": [
+    {
+      "source_image_id": "plantdoc_5405f05e524d98d1afaffd42a0d86d9ba9dfb5065bda713a65c90fce065fd88b",
+      "neutral_id": "pd_eval_00198",
+      "class_name": "Tomato___Late_blight",
+      "reason": "exhausted_validation_failures",
+      "attempts": 3,
+      "attempt_errors": [
+        [
+          "over_150_words"
+        ],
+        [
+          "over_150_words"
+        ],
+        [
+          "over_150_words"
+        ]
+      ],
+      "attempt_word_counts": [
+        156,
+        162,
+        166
+      ]
+    },
+    {
+      "source_image_id": "plantdoc_a1f75720b0ee3c9ce3cef425cf6699f92cae073c91e513ada342ee775937000e",
+      "neutral_id": "pd_eval_00381",
+      "class_name": "Tomato___Bacterial_spot",
+      "reason": "exhausted_validation_failures",
+      "attempts": 3,
+      "attempt_errors": [
+        [
+          "over_150_words"
+        ],
+        [
+          "over_150_words"
+        ],
+        [
+          "over_150_words"
+        ]
+      ],
+      "attempt_word_counts": [
+        159,
+        154,
+        154
+      ]
+    },
+    {
+      "source_image_id": "plantdoc_e2cbf254eef5f366e495521878cd62822c50a8923bc8711d74dcb22d586567f7",
+      "neutral_id": "pd_eval_00530",
+      "class_name": "Tomato___Bacterial_spot",
+      "reason": "exhausted_validation_failures",
+      "attempts": 3,
+      "attempt_errors": [
+        [
+          "over_150_words"
+        ],
+        [
+          "explicit_diagnosis_language"
+        ],
+        [
+          "over_150_words"
+        ]
+      ],
+      "attempt_word_counts": [
+        161,
+        127,
+        160
+      ]
+    },
+    {
+      "source_image_id": "plantdoc_e7ba1657975f7628fdb6425a9108ef937e6d1290af10568d9b232fc356c46900",
+      "neutral_id": "pd_eval_00547",
+      "class_name": "Tomato___Late_blight",
+      "reason": "exhausted_validation_failures",
+      "attempts": 3,
+      "attempt_errors": [
+        [
+          "over_150_words"
+        ],
+        [
+          "over_150_words"
+        ],
+        [
+          "over_150_words"
+        ]
+      ],
+      "attempt_word_counts": [
+        159,
+        164,
+        151
+      ]
+    }
+  ]
+}

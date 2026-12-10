@@ -1,0 +1,4 @@
+{"source_image_id": "plantdoc_5405f05e524d98d1afaffd42a0d86d9ba9dfb5065bda713a65c90fce065fd88b", "neutral_id": "pd_eval_00198", "class_name": "Tomato___Late_blight", "reason": "exhausted_validation_failures", "attempts": 3}
+{"source_image_id": "plantdoc_a1f75720b0ee3c9ce3cef425cf6699f92cae073c91e513ada342ee775937000e", "neutral_id": "pd_eval_00381", "class_name": "Tomato___Bacterial_spot", "reason": "exhausted_validation_failures", "attempts": 3}
+{"source_image_id": "plantdoc_e2cbf254eef5f366e495521878cd62822c50a8923bc8711d74dcb22d586567f7", "neutral_id": "pd_eval_00530", "class_name": "Tomato___Bacterial_spot", "reason": "exhausted_validation_failures", "attempts": 3}
+{"source_image_id": "plantdoc_e7ba1657975f7628fdb6425a9108ef937e6d1290af10568d9b232fc356c46900", "neutral_id": "pd_eval_00547", "class_name": "Tomato___Late_blight", "reason": "exhausted_validation_failures", "attempts": 3}

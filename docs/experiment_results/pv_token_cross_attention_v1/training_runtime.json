@@ -1,0 +1,17 @@
+{
+  "python": "3.13.2",
+  "torch": "2.9.0",
+  "numpy": "2.2.4",
+  "scikit_learn": "1.6.1",
+  "device": "mps",
+  "threads": 4,
+  "config_sha256": "d5cc49e22b6bfbca3f5fe02f1e984c1c3c5f2f400348e4b9fa609f9a0ebec8df",
+  "training_code_sha256": "5ddba36683cf25a8ec55c9190a8ef441175bd26c33f28f54303e26ab0c254eea",
+  "model_code_sha256": "2a92085e30f97b84ced4ecea908ba59a24e0b9a471c62606dca5ec178eb2cfdd",
+  "token_file_sha256": {
+    "dino_tokens.npy": "faf62a21f1e95b9ba8318622c95dedd32d72190c763c6e6d51413f86e39a9512",
+    "gte_tokens.npy": "79a8d1556efeb94404c148badb97a0484aed6e9a5ac3d1750838dcc13dd79af1",
+    "gte_masks.npy": "63ac3eb6baafb116fae0856d68e49d4c31b82866a098a524b2583d3dae9605f1"
+  },
+  "permutation_sha256": "261b153e7e3dd8597f45cb0e2ed2c00045557821c7060d337e002d1d18c29a1a"
+}

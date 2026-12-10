@@ -1,0 +1,57 @@
+{
+  "model": "google/siglip-base-patch16-224",
+  "revision": "7fd15f0689c79d79e38b1c2e2e2370a7bf2761ed",
+  "tokenizer_class": "SiglipTokenizer",
+  "encoding_rule": "lossless_token_chunks_l2_each_equal_mean_final_l2_v1",
+  "selected_field": "overall_summary",
+  "source_path": "docs/experiment_results/pv_v2_matched_semantic_dataset/matched_records.jsonl",
+  "source_sha256": "58e8da6bcf6cf73db1f7f1a05681d42dda24fd375787fa93764fd36a93c7f42d",
+  "helper_sha256": "f0e19faac750db70f39555815f50f67b53903b9678ea330bb5753433d7f7856a",
+  "script_sha256": "2c548fb19b15b6036229c6ab580b2602cee925d7aff4ce51d3e5f84182b2f1e5",
+  "shape": [
+    8096,
+    768
+  ],
+  "dtype": "torch.float32",
+  "device": "cpu",
+  "seed": 0,
+  "torch_version": "2.9.0",
+  "transformers_version": "4.57.1",
+  "sentencepiece_version": "0.2.2",
+  "numpy_version": "2.2.4",
+  "protobuf_version": "6.33.6",
+  "elapsed_seconds": 422.3260050829999,
+  "chunk_statistics": {
+    "one_chunk": 8012,
+    "multi_chunk": 84,
+    "max_chunks": 2
+  },
+  "norm_statistics": {
+    "min": 0.9999996423721313,
+    "max": 1.0000003576278687,
+    "mean": 1.0,
+    "std": 8.896413561387817e-08
+  },
+  "duplicate_source_ids": 0,
+  "duplicate_dino_metadata_indices": 0,
+  "duplicate_output_row_indices": 0,
+  "repeat_indices": [
+    0,
+    1,
+    2
+  ],
+  "repeat_exact_equal": true,
+  "output_path": "artifacts/pv_v2_matched_semantic_dataset/siglip_embeddings.pt",
+  "output_sha256": "36729f33302de7267e3cf2cf7a2fc21df2ebc99d6c250f9eca6127d5fa59e2c2",
+  "total_records": 8096,
+  "all_finite": true,
+  "all_nonzero": true,
+  "unit_norm": true,
+  "no_discarded_content_tokens": true,
+  "matched_metadata_exact": true,
+  "pv_dino_metadata_exact": true,
+  "feature_tensor_integrity_verified": false,
+  "python_version": "3.13.2",
+  "local_files_only": true,
+  "model_training": false
+}

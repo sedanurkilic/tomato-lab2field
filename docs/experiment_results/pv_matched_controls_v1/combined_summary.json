@@ -1,0 +1,204 @@
+{
+  "primary_aggregates": {
+    "A": {
+      "macro_f1": {
+        "mean": 0.9797576363077569,
+        "std": 0.0052059138018836024
+      },
+      "balanced_accuracy": {
+        "mean": 0.9775235897458326,
+        "std": 0.006061599728551195
+      },
+      "accuracy": {
+        "mean": 0.9779066556199946,
+        "std": 0.0053905609765101245
+      }
+    },
+    "B": {
+      "macro_f1": {
+        "mean": 0.4356907542362913,
+        "std": 0.0059349552185580376
+      },
+      "balanced_accuracy": {
+        "mean": 0.4418103958100763,
+        "std": 0.00401308779066727
+      },
+      "accuracy": {
+        "mean": 0.5434962717481359,
+        "std": 0.0021920060572200215
+      }
+    },
+    "C": {
+      "macro_f1": {
+        "mean": 0.994120419213614,
+        "std": 0.004508747065855821
+      },
+      "balanced_accuracy": {
+        "mean": 0.9928987041056007,
+        "std": 0.005331288027125709
+      },
+      "accuracy": {
+        "mean": 0.9936481634907484,
+        "std": 0.005326512433578006
+      }
+    }
+  },
+  "control_aggregates": {
+    "D": {
+      "macro_f1": {
+        "mean": 0.9902515965820192,
+        "std": 0.0021993075435048364
+      },
+      "balanced_accuracy": {
+        "mean": 0.9884121924977153,
+        "std": 0.003101721439118273
+      },
+      "accuracy": {
+        "mean": 0.9897818282242475,
+        "std": 0.002085013652380746
+      }
+    },
+    "E": {
+      "macro_f1": {
+        "mean": 0.5630073174330249,
+        "std": 0.01727497773841232
+      },
+      "balanced_accuracy": {
+        "mean": 0.5718819857670382,
+        "std": 0.0190088651580469
+      },
+      "accuracy": {
+        "mean": 0.5973487986743994,
+        "std": 0.004384012114440106
+      }
+    },
+    "F": {
+      "macro_f1": {
+        "mean": 0.9894978701692644,
+        "std": 0.0036487970539743272
+      },
+      "balanced_accuracy": {
+        "mean": 0.9889448835266936,
+        "std": 0.004210276847973483
+      },
+      "accuracy": {
+        "mean": 0.9897818282242475,
+        "std": 0.003348344560337484
+      }
+    }
+  },
+  "seed_deltas": {
+    "42": {
+      "C_minus_D": 0.005253382646867699,
+      "C_minus_F": 0.011739166224817299
+    },
+    "0": {
+      "C_minus_D": 0.00759145786241433,
+      "C_minus_F": 0.0023886450990030506
+    },
+    "1": {
+      "C_minus_D": -0.0012383726144978846,
+      "C_minus_F": -0.0002601641907716834
+    }
+  },
+  "per_class_recall_deltas": [
+    {
+      "class_name": "Tomato___Bacterial_spot",
+      "C_minus_D_recall": [
+        0.009433962264150941,
+        0.012578616352201255,
+        0.009433962264150941
+      ],
+      "C_minus_F_recall": [
+        0.0031446540880503138,
+        0.0031446540880503138,
+        0.0062893081761006275
+      ],
+      "C_minus_D_mean": 0.010482180293501045,
+      "C_minus_F_mean": 0.004192872117400419
+    },
+    {
+      "class_name": "Tomato___Early_blight",
+      "C_minus_D_recall": [
+        0.01379310344827589,
+        0.04137931034482756,
+        0.006896551724137945
+      ],
+      "C_minus_F_recall": [
+        0.05517241379310345,
+        0.006896551724137945,
+        -0.020689655172413723
+      ],
+      "C_minus_D_mean": 0.020689655172413796,
+      "C_minus_F_mean": 0.01379310344827589
+    },
+    {
+      "class_name": "Tomato___Late_blight",
+      "C_minus_D_recall": [
+        0.003558718861209953,
+        0.0,
+        0.0
+      ],
+      "C_minus_F_recall": [
+        0.0,
+        0.0,
+        0.017793594306049876
+      ],
+      "C_minus_D_mean": 0.0011862396204033177,
+      "C_minus_F_mean": 0.0059311981020166256
+    },
+    {
+      "class_name": "Tomato___Leaf_Mold",
+      "C_minus_D_recall": [
+        0.006993006993006978,
+        0.006993006993006978,
+        0.0
+      ],
+      "C_minus_F_recall": [
+        0.006993006993006978,
+        0.0,
+        0.0
+      ],
+      "C_minus_D_mean": 0.0046620046620046525,
+      "C_minus_F_mean": 0.0023310023310023262
+    },
+    {
+      "class_name": "Tomato___Septoria_leaf_spot",
+      "C_minus_D_recall": [
+        0.0,
+        -0.0037878787878787845,
+        -0.02651515151515149
+      ],
+      "C_minus_F_recall": [
+        0.011363636363636354,
+        0.0037878787878787845,
+        -0.022727272727272707
+      ],
+      "C_minus_D_mean": -0.010101010101010091,
+      "C_minus_F_mean": -0.002525252525252523
+    },
+    {
+      "class_name": "Tomato___Tomato_mosaic_virus",
+      "C_minus_D_recall": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "C_minus_F_recall": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "C_minus_D_mean": 0.0,
+      "C_minus_F_mean": 0.0
+    }
+  ],
+  "interpretation": "The nonlinear DINO head closes much of the original fusion gap. Aligned fusion exceeds shuffled fusion in two seeds and is marginally lower in one; results are suggestive but not conclusive for an image-specific semantic contribution.",
+  "decision": "Defer distillation pending stronger evidence that aligned semantic information contributes beyond visual capacity; this experiment does not prescribe an additional architecture.",
+  "limitations": [
+    "D/E use 264710 parameters versus 527622 in C/F, so they are not exact parameter matches.",
+    "One within-split semantic derangement per seed; three seeds reuse the same test images.",
+    "Generated descriptions have not been independently verified for visual grounding.",
+    "No PlantDoc evaluation or field-robustness conclusion."
+  ]
+}

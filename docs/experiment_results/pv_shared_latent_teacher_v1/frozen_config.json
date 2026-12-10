@@ -1,0 +1,21 @@
+{
+  "experiment_id": "pv_shared_latent_teacher_v1",
+  "cohort_sha256": "58e8da6bcf6cf73db1f7f1a05681d42dda24fd375787fa93764fd36a93c7f42d",
+  "dino_model": "facebook/dinov2-base", "dino_revision": "f9e44c814b77203eaa57a6bdbbd535f21ede1415", "dino_tensor_sha256": "0cce93ea82f1584bc4b18c9c848170517db060fa9600b567672de830792060c8",
+  "gte_model": "Alibaba-NLP/gte-base-en-v1.5", "gte_revision": "a829fd0e060bb84554da0dfd354d0de0f7712b7f", "gte_tensor_sha256": "3213f3486b7ec5e8398d5517259f83e797a2e32fb7abf8fc783b3cb376fb6448",
+  "text_field": "frozen overall_summary", "input_dimension": 768, "shared_dimension": 256,
+  "visual_projection": "Linear(768,256), LayerNorm(256), GELU", "semantic_projection": "independent Linear(768,256), LayerNorm(256), GELU",
+  "unimodal_heads": "independent Linear(256,6)", "joint_feature": "concat(z_v,z_t,abs(z_v-z_t),z_v*z_t)",
+  "joint_head": "Linear(1024,256), GELU, Dropout(0.1), Linear(256,6)",
+  "alignment": "L2-normalized shared states, bidirectional in-batch cosine cross-entropy averaged", "temperature": 0.07,
+  "loss": {"joint": 1.0, "visual": 0.25, "semantic": 0.25, "alignment": 0.10},
+  "arms": ["A2", "B2", "T", "TS"], "trainable_parameters": {"A2":198918,"B2":198918,"T":661778,"TS":661778},
+  "optimizer": "AdamW", "learning_rate": 0.001, "weight_decay": 0.0001, "batch_size": 256,
+  "batch_size_rationale": "Established pooled-feature convention; batch 256 synthetic full teacher forward/backward passed on CPU.",
+  "max_epochs": 50, "patience": 5, "seeds": [42,0,1], "shuffle_mapping_seed": 2026,
+  "selection": "strict validation macro-F1 improvement; earliest epoch on ties; patience five; joint head for T/TS and own head for A2/B2",
+  "test_policy": "after all twelve validation-selected checkpoints are verified and durably locked; descriptive due to historical exposure",
+  "device": "cpu", "threads": 1, "deterministic_algorithms": true, "dtype": "float32",
+  "metrics": "six-class macro F1, balanced accuracy, accuracy, per-class recall/F1 and confusion matrix",
+  "aggregation": "mean and sample standard deviation ddof=1", "scope": "PlantVillage only; no test-set model selection"
+}

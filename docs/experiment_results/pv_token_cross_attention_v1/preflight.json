@@ -1,0 +1,23 @@
+{
+  "status": "pass",
+  "cohort_sha256": "58e8da6bcf6cf73db1f7f1a05681d42dda24fd375787fa93764fd36a93c7f42d",
+  "image_hashes_checked": 8096,
+  "image_hash_mismatches": 0,
+  "split_counts": {"train": 5670, "validation": 1219, "test": 1207},
+  "dino_model": "facebook/dinov2-base",
+  "dino_revision": "f9e44c814b77203eaa57a6bdbbd535f21ede1415",
+  "dino_weights_sha256": "d73036b56966966d07975d696bde331762f37297e2f095de8cea0040c3aa0841",
+  "observed_dino_last_hidden_state_shape": [1, 257, 768],
+  "gte_model": "Alibaba-NLP/gte-base-en-v1.5",
+  "gte_revision": "a829fd0e060bb84554da0dfd354d0de0f7712b7f",
+  "gte_model_and_code_hashes_match_manifest": true,
+  "observed_gte_last_hidden_state_shape": [1, 58, 768],
+  "observed_gte_padded_batch_shape": [2, 82, 768],
+  "observed_padded_mask_shape": [2, 82],
+  "observed_padded_mask_sums": [24, 82],
+  "minimum_tokens": 24,
+  "maximum_tokens": 82,
+  "sequence_limit": 8192,
+  "truncation": false,
+  "preflight_device": "cpu"
+}

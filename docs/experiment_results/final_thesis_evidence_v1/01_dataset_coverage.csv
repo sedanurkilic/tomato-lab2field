@@ -1,0 +1,6 @@
+domain,split,total,valid_semantics,excluded
+PlantVillage,train,5692,5670,22
+PlantVillage,validation,1221,1219,2
+PlantVillage,test,1219,1207,12
+PlantVillage,total,8132,8096,36
+PlantDoc,external test,603,599,4

@@ -1,0 +1,12 @@
+{
+  "experiment_id": "pv_matched_exact_controls_v1",
+  "primary_config": "docs/experiment_results/pv_matched_abc_v1/config.json",
+  "primary_config_sha256": "9386bf5b2f7eb2001b37cd5913be2682682dec960b1716d74efbdf1904ddb5c6",
+  "seeds": [42, 0, 1],
+  "H": "Exact primary Fusion class, independently parameterized branches, second input is identical DINO CLS",
+  "G": "Exact primary Fusion class, second input is an all-zero 768D vector, semantic projection remains trainable",
+  "training_protocol": "Identical primary AdamW, initialization, batch, early stopping, validation selection and deterministic CPU protocol.",
+  "test_policy": "evaluate matched PV test only after validation selection",
+  "comparisons": ["C-H", "C-G", "C-F"],
+  "limitations": ["Three seeds reuse one PV test set and do not establish significance.", "Single seeded shuffled semantic assignment per F seed."]
+}

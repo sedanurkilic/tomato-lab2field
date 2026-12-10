@@ -1,0 +1,15 @@
+{
+  "max_supported_length": 512,
+  "maximum_tokenized_length": 84,
+  "would_truncate": 0,
+  "actually_truncated": 0,
+  "encoder": "e5",
+  "model": "intfloat/e5-base-v2",
+  "revision": "f52bf8ec8c7124536f0efb74aca902b2995e5bcd",
+  "dimension": 768,
+  "tokenizer_class": "BertTokenizerFast",
+  "prefix": "query: ",
+  "pooling": "attention-masked mean of last hidden states then L2",
+  "embedding_sha256": "58f744349a7996d37568e8ddf3fe09d320a45d2d8ffb4269ff6d244eeacda8b4",
+  "source_sha256": "58e8da6bcf6cf73db1f7f1a05681d42dda24fd375787fa93764fd36a93c7f42d"
+}

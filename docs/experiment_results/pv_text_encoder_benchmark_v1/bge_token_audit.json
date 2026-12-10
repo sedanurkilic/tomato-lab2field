@@ -1,0 +1,15 @@
+{
+  "max_supported_length": 512,
+  "maximum_tokenized_length": 82,
+  "would_truncate": 0,
+  "actually_truncated": 0,
+  "encoder": "bge",
+  "model": "BAAI/bge-base-en-v1.5",
+  "revision": "a5beb1e3e68b9ab74eb54cfd186867f64f240e1a",
+  "dimension": 768,
+  "tokenizer_class": "BertTokenizerFast",
+  "prefix": "",
+  "pooling": "last hidden state first CLS token then L2",
+  "embedding_sha256": "11ed5f6b65398b0888842ce1401f1a19905082bd37c93aabd5e4577797cf1107",
+  "source_sha256": "58e8da6bcf6cf73db1f7f1a05681d42dda24fd375787fa93764fd36a93c7f42d"
+}

@@ -1,0 +1,106 @@
+{
+  "status": "pass",
+  "model": "facebook/dinov2-base",
+  "revision": "f9e44c814b77203eaa57a6bdbbd535f21ede1415",
+  "architecture": "DINOv2 ViT-B/14",
+  "checkpoint_files_sha256": {
+    "config.json": "f7ff4cfa73d2f70647dbf6950541ad25d73082d54c2e7e9bded160c7656b2a70",
+    "preprocessor_config.json": "14e780d86fa1861f8751f868d7f45425b5feb55c38ca26f152ca5097ab30f828",
+    "model.safetensors": "d73036b56966966d07975d696bde331762f37297e2f095de8cea0040c3aa0841"
+  },
+  "preprocessing": {
+    "_processor_class": null,
+    "image_processor_type": "BitImageProcessor",
+    "do_resize": true,
+    "size": {
+      "shortest_edge": 256
+    },
+    "resample": 3,
+    "do_center_crop": true,
+    "crop_size": {
+      "height": 224,
+      "width": 224
+    },
+    "do_rescale": true,
+    "rescale_factor": 0.00392156862745098,
+    "do_normalize": true,
+    "image_mean": [
+      0.485,
+      0.456,
+      0.406
+    ],
+    "image_std": [
+      0.229,
+      0.224,
+      0.225
+    ],
+    "do_convert_rgb": true
+  },
+  "extra_image_transform": "PIL Image.open from hash-verified bytes, convert RGB; no EXIF transpose",
+  "representation": "last_hidden_state[:, 0, :] CLS; no additional normalization",
+  "extraction_code_sha256": "dfab016cd1276829abf95cf3740c71ebd40d7c4d2472f0c3d4d1d9b14ad2892e",
+  "manifest_sha256": "cd5a0d164611498629189b5e071ade0dc5266c6647a9e6cbb622affff5d8d482",
+  "matched_dataset_sha256": "58e8da6bcf6cf73db1f7f1a05681d42dda24fd375787fa93764fd36a93c7f42d",
+  "tensor_path": "artifacts/dinov2_pv_canonical/pv_cls_features.pt",
+  "metadata_path": "artifacts/dinov2_pv_canonical/pv_cls_metadata.json",
+  "tensor_sha256": "0cce93ea82f1584bc4b18c9c848170517db060fa9600b567672de830792060c8",
+  "metadata_sha256": "f0bbef52573d0833a8f6fb7a0dd603c8a0936ce2f1a67350d973a61b0ef9d106",
+  "shape": [
+    8132,
+    768
+  ],
+  "dtype": "torch.float32",
+  "finite": true,
+  "nonzero": true,
+  "unique_ids": true,
+  "unique_row_indices": true,
+  "metadata_tensor_rows_match": true,
+  "matched_rows": 8096,
+  "matched_metadata_exact": true,
+  "split_counts": {
+    "validation": 1221,
+    "test": 1219,
+    "train": 5692
+  },
+  "norm_min": 44.658634185791016,
+  "norm_max": 48.839317321777344,
+  "historical_tensor_sha256": "fa7ba3b58b147b115922681619759d5774dc135e0da7cc8d37dc546ab7c9865f",
+  "historical_comparison_scope": "8132 PlantVillage IDs only, matched by ID; historical provenance unresolved",
+  "historical_exact_equal_rows": 0,
+  "historical_cosine_min": 0.9987761974334717,
+  "historical_cosine_mean": 0.9999145865440369,
+  "historical_cosine_median": 0.9999242424964905,
+  "historical_cosine_max": 0.9999774694442749,
+  "deterministic_algorithms": true,
+  "repeated_first_batch_exact": true,
+  "device": "mps",
+  "threads": 4,
+  "batch_size": 8,
+  "elapsed_seconds": 596.6160419580001,
+  "torch_version": "2.9.0",
+  "transformers_version": "4.57.1",
+  "pillow_version": "11.1.0",
+  "limitations": [
+    "Exact cross-hardware bitwise reproducibility is not guaranteed; runtime/device and software versions are recorded.",
+    "Historical cache provenance is unresolved; cosine comparison is descriptive only."
+  ],
+  "no_target_use": true,
+  "no_training": true,
+  "independent_repeat": {
+    "rows": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+    ],
+    "bitwise_equal": true,
+    "max_abs_difference": 0.0,
+    "device": "mps",
+    "batch_size": 8,
+    "image_sha256_rechecked": true
+  }
+}

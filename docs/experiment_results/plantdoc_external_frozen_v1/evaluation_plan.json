@@ -1,0 +1,27 @@
+{
+  "cohort_sha256": "edc62b79ba33714baeb4534c459f857b38352a2191200cea22eb50c2d700b4bc",
+  "frozen_config_sha256": "ea4cc0f81561ec8117ac1bfd0b4c65b7651599e8db091383aeb6a67d9ac0d52f",
+  "dino_sha256": "12dc720549a03a98cdf9cfd8cdda3db3b5a5a575b8874155ca3ef0109a91edf7",
+  "primary_models": [
+    "A",
+    "B",
+    "C"
+  ],
+  "secondary_models": [
+    "H",
+    "G",
+    "F"
+  ],
+  "seeds": [
+    42,
+    0,
+    1
+  ],
+  "comparison": "A B C H G F on exactly the same valid V2 semantic subset, source IDs sorted lexicographically; no metric before cohort is finalized",
+  "sensitivity": "A on entire supported PlantDoc cohort using identical selected checkpoints, compared to A matched subset",
+  "shuffle_F": "Within matched cohort, numpy default_rng(seed*1000+37) random ordering followed by a one-position cyclic shift; no fixed points; labels never used; save mapping before metrics",
+  "gap": "per-seed matched PV test macro-F1 minus same-method and seed matched PlantDoc macro-F1; aggregate mean and sample SD ddof=1",
+  "metrics": "same six-class sklearn macro F1, balanced accuracy, accuracy, per-class recall/F1 and confusion matrices as primary source protocol",
+  "decision": "No model adaptation or rerun based on PlantDoc; no distillation during evaluation",
+  "historical_exposure": "Prior PlantDoc visual baselines and domain-shift diagnostics exist; target not historically untouched."
+}

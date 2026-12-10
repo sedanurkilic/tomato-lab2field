@@ -1,0 +1,56 @@
+{
+  "model": "facebook/dinov2-base",
+  "revision": "f9e44c814b77203eaa57a6bdbbd535f21ede1415",
+  "pooling": "last hidden state CLS",
+  "normalization": "none, raw global output",
+  "preprocessing": {
+    "_processor_class": null,
+    "image_processor_type": "BitImageProcessor",
+    "do_resize": true,
+    "size": {
+      "shortest_edge": 256
+    },
+    "resample": 3,
+    "do_center_crop": true,
+    "crop_size": {
+      "height": 224,
+      "width": 224
+    },
+    "do_rescale": true,
+    "rescale_factor": 0.00392156862745098,
+    "do_normalize": true,
+    "image_mean": [
+      0.485,
+      0.456,
+      0.406
+    ],
+    "image_std": [
+      0.229,
+      0.224,
+      0.225
+    ],
+    "do_convert_rgb": true
+  },
+  "cohort_sha256": "58e8da6bcf6cf73db1f7f1a05681d42dda24fd375787fa93764fd36a93c7f42d",
+  "checkpoint_files_sha256": {
+    "config.json": "f7ff4cfa73d2f70647dbf6950541ad25d73082d54c2e7e9bded160c7656b2a70",
+    "preprocessor_config.json": "14e780d86fa1861f8751f868d7f45425b5feb55c38ca26f152ca5097ab30f828",
+    "model.safetensors": "d73036b56966966d07975d696bde331762f37297e2f095de8cea0040c3aa0841"
+  },
+  "shape": [
+    8096,
+    768
+  ],
+  "dtype": "torch.float32",
+  "device": "mps",
+  "repeat_first_batch_exact": true,
+  "torch": "2.9.0",
+  "transformers": "4.57.1",
+  "numpy": "2.2.4",
+  "python": "3.13.2",
+  "extraction_code_sha256": "2f88b65dbfb5577a129866226ee9b3300a944137e81b7582c247ee38c3f02928",
+  "elapsed_seconds": 0.0,
+  "artifact": "artifacts/pv_visual_foundation_benchmark_v2/features/dinov2_b.pt",
+  "artifact_sha256": "5e6ae9e7e4e49586440a3fa42993ea257f78c4f2062d8157a34cdca7d761f8d4",
+  "source_id_count": 8096
+}

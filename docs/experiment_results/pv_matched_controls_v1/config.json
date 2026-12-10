@@ -1,0 +1,13 @@
+{
+  "experiment_id": "pv_matched_controls_v1",
+  "primary_config": "docs/experiment_results/pv_matched_abc_v1/config.json",
+  "primary_config_sha256": "9386bf5b2f7eb2001b37cd5913be2682682dec960b1716d74efbdf1904ddb5c6",
+  "seeds": [42, 0, 1],
+  "D": "DINO: Linear(768,256), LayerNorm(256), GELU, Linear(256,256), GELU, Dropout(0.1), Linear(256,6)",
+  "E": "SigLIP: same single-modality head as D",
+  "F": "Same architecture as C, with independently permuted semantics within each split",
+  "permutation": "numpy default_rng(seed*1000 + split offset) random ordering and one-position cyclic shift; offsets train=11 validation=23 test=37; no fixed points; mapping destination ID -> semantic source ID",
+  "training_protocol": "Same AdamW, initialization, batch, early stopping, selection and deterministic CPU protocol as primary config.",
+  "test_policy": "evaluate each selected model on matched PV test once after validation selection",
+  "note": "D/E architecture is prescribed; it has fewer parameters than C/F, so it is a nonlinear capacity control rather than an exact parameter match."
+}

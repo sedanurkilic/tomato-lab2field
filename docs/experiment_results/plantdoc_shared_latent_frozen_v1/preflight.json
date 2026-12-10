@@ -1,0 +1,63 @@
+{
+  "status": "pass",
+  "cohort_n": 603,
+  "valid_n": 599,
+  "excluded_n": 4,
+  "cohort_sha256": "edc62b79ba33714baeb4534c459f857b38352a2191200cea22eb50c2d700b4bc",
+  "journal_sha256": "1d04891461ae74efc88d361571a2bba5ba520fe3fd521f953e14f3a6a3f29244",
+  "dino_sha256": "12dc720549a03a98cdf9cfd8cdda3db3b5a5a575b8874155ca3ef0109a91edf7",
+  "dino_shape": [
+    603,
+    768
+  ],
+  "dino_preprocessing_matches_pv": true,
+  "source_ids_unique_and_sorted": true,
+  "frozen_text_hashes_match_historical_records": true,
+  "class_mapping": "pass",
+  "valid_by_class": {
+    "Tomato___Septoria_leaf_spot": 150,
+    "Tomato___Tomato_mosaic_virus": 54,
+    "Tomato___Bacterial_spot": 107,
+    "Tomato___Leaf_Mold": 91,
+    "Tomato___Early_blight": 88,
+    "Tomato___Late_blight": 109
+  },
+  "checkpoint_sha256": {
+    "A2_42": "d5deca012c113d0d12919a7e7f05ce6975f7042287d4afe564cba9254c8d639c",
+    "A2_0": "ba2a3ef0d9532823ce1f8850c261d15cb97544d9cda3c464022c14c6e0536a31",
+    "A2_1": "f8f6c719a3bbce03cdfdb2c58117ce9ab719cdcbd01bd34279305680ad659bef",
+    "B2_42": "41f4ebc6b51203a4d8878d645321ae543e7c88623ad6264a40f34892376fb53a",
+    "B2_0": "dcad08e509ff0e7c81424f1214d711ee1d00af0b3652ffd60b091456538416f2",
+    "B2_1": "d38d992a716995b7e8aac124345c8b905aa1f0f54c994741ec6e69d0f9365da7",
+    "T_42": "c0bbe76fb0f86c50547525d86d7d91ac8e34e1e72d31181ea9d6db3f68658f4b",
+    "T_0": "5beaf8ae3eb11f8440654e4e549419f03ae176a881a2d19e69af7e907f7a8bf3",
+    "T_1": "cfa6d35d5659874f0a2c2115d87c8cd79c8aed61b8e5c3f3bd7426b387deaf7c",
+    "TS_42": "d97ce9e9f1d700f6eb50b15c7630748aecc62da066a68839621d8485d17a3a4e",
+    "TS_0": "b6f4d6599c372bd8834d9089907dd4be996d5268dcfc31f089d19bf403ecd810",
+    "TS_1": "9e102f05d1c0d08a87f9c5ba07023acf8c30df86975b6ed2249009f1572a4288"
+  },
+  "pv_selection_lock_sha256": "ef8daa367cc55218d670293345c0c7044c22456c557c7ccc741141eff03b3005",
+  "pv_config_sha256": "8ed530dcac9f36c1c2b57d94cfadeec1f8b0630ab1f836c644b7d3d7f097808a",
+  "gte_model": "Alibaba-NLP/gte-base-en-v1.5",
+  "gte_revision": "a829fd0e060bb84554da0dfd354d0de0f7712b7f",
+  "gte_file_sha256": {
+    "1_Pooling/config.json": "4bf279dd9204db673304cab6e7db8448f427412a0d87f04c3e19f1de55dd98cd",
+    "config.json": "238854682d429ce12c49ed3d1a31b6d1b9622d2afbcf50a17243da18926cbcab",
+    "model.safetensors": "c30d96b914af1a141db13075863e666dee17daa5f844d506e07c88cd9ab12d2b",
+    "modules.json": "8f4b264b80206c830bebbdcae377e137925650a433b689343a63bdc9b3145460",
+    "sentence_bert_config.json": "eb9b44b13c0f52a3b3685c3b1cbdea1ba8b04bea123b98f61610048940776eb1",
+    "special_tokens_map.json": "5d5b662e421ea9fac075174bb0688ee0d9431699900b90662acd44b2a350503a",
+    "tokenizer.json": "cb374d6bc042c22455946f4e09a89d29882a199fdaf8fb25be00dc8b8857a448",
+    "tokenizer_config.json": "1ca2f5edb2909927472409df7680004ba44f915c0412c71375acd859e7ab3bd6",
+    "vocab.txt": "07eced375cec144d27c900241f3e339478dec958f92fddbc551f295c992038a3"
+  },
+  "gte_code_manifest": {
+    "repository": "Alibaba-NLP/new-impl",
+    "revision": "40ced75c3017eb27626c9d4ea981bde21a2662f4",
+    "file_sha256": {
+      "configuration.py": "3411088045ffb8a9a0aa9936eae275896b39983a2ee5b08f091b44e6289e4fe4",
+      "modeling.py": "374670b416fcc82f081c9cd28b5fd61c2bd91bbe18eb4798fcc48a81f9c250a0"
+    },
+    "review": "Static inspection of imports and potentially executing/network APIs; no network/process/eval/open calls found; optional xformers import disabled by model config."
+  }
+}

@@ -1,0 +1,9 @@
+{
+  "original_selection_lock_sha256": "2b6f6b0f5c515340ea9787c2902b52c1026ff9f11d91d8e136b2b661e096903c",
+  "original_permutation_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "verified_permutation_sha256": "261b153e7e3dd8597f45cb0e2ed2c00045557821c7060d337e002d1d18c29a1a",
+  "pretraining_permutation_sha256": "261b153e7e3dd8597f45cb0e2ed2c00045557821c7060d337e002d1d18c29a1a",
+  "reason": "Original lock recorded empty-file digest for a nonempty mapping; verified original mapping against the pre-training digest and deterministic split-local derivation. Original selection lock and model choices are unchanged.",
+  "all_nine_checkpoint_hashes_and_validation_selections_verified": true,
+  "no_test_predictions_before_audit": true
+}

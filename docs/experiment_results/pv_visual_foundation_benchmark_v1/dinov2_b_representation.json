@@ -1,0 +1,45 @@
+{
+  "model": "facebook/dinov2-base",
+  "revision": "f9e44c814b77203eaa57a6bdbbd535f21ede1415",
+  "source_artifact": "artifacts/dinov2_pv_canonical/pv_cls_features.pt",
+  "source_sha256": "0cce93ea82f1584bc4b18c9c848170517db060fa9600b567672de830792060c8",
+  "cohort_sha256": "58e8da6bcf6cf73db1f7f1a05681d42dda24fd375787fa93764fd36a93c7f42d",
+  "pooling": "last hidden state CLS",
+  "normalization": "row-wise L2",
+  "shape": [
+    8096,
+    768
+  ],
+  "dtype": "torch.float32",
+  "preprocessing": {
+    "_processor_class": null,
+    "image_processor_type": "BitImageProcessor",
+    "do_resize": true,
+    "size": {
+      "shortest_edge": 256
+    },
+    "resample": 3,
+    "do_center_crop": true,
+    "crop_size": {
+      "height": 224,
+      "width": 224
+    },
+    "do_rescale": true,
+    "rescale_factor": 0.00392156862745098,
+    "do_normalize": true,
+    "image_mean": [
+      0.485,
+      0.456,
+      0.406
+    ],
+    "image_std": [
+      0.229,
+      0.224,
+      0.225
+    ],
+    "do_convert_rgb": true
+  },
+  "artifact": "artifacts/pv_visual_foundation_benchmark_v1/dinov2_b_matched_l2.pt",
+  "artifact_sha256": "d37156aff012e076cb124561655ccdc6a9300c05b5850f06925dfa88347fa84a",
+  "source_id_count": 8096
+}

@@ -1,0 +1,16 @@
+{
+  "status": "pass",
+  "matched_n": 599,
+  "full_n": 603,
+  "excluded_n": 4,
+  "all_checkpoint_hashes_verified": true,
+  "gte_sha256": "f0fb71ddcb21491a482a92faa8332bc036b5887cc8cb60f2d668addfe7432f75",
+  "gte_max_tokens": 79,
+  "gte_truncation": 0,
+  "source_and_text_mapping": "pass",
+  "all_prediction_metrics_recomputed": true,
+  "matched_full_A2_predictions_consistent": true,
+  "gap_arithmetic": "pass",
+  "permutation_no_fixed_points": true,
+  "historical_exposure": "post-hoc exploratory; not untouched confirmatory"
+}

@@ -1,0 +1,118 @@
+{
+  "type": "object",
+  "properties": {
+    "color_pattern": {
+      "type": "string",
+      "minLength": 1
+    },
+    "lesions_spots": {
+      "type": "string",
+      "minLength": 1
+    },
+    "center_border_internal_pattern": {
+      "type": "string",
+      "minLength": 1
+    },
+    "distribution": {
+      "type": "string",
+      "minLength": 1
+    },
+    "surface_deformation": {
+      "type": "string",
+      "minLength": 1
+    },
+    "overall_summary": {
+      "type": "string",
+      "minLength": 1
+    },
+    "lesion_count": {
+      "type": "string",
+      "enum": [
+        "none_visible",
+        "one",
+        "2_to_5",
+        "more_than_5",
+        "unknown"
+      ]
+    },
+    "lesion_relative_size": {
+      "type": "string",
+      "enum": [
+        "small",
+        "medium",
+        "large",
+        "mixed",
+        "unknown"
+      ]
+    },
+    "lesion_organization": {
+      "type": "string",
+      "enum": [
+        "separate",
+        "touching_or_merged",
+        "mixed",
+        "unknown"
+      ]
+    },
+    "boundary_definition": {
+      "type": "string",
+      "enum": [
+        "sharp",
+        "diffuse",
+        "mixed",
+        "unknown"
+      ]
+    },
+    "mottling_scale": {
+      "type": "string",
+      "enum": [
+        "fine",
+        "coarse",
+        "mixed",
+        "no_mottling_visible",
+        "unknown"
+      ]
+    },
+    "visibility": {
+      "type": "string",
+      "enum": [
+        "adequate",
+        "partly_occluded_or_cropped",
+        "insufficient"
+      ]
+    },
+    "symptom_distribution": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "enum": [
+          "localized",
+          "widespread",
+          "margin_or_tip",
+          "interior",
+          "vein_associated",
+          "interveinal",
+          "unknown"
+        ]
+      },
+      "minItems": 1,
+      "uniqueItems": true
+    }
+  },
+  "required": [
+    "color_pattern",
+    "lesions_spots",
+    "center_border_internal_pattern",
+    "distribution",
+    "surface_deformation",
+    "overall_summary",
+    "lesion_count",
+    "lesion_relative_size",
+    "lesion_organization",
+    "boundary_definition",
+    "mottling_scale",
+    "visibility",
+    "symptom_distribution"
+  ],
+  "additionalProperties": false
+}

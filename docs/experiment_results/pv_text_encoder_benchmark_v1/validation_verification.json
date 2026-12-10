@@ -1,0 +1,7 @@
+{
+  "validation_selection_sha256": "8d8a7556473f9ff00baad702ce089b2ad7671837420d7c1dcc0d6dc7ec722bc8",
+  "replayed_models": 15,
+  "ranking_exact": true,
+  "checkpoint_predictions_exact": true,
+  "test_labels_or_metrics_used": false
+}

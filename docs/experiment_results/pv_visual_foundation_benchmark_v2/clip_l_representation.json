@@ -1,0 +1,56 @@
+{
+  "model": "openai/clip-vit-large-patch14",
+  "revision": "32bd64288804d66eefd0ccbe215aa642df71cc41",
+  "pooling": "CLIP projected global image embedding",
+  "normalization": "none, raw global output",
+  "preprocessing": {
+    "_processor_class": null,
+    "do_resize": true,
+    "size": {
+      "shortest_edge": 224
+    },
+    "resample": 3,
+    "do_center_crop": true,
+    "crop_size": {
+      "height": 224,
+      "width": 224
+    },
+    "do_rescale": true,
+    "rescale_factor": 0.00392156862745098,
+    "do_normalize": true,
+    "image_mean": [
+      0.48145466,
+      0.4578275,
+      0.40821073
+    ],
+    "image_std": [
+      0.26862954,
+      0.26130258,
+      0.27577711
+    ],
+    "do_convert_rgb": true,
+    "image_processor_type": "CLIPImageProcessor"
+  },
+  "cohort_sha256": "58e8da6bcf6cf73db1f7f1a05681d42dda24fd375787fa93764fd36a93c7f42d",
+  "checkpoint_files_sha256": {
+    "config.json": "8a09b467700c58138c29d53c605b34ebc69beaadd13274a8a2af8ad2c2f4032a",
+    "preprocessor_config.json": "910e70b3956ac9879ebc90b22fb3bc8a75b6a0677814500101a4c072bd7857bd",
+    "model.safetensors": "a2bf730a0c7debf160f7a6b50b3aaf3703e7e88ac73de7a314903141db026dcb"
+  },
+  "shape": [
+    8096,
+    768
+  ],
+  "dtype": "torch.float32",
+  "device": "mps",
+  "repeat_first_batch_exact": true,
+  "torch": "2.9.0",
+  "transformers": "4.57.1",
+  "numpy": "2.2.4",
+  "python": "3.13.2",
+  "extraction_code_sha256": "0833af137cf266e6f199cb27a93fd90778e720c413917ffc8e9530b06905fe90",
+  "elapsed_seconds": 1144.3391359579982,
+  "artifact": "artifacts/pv_visual_foundation_benchmark_v2/features/clip_l.pt",
+  "artifact_sha256": "dfa8ad8c9ec5187554a58d162efa89fe2b0eab29ddb6ce20d889482b39c98d9a",
+  "source_id_count": 8096
+}

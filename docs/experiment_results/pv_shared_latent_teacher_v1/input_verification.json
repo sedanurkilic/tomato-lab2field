@@ -1,0 +1,27 @@
+{
+  "status": "pass",
+  "rows": 8096,
+  "split_counts": {
+    "validation": 1219,
+    "test": 1207,
+    "train": 5670
+  },
+  "dino_shape": [
+    8096,
+    768
+  ],
+  "gte_shape": [
+    8096,
+    768
+  ],
+  "source_mapping_sha256": "90520502193ad8c51e543071c8e5d8886f019365664f61dbe008c3ae35130d87",
+  "permutation_sha256": "261b153e7e3dd8597f45cb0e2ed2c00045557821c7060d337e002d1d18c29a1a",
+  "config_sha256": "8ed530dcac9f36c1c2b57d94cfadeec1f8b0630ab1f836c644b7d3d7f097808a",
+  "dino_sha256": "0cce93ea82f1584bc4b18c9c848170517db060fa9600b567672de830792060c8",
+  "gte_sha256": "3213f3486b7ec5e8398d5517259f83e797a2e32fb7abf8fc783b3cb376fb6448",
+  "training_code_sha256": "23de85599684aa27778fb0f1f30e82c3f8610ee23587243720b0289d92378980",
+  "model_code_sha256": "23c00d0f0363d6bc823108850ee632647c4d75f62774ec80ec4d83d68c68534c",
+  "python": "3.13.2 (v3.13.2:4f8bb3947cf, Feb  4 2025, 11:51:10) [Clang 15.0.0 (clang-1500.3.9.4)]",
+  "torch": "2.9.0",
+  "numpy": "2.2.4"
+}

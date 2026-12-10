@@ -1,0 +1,70 @@
+{
+  "protocol_sha256": "a89d2f25e877eb3dbbaa765683d53faa93a06824ecdb4eb9529830e0672a4427",
+  "checkpoint_sha256": {
+    "manifest": "cbb5f3b137e3ec37382e4b014f35fd373d319aab584084dac120455a560c19be",
+    "journal": "a6c7fb293ddb521afc17df4612a9d8f5387fd54f3d17967ac895f2196ee2c368",
+    "summary": "6308e72c3d443762b2f6d84a837913a1da731359ccdffad79b081f3a3184efe5"
+  },
+  "included": 8096,
+  "excluded": 36,
+  "historical_valid": 205,
+  "production_valid": 7891,
+  "excluded_by_category": {
+    "exhausted": 33,
+    "connection_error_quarantine": 1,
+    "terminal_http_500": 1,
+    "manual_interruption_quarantine": 1
+  },
+  "excluded_by_split_class": {
+    "train": {
+      "Tomato___Bacterial_spot": 4,
+      "Tomato___Early_blight": 6,
+      "Tomato___Late_blight": 11,
+      "Tomato___Leaf_Mold": 0,
+      "Tomato___Septoria_leaf_spot": 1,
+      "Tomato___Tomato_mosaic_virus": 0
+    },
+    "validation": {
+      "Tomato___Bacterial_spot": 0,
+      "Tomato___Early_blight": 1,
+      "Tomato___Late_blight": 0,
+      "Tomato___Leaf_Mold": 0,
+      "Tomato___Septoria_leaf_spot": 1,
+      "Tomato___Tomato_mosaic_virus": 0
+    },
+    "test": {
+      "Tomato___Bacterial_spot": 1,
+      "Tomato___Early_blight": 5,
+      "Tomato___Late_blight": 5,
+      "Tomato___Leaf_Mold": 0,
+      "Tomato___Septoria_leaf_spot": 1,
+      "Tomato___Tomato_mosaic_virus": 0
+    }
+  },
+  "excluded_by_split": {
+    "test": 12,
+    "train": 22,
+    "validation": 2
+  },
+  "included_by_split": {
+    "validation": 1219,
+    "test": 1207,
+    "train": 5670
+  },
+  "class_order": [
+    "Tomato___Bacterial_spot",
+    "Tomato___Early_blight",
+    "Tomato___Late_blight",
+    "Tomato___Leaf_Mold",
+    "Tomato___Septoria_leaf_spot",
+    "Tomato___Tomato_mosaic_virus"
+  ],
+  "matched_records_sha256": "58e8da6bcf6cf73db1f7f1a05681d42dda24fd375787fa93764fd36a93c7f42d",
+  "excluded_records_sha256": "9449f9b7c487d76a765f0fa058ff377af76b446c6d17007c31f2d52b0edaa357",
+  "ordering": "lexicographic source_image_id",
+  "dino_alignment": "PV metadata only; tensor integrity not yet verified",
+  "limitations": [
+    "Missingness is not assumed random.",
+    "Validation is not independent visual grounding."
+  ]
+}

@@ -1,0 +1,78 @@
+{
+  "extended_main_results.csv": {
+    "source": [
+      "../summary.json",
+      "../../pv_matched_controls_v1/summary.json",
+      "../../pv_matched_controls_v1/verification.json"
+    ],
+    "configuration": [
+      "../config.json",
+      "../../pv_matched_controls_v1/config.json"
+    ],
+    "generator": "scripts/build_pv_matched_control_assets.py",
+    "caption": "Matched PV test A\u2013F scores, mean \u00b1 sample SD.",
+    "interpretation": "D/E are nonlinear controls with 264,710 parameters versus C/F with 527,622.",
+    "limitation": "Seeds reuse the same test set; no significance inference."
+  },
+  "extended_seed_results.csv": {
+    "source": [
+      "../summary.json",
+      "../../pv_matched_controls_v1/summary.json",
+      "../../pv_matched_controls_v1/verification.json"
+    ],
+    "configuration": [
+      "../config.json",
+      "../../pv_matched_controls_v1/config.json"
+    ],
+    "generator": "scripts/build_pv_matched_control_assets.py",
+    "caption": "Matched PV validation selection and test metrics by seed.",
+    "interpretation": "Each model was selected using PV validation macro-F1.",
+    "limitation": "Three seeds are not independent test sets."
+  },
+  "extended_capacity_modality": {
+    "source": [
+      "../summary.json",
+      "../../pv_matched_controls_v1/summary.json",
+      "../../pv_matched_controls_v1/verification.json"
+    ],
+    "configuration": [
+      "../config.json",
+      "../../pv_matched_controls_v1/config.json"
+    ],
+    "generator": "scripts/build_pv_matched_control_assets.py",
+    "caption": "Matched PV test macro-F1 across A\u2013F; points are seeds and error bars sample SD.",
+    "interpretation": "D/E provide nonlinear single-modality controls; F uses splitwise shuffled semantics.",
+    "limitation": "D/E do not exactly match C/F parameter count."
+  },
+  "aligned_vs_shuffled": {
+    "source": [
+      "../summary.json",
+      "../../pv_matched_controls_v1/summary.json",
+      "../../pv_matched_controls_v1/verification.json"
+    ],
+    "configuration": [
+      "../config.json",
+      "../../pv_matched_controls_v1/config.json"
+    ],
+    "generator": "scripts/build_pv_matched_control_assets.py",
+    "caption": "Aligned versus splitwise-shuffled fusion macro-F1, paired by seed.",
+    "interpretation": "Lines show the direction and magnitude per seed.",
+    "limitation": "One deterministic shuffle per seed; shared test images."
+  },
+  "control_per_class_delta": {
+    "source": [
+      "../summary.json",
+      "../../pv_matched_controls_v1/summary.json",
+      "../../pv_matched_controls_v1/verification.json"
+    ],
+    "configuration": [
+      "../config.json",
+      "../../pv_matched_controls_v1/config.json"
+    ],
+    "generator": "scripts/build_pv_matched_control_assets.py",
+    "caption": "Per-class recall difference of aligned fusion versus D and F.",
+    "interpretation": "Bars show the mean and error bars sample SD across seeds.",
+    "limitation": "Class-level differences are descriptive and test set is reused."
+  },
+  "_generator_sha256": "1abe44ae1929027fc4f18b56f9db922fcdfddf55c5e72568d74fa7affae7cf07"
+}

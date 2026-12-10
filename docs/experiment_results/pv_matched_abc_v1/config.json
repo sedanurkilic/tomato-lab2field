@@ -1,0 +1,20 @@
+{
+  "experiment_id": "pv_matched_abc_v1",
+  "seeds": [42, 0, 1],
+  "classes": ["Tomato___Bacterial_spot", "Tomato___Early_blight", "Tomato___Late_blight", "Tomato___Leaf_Mold", "Tomato___Septoria_leaf_spot", "Tomato___Tomato_mosaic_virus"],
+  "architecture_A": "Linear(768,6), DINO CLS only",
+  "architecture_B": "Linear(768,6), SigLIP summary only",
+  "architecture_C": "Per branch Linear(768,256), LayerNorm, GELU; concatenate; Linear(512,256), GELU, Dropout(0.1), Linear(256,6)",
+  "optimizer": "AdamW", "learning_rate": 0.001, "weight_decay": 0.0001,
+  "loss": "cross_entropy", "batch_size": 256, "max_epochs": 50, "patience": 5,
+  "dropout_C": 0.1, "initialization": "PyTorch default, seed reset before each model",
+  "selection": "strict validation macro-F1 improvement; earliest epoch on ties; stop after 5 consecutive non-improvements",
+  "test_policy": "evaluate test only after selection per model/seed; A full-test inference reused for matched subset and sensitivity",
+  "device": "cpu", "threads": 1, "deterministic_algorithms": true,
+  "metrics": "six-class macro F1, balanced accuracy, accuracy, per-class recall and F1, confusion matrix; sklearn zero_division=0",
+  "aggregate": "arithmetic mean and sample standard deviation ddof=1",
+  "visual_sha256": "0cce93ea82f1584bc4b18c9c848170517db060fa9600b567672de830792060c8",
+  "semantic_sha256": "36729f33302de7267e3cf2cf7a2fc21df2ebc99d6c250f9eca6127d5fa59e2c2",
+  "cohort_sha256": "58e8da6bcf6cf73db1f7f1a05681d42dda24fd375787fa93764fd36a93c7f42d",
+  "limitations": ["Head capacity differs; C versus A alone does not establish complementarity.", "Three seeds are not a significance test.", "Descriptions have not been independently verified for grounding.", "Semantic exclusions need not be missing at random."]
+}

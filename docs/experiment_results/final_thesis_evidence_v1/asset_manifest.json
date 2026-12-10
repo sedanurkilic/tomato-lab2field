@@ -1,0 +1,1055 @@
+{
+  "package": "final_thesis_evidence_v1",
+  "generator": "scripts/build_final_thesis_package.py",
+  "generator_sha256": "de006e524e59abe9ab341dfa00f373cb20418bef01b901dbff3c9aba125b2630",
+  "source_artifacts": {
+    "pv_results": {
+      "path": "docs/experiment_results/pv_matched_abc_v1/summary.json",
+      "sha256": "3d5496bfca7ed74fac4cd2ce94214c63c7244d4053f9187a73f78fe0ab1df102"
+    },
+    "pv_config": {
+      "path": "docs/experiment_results/pv_matched_abc_v1/config.json",
+      "sha256": "9386bf5b2f7eb2001b37cd5913be2682682dec960b1716d74efbdf1904ddb5c6"
+    },
+    "controls": {
+      "path": "docs/experiment_results/pv_matched_controls_v1/summary.json",
+      "sha256": "a944e49c57446f818985b0751259b2b5c2eede9e30c62ab1f47ad5bc2126f741"
+    },
+    "control_config": {
+      "path": "docs/experiment_results/pv_matched_controls_v1/config.json",
+      "sha256": "4936bf929ace2dd9b610c8c074df2bba0ee9b75b0a8adad0b2427794eafb3caa"
+    },
+    "exact_controls": {
+      "path": "docs/experiment_results/pv_matched_exact_controls_v1/summary.json",
+      "sha256": "c4ecd14951ba18b306632b3b35063239ab8e5861bb3371c94615b498ba4d6225"
+    },
+    "exact_config": {
+      "path": "docs/experiment_results/pv_matched_exact_controls_v1/config.json",
+      "sha256": "d2ebe9bc06b8f8c157392ac3d60db0283303b6266160ec4b66de17b13993ea5c"
+    },
+    "pd_results": {
+      "path": "docs/experiment_results/plantdoc_external_frozen_v1/evaluation_summary.json",
+      "sha256": "32c86f6e54a9821912a2be2cfdf9e85221e0cf866f3c498109923dffdff5ddce"
+    },
+    "pd_verification": {
+      "path": "docs/experiment_results/plantdoc_external_frozen_v1/evaluation_verification.json",
+      "sha256": "104ea337d542a4b1f81094a184a6e01ddbebb4cce07ca41f54d69b385b25a568"
+    },
+    "pd_config": {
+      "path": "docs/experiment_results/plantdoc_external_frozen_v1/frozen_config.json",
+      "sha256": "ea4cc0f81561ec8117ac1bfd0b4c65b7651599e8db091383aeb6a67d9ac0d52f"
+    },
+    "pd_coverage": {
+      "path": "docs/experiment_results/plantdoc_external_frozen_v1/semantic_coverage_status.json",
+      "sha256": "7abb0d5a4726fee81cb25ac49c879e282d5bd2b6d8e0be47aa39be1ced1579f1"
+    },
+    "pd_semantic_verification": {
+      "path": "docs/experiment_results/plantdoc_external_frozen_v1/semantic_verification.json",
+      "sha256": "f1c4781a10de0727ace9c35e302b582f38d75828e4ffbed61ad543a4fdb636ae"
+    },
+    "pv_coverage": {
+      "path": "docs/experiment_results/pv_v2_matched_semantic_dataset/summary.json",
+      "sha256": "02b3beb2b1d4f83cdf588c5d8ce7c4fbbf405e19662e267de858ed3f80375921"
+    },
+    "pv_matched": {
+      "path": "docs/experiment_results/pv_v2_matched_semantic_dataset/matched_records.jsonl",
+      "sha256": "58e8da6bcf6cf73db1f7f1a05681d42dda24fd375787fa93764fd36a93c7f42d"
+    },
+    "pv_excluded": {
+      "path": "docs/experiment_results/pv_v2_matched_semantic_dataset/excluded_records.jsonl",
+      "sha256": "9449f9b7c487d76a765f0fa058ff377af76b446c6d17007c31f2d52b0edaa357"
+    },
+    "pd_cohort": {
+      "path": "docs/experiment_results/plantdoc_external_frozen_v1/cohort.jsonl",
+      "sha256": "edc62b79ba33714baeb4534c459f857b38352a2191200cea22eb50c2d700b4bc"
+    },
+    "pd_semantic_meta": {
+      "path": "artifacts/plantdoc_external_frozen_v1/siglip_semantics.json",
+      "sha256": "9e903d97b1ebc513d181a72147f292b6a9ec77e285ed5ce5e56c167c813e415c"
+    },
+    "dino_provenance": {
+      "path": "docs/experiment_results/dinov2_pv_canonical/summary.json",
+      "sha256": "1d2ad65a7caada57435330966299a5be3f902472e6b39f5f4894668ebffaa2a1"
+    },
+    "pv_siglip": {
+      "path": "docs/experiment_results/pv_v2_matched_semantic_dataset/siglip_extraction_summary.json",
+      "sha256": "dec205f6fb79a3db02dc52b0fe858b80893ce0a473942d5f670427b59ca1613b"
+    },
+    "pd_dino": {
+      "path": "docs/experiment_results/plantdoc_external_frozen_v1/dino_verification.json",
+      "sha256": "93ab80df190c35762cc1aceded3df6540f01ac14a3ccb68fecbb8e0cdf020d19"
+    },
+    "pv_generation": {
+      "path": "docs/experiment_results/pv_v2_full_semantic_coverage/generation_manifest.json",
+      "sha256": "cbb5f3b137e3ec37382e4b014f35fd373d319aab584084dac120455a560c19be"
+    }
+  },
+  "exact_configs": [
+    {
+      "path": "docs/experiment_results/pv_matched_abc_v1/config.json",
+      "sha256": "9386bf5b2f7eb2001b37cd5913be2682682dec960b1716d74efbdf1904ddb5c6"
+    },
+    {
+      "path": "docs/experiment_results/pv_matched_controls_v1/config.json",
+      "sha256": "4936bf929ace2dd9b610c8c074df2bba0ee9b75b0a8adad0b2427794eafb3caa"
+    },
+    {
+      "path": "docs/experiment_results/pv_matched_exact_controls_v1/config.json",
+      "sha256": "d2ebe9bc06b8f8c157392ac3d60db0283303b6266160ec4b66de17b13993ea5c"
+    },
+    {
+      "path": "docs/experiment_results/plantdoc_external_frozen_v1/frozen_config.json",
+      "sha256": "ea4cc0f81561ec8117ac1bfd0b4c65b7651599e8db091383aeb6a67d9ac0d52f"
+    }
+  ],
+  "assets": {
+    "01_dataset_coverage.csv": {
+      "output_sha256": "3c62cc4f5aaaeafceebcc770015569bb5bb93656d9a56110b3b35a163cf9667b",
+      "source_artifacts": [
+        {
+          "path": "docs/experiment_results/pv_v2_matched_semantic_dataset/summary.json",
+          "sha256": "02b3beb2b1d4f83cdf588c5d8ce7c4fbbf405e19662e267de858ed3f80375921"
+        },
+        {
+          "path": "docs/experiment_results/pv_v2_matched_semantic_dataset/matched_records.jsonl",
+          "sha256": "58e8da6bcf6cf73db1f7f1a05681d42dda24fd375787fa93764fd36a93c7f42d"
+        },
+        {
+          "path": "docs/experiment_results/pv_v2_matched_semantic_dataset/excluded_records.jsonl",
+          "sha256": "9449f9b7c487d76a765f0fa058ff377af76b446c6d17007c31f2d52b0edaa357"
+        },
+        {
+          "path": "docs/experiment_results/plantdoc_external_frozen_v1/semantic_coverage_status.json",
+          "sha256": "7abb0d5a4726fee81cb25ac49c879e282d5bd2b6d8e0be47aa39be1ced1579f1"
+        },
+        {
+          "path": "docs/experiment_results/plantdoc_external_frozen_v1/cohort.jsonl",
+          "sha256": "edc62b79ba33714baeb4534c459f857b38352a2191200cea22eb50c2d700b4bc"
+        },
+        {
+          "path": "artifacts/plantdoc_external_frozen_v1/siglip_semantics.json",
+          "sha256": "9e903d97b1ebc513d181a72147f292b6a9ec77e285ed5ce5e56c167c813e415c"
+        }
+      ],
+      "generating_script": "scripts/build_final_thesis_package.py",
+      "generating_script_sha256": "de006e524e59abe9ab341dfa00f373cb20418bef01b901dbff3c9aba125b2630",
+      "exact_config": [
+        {
+          "path": "docs/experiment_results/pv_matched_abc_v1/config.json",
+          "sha256": "9386bf5b2f7eb2001b37cd5913be2682682dec960b1716d74efbdf1904ddb5c6"
+        },
+        {
+          "path": "docs/experiment_results/pv_matched_controls_v1/config.json",
+          "sha256": "4936bf929ace2dd9b610c8c074df2bba0ee9b75b0a8adad0b2427794eafb3caa"
+        },
+        {
+          "path": "docs/experiment_results/pv_matched_exact_controls_v1/config.json",
+          "sha256": "d2ebe9bc06b8f8c157392ac3d60db0283303b6266160ec4b66de17b13993ea5c"
+        },
+        {
+          "path": "docs/experiment_results/plantdoc_external_frozen_v1/frozen_config.json",
+          "sha256": "ea4cc0f81561ec8117ac1bfd0b4c65b7651599e8db091383aeb6a67d9ac0d52f"
+        }
+      ],
+      "caption_draft": "Dataset and admissible semantic coverage by split.",
+      "interpretation_note": "The primary comparisons use the valid-semantics subsets.",
+      "limitation_note": "Exclusions may not be missing at random; PlantDoc has prior project exposure."
+    },
+    "02_pv_abc.csv": {
+      "output_sha256": "5a9250675a4c67002d0bfa06b98889caf53a0411f0c4c115bdd2428935253e50",
+      "source_artifacts": [
+        {
+          "path": "docs/experiment_results/pv_matched_abc_v1/summary.json",
+          "sha256": "3d5496bfca7ed74fac4cd2ce94214c63c7244d4053f9187a73f78fe0ab1df102"
+        }
+      ],
+      "generating_script": "scripts/build_final_thesis_package.py",
+      "generating_script_sha256": "de006e524e59abe9ab341dfa00f373cb20418bef01b901dbff3c9aba125b2630",
+      "exact_config": [
+        {
+          "path": "docs/experiment_results/pv_matched_abc_v1/config.json",
+          "sha256": "9386bf5b2f7eb2001b37cd5913be2682682dec960b1716d74efbdf1904ddb5c6"
+        },
+        {
+          "path": "docs/experiment_results/pv_matched_controls_v1/config.json",
+          "sha256": "4936bf929ace2dd9b610c8c074df2bba0ee9b75b0a8adad0b2427794eafb3caa"
+        },
+        {
+          "path": "docs/experiment_results/pv_matched_exact_controls_v1/config.json",
+          "sha256": "d2ebe9bc06b8f8c157392ac3d60db0283303b6266160ec4b66de17b13993ea5c"
+        },
+        {
+          "path": "docs/experiment_results/plantdoc_external_frozen_v1/frozen_config.json",
+          "sha256": "ea4cc0f81561ec8117ac1bfd0b4c65b7651599e8db091383aeb6a67d9ac0d52f"
+        }
+      ],
+      "caption_draft": "Matched PlantVillage A/B/C test performance.",
+      "interpretation_note": "Fusion exceeds the linear visual probe on the matched source set.",
+      "limitation_note": "Different head capacity and shared test images limit interpretation."
+    },
+    "03_capacity_controls.csv": {
+      "output_sha256": "23a29d325ef12d1d5be383a1afbf427c146aa6b7f32d4907e589cb15784f15b8",
+      "source_artifacts": [
+        {
+          "path": "docs/experiment_results/pv_matched_abc_v1/summary.json",
+          "sha256": "3d5496bfca7ed74fac4cd2ce94214c63c7244d4053f9187a73f78fe0ab1df102"
+        },
+        {
+          "path": "docs/experiment_results/pv_matched_controls_v1/summary.json",
+          "sha256": "a944e49c57446f818985b0751259b2b5c2eede9e30c62ab1f47ad5bc2126f741"
+        },
+        {
+          "path": "docs/experiment_results/pv_matched_exact_controls_v1/summary.json",
+          "sha256": "c4ecd14951ba18b306632b3b35063239ab8e5861bb3371c94615b498ba4d6225"
+        }
+      ],
+      "generating_script": "scripts/build_final_thesis_package.py",
+      "generating_script_sha256": "de006e524e59abe9ab341dfa00f373cb20418bef01b901dbff3c9aba125b2630",
+      "exact_config": [
+        {
+          "path": "docs/experiment_results/pv_matched_abc_v1/config.json",
+          "sha256": "9386bf5b2f7eb2001b37cd5913be2682682dec960b1716d74efbdf1904ddb5c6"
+        },
+        {
+          "path": "docs/experiment_results/pv_matched_controls_v1/config.json",
+          "sha256": "4936bf929ace2dd9b610c8c074df2bba0ee9b75b0a8adad0b2427794eafb3caa"
+        },
+        {
+          "path": "docs/experiment_results/pv_matched_exact_controls_v1/config.json",
+          "sha256": "d2ebe9bc06b8f8c157392ac3d60db0283303b6266160ec4b66de17b13993ea5c"
+        },
+        {
+          "path": "docs/experiment_results/plantdoc_external_frozen_v1/frozen_config.json",
+          "sha256": "ea4cc0f81561ec8117ac1bfd0b4c65b7651599e8db091383aeb6a67d9ac0d52f"
+        }
+      ],
+      "caption_draft": "Matched PlantVillage A\u2013H capacity and modality controls.",
+      "interpretation_note": "H/G/F match the fusion architecture and parameter count.",
+      "limitation_note": "G\u2019s zero input makes second-branch input weights functionally inactive; seeds reuse test images."
+    },
+    "04_pv_plantdoc_robustness.csv": {
+      "output_sha256": "59102b21d8a86d2d94bbc593bce7619af65acc86ab258fc9f315dc374ecbce6f",
+      "source_artifacts": [
+        {
+          "path": "docs/experiment_results/plantdoc_external_frozen_v1/evaluation_summary.json",
+          "sha256": "32c86f6e54a9821912a2be2cfdf9e85221e0cf866f3c498109923dffdff5ddce"
+        }
+      ],
+      "generating_script": "scripts/build_final_thesis_package.py",
+      "generating_script_sha256": "de006e524e59abe9ab341dfa00f373cb20418bef01b901dbff3c9aba125b2630",
+      "exact_config": [
+        {
+          "path": "docs/experiment_results/pv_matched_abc_v1/config.json",
+          "sha256": "9386bf5b2f7eb2001b37cd5913be2682682dec960b1716d74efbdf1904ddb5c6"
+        },
+        {
+          "path": "docs/experiment_results/pv_matched_controls_v1/config.json",
+          "sha256": "4936bf929ace2dd9b610c8c074df2bba0ee9b75b0a8adad0b2427794eafb3caa"
+        },
+        {
+          "path": "docs/experiment_results/pv_matched_exact_controls_v1/config.json",
+          "sha256": "d2ebe9bc06b8f8c157392ac3d60db0283303b6266160ec4b66de17b13993ea5c"
+        },
+        {
+          "path": "docs/experiment_results/plantdoc_external_frozen_v1/frozen_config.json",
+          "sha256": "ea4cc0f81561ec8117ac1bfd0b4c65b7651599e8db091383aeb6a67d9ac0d52f"
+        }
+      ],
+      "caption_draft": "Matched PV and PlantDoc macro-F1 and paired domain gap.",
+      "interpretation_note": "C does not beat A on mean PlantDoc macro-F1 and has a larger mean gap.",
+      "limitation_note": "B starts from much lower PV performance; a smaller gap alone does not establish robustness."
+    },
+    "05_plantdoc_seed_results.csv": {
+      "output_sha256": "f1b2cb4c973758d6746aab9a5349548d16e7630f2f4961879cf3c6b820cdb97e",
+      "source_artifacts": [
+        {
+          "path": "docs/experiment_results/plantdoc_external_frozen_v1/evaluation_summary.json",
+          "sha256": "32c86f6e54a9821912a2be2cfdf9e85221e0cf866f3c498109923dffdff5ddce"
+        }
+      ],
+      "generating_script": "scripts/build_final_thesis_package.py",
+      "generating_script_sha256": "de006e524e59abe9ab341dfa00f373cb20418bef01b901dbff3c9aba125b2630",
+      "exact_config": [
+        {
+          "path": "docs/experiment_results/pv_matched_abc_v1/config.json",
+          "sha256": "9386bf5b2f7eb2001b37cd5913be2682682dec960b1716d74efbdf1904ddb5c6"
+        },
+        {
+          "path": "docs/experiment_results/pv_matched_controls_v1/config.json",
+          "sha256": "4936bf929ace2dd9b610c8c074df2bba0ee9b75b0a8adad0b2427794eafb3caa"
+        },
+        {
+          "path": "docs/experiment_results/pv_matched_exact_controls_v1/config.json",
+          "sha256": "d2ebe9bc06b8f8c157392ac3d60db0283303b6266160ec4b66de17b13993ea5c"
+        },
+        {
+          "path": "docs/experiment_results/plantdoc_external_frozen_v1/frozen_config.json",
+          "sha256": "ea4cc0f81561ec8117ac1bfd0b4c65b7651599e8db091383aeb6a67d9ac0d52f"
+        }
+      ],
+      "caption_draft": "PlantDoc metrics and PV gap for each selected checkpoint.",
+      "interpretation_note": "All compared arms use the same 599 target IDs.",
+      "limitation_note": "Seeds are not independent target samples."
+    },
+    "06_per_class_pv_plantdoc.csv": {
+      "output_sha256": "200c22596ddbaf855af1db28c5cb37f8b194ee5ad5314eb3594de5a6522b064b",
+      "source_artifacts": [
+        {
+          "path": "docs/experiment_results/pv_matched_abc_v1/summary.json",
+          "sha256": "3d5496bfca7ed74fac4cd2ce94214c63c7244d4053f9187a73f78fe0ab1df102"
+        },
+        {
+          "path": "docs/experiment_results/pv_matched_controls_v1/summary.json",
+          "sha256": "a944e49c57446f818985b0751259b2b5c2eede9e30c62ab1f47ad5bc2126f741"
+        },
+        {
+          "path": "docs/experiment_results/pv_matched_exact_controls_v1/summary.json",
+          "sha256": "c4ecd14951ba18b306632b3b35063239ab8e5861bb3371c94615b498ba4d6225"
+        },
+        {
+          "path": "docs/experiment_results/plantdoc_external_frozen_v1/evaluation_summary.json",
+          "sha256": "32c86f6e54a9821912a2be2cfdf9e85221e0cf866f3c498109923dffdff5ddce"
+        }
+      ],
+      "generating_script": "scripts/build_final_thesis_package.py",
+      "generating_script_sha256": "de006e524e59abe9ab341dfa00f373cb20418bef01b901dbff3c9aba125b2630",
+      "exact_config": [
+        {
+          "path": "docs/experiment_results/pv_matched_abc_v1/config.json",
+          "sha256": "9386bf5b2f7eb2001b37cd5913be2682682dec960b1716d74efbdf1904ddb5c6"
+        },
+        {
+          "path": "docs/experiment_results/pv_matched_controls_v1/config.json",
+          "sha256": "4936bf929ace2dd9b610c8c074df2bba0ee9b75b0a8adad0b2427794eafb3caa"
+        },
+        {
+          "path": "docs/experiment_results/pv_matched_exact_controls_v1/config.json",
+          "sha256": "d2ebe9bc06b8f8c157392ac3d60db0283303b6266160ec4b66de17b13993ea5c"
+        },
+        {
+          "path": "docs/experiment_results/plantdoc_external_frozen_v1/frozen_config.json",
+          "sha256": "ea4cc0f81561ec8117ac1bfd0b4c65b7651599e8db091383aeb6a67d9ac0d52f"
+        }
+      ],
+      "caption_draft": "Per-class source and target recall and F1.",
+      "interpretation_note": "Effects vary substantially across classes.",
+      "limitation_note": "Domain class distributions differ; seed estimates share examples."
+    },
+    "07_semantic_exclusions.csv": {
+      "output_sha256": "6d1f2e175e8f5440de7128169ccb0b670b859b58781d4a64d8aa02d0fa77d66c",
+      "source_artifacts": [
+        {
+          "path": "docs/experiment_results/pv_v2_matched_semantic_dataset/matched_records.jsonl",
+          "sha256": "58e8da6bcf6cf73db1f7f1a05681d42dda24fd375787fa93764fd36a93c7f42d"
+        },
+        {
+          "path": "docs/experiment_results/pv_v2_matched_semantic_dataset/excluded_records.jsonl",
+          "sha256": "9449f9b7c487d76a765f0fa058ff377af76b446c6d17007c31f2d52b0edaa357"
+        },
+        {
+          "path": "docs/experiment_results/plantdoc_external_frozen_v1/cohort.jsonl",
+          "sha256": "edc62b79ba33714baeb4534c459f857b38352a2191200cea22eb50c2d700b4bc"
+        },
+        {
+          "path": "artifacts/plantdoc_external_frozen_v1/siglip_semantics.json",
+          "sha256": "9e903d97b1ebc513d181a72147f292b6a9ec77e285ed5ce5e56c167c813e415c"
+        }
+      ],
+      "generating_script": "scripts/build_final_thesis_package.py",
+      "generating_script_sha256": "de006e524e59abe9ab341dfa00f373cb20418bef01b901dbff3c9aba125b2630",
+      "exact_config": [
+        {
+          "path": "docs/experiment_results/pv_matched_abc_v1/config.json",
+          "sha256": "9386bf5b2f7eb2001b37cd5913be2682682dec960b1716d74efbdf1904ddb5c6"
+        },
+        {
+          "path": "docs/experiment_results/pv_matched_controls_v1/config.json",
+          "sha256": "4936bf929ace2dd9b610c8c074df2bba0ee9b75b0a8adad0b2427794eafb3caa"
+        },
+        {
+          "path": "docs/experiment_results/pv_matched_exact_controls_v1/config.json",
+          "sha256": "d2ebe9bc06b8f8c157392ac3d60db0283303b6266160ec4b66de17b13993ea5c"
+        },
+        {
+          "path": "docs/experiment_results/plantdoc_external_frozen_v1/frozen_config.json",
+          "sha256": "ea4cc0f81561ec8117ac1bfd0b4c65b7651599e8db091383aeb6a67d9ac0d52f"
+        }
+      ],
+      "caption_draft": "Semantic coverage and exclusions by domain and class.",
+      "interpretation_note": "Both domains include only frozen-validator passes in matched evaluation.",
+      "limitation_note": "The missingness process may be nonrandom; validation does not verify visual grounding."
+    },
+    "08_model_feature_provenance.csv": {
+      "output_sha256": "8d429dc416318d149b166bc884d86226df19f983946faf45ae2ab152e15ff392",
+      "source_artifacts": [
+        {
+          "path": "docs/experiment_results/dinov2_pv_canonical/summary.json",
+          "sha256": "1d2ad65a7caada57435330966299a5be3f902472e6b39f5f4894668ebffaa2a1"
+        },
+        {
+          "path": "docs/experiment_results/pv_v2_matched_semantic_dataset/siglip_extraction_summary.json",
+          "sha256": "dec205f6fb79a3db02dc52b0fe858b80893ce0a473942d5f670427b59ca1613b"
+        },
+        {
+          "path": "docs/experiment_results/plantdoc_external_frozen_v1/dino_verification.json",
+          "sha256": "93ab80df190c35762cc1aceded3df6540f01ac14a3ccb68fecbb8e0cdf020d19"
+        },
+        {
+          "path": "docs/experiment_results/plantdoc_external_frozen_v1/evaluation_summary.json",
+          "sha256": "32c86f6e54a9821912a2be2cfdf9e85221e0cf866f3c498109923dffdff5ddce"
+        },
+        {
+          "path": "docs/experiment_results/plantdoc_external_frozen_v1/frozen_config.json",
+          "sha256": "ea4cc0f81561ec8117ac1bfd0b4c65b7651599e8db091383aeb6a67d9ac0d52f"
+        },
+        {
+          "path": "docs/experiment_results/pv_v2_full_semantic_coverage/generation_manifest.json",
+          "sha256": "cbb5f3b137e3ec37382e4b014f35fd373d319aab584084dac120455a560c19be"
+        }
+      ],
+      "generating_script": "scripts/build_final_thesis_package.py",
+      "generating_script_sha256": "de006e524e59abe9ab341dfa00f373cb20418bef01b901dbff3c9aba125b2630",
+      "exact_config": [
+        {
+          "path": "docs/experiment_results/pv_matched_abc_v1/config.json",
+          "sha256": "9386bf5b2f7eb2001b37cd5913be2682682dec960b1716d74efbdf1904ddb5c6"
+        },
+        {
+          "path": "docs/experiment_results/pv_matched_controls_v1/config.json",
+          "sha256": "4936bf929ace2dd9b610c8c074df2bba0ee9b75b0a8adad0b2427794eafb3caa"
+        },
+        {
+          "path": "docs/experiment_results/pv_matched_exact_controls_v1/config.json",
+          "sha256": "d2ebe9bc06b8f8c157392ac3d60db0283303b6266160ec4b66de17b13993ea5c"
+        },
+        {
+          "path": "docs/experiment_results/plantdoc_external_frozen_v1/frozen_config.json",
+          "sha256": "ea4cc0f81561ec8117ac1bfd0b4c65b7651599e8db091383aeb6a67d9ac0d52f"
+        }
+      ],
+      "caption_draft": "Frozen model and feature provenance.",
+      "interpretation_note": "Both domains use the canonical frozen DINO and semantic encoding choices.",
+      "limitation_note": "Hashes identify the indicated files; generated text grounding is not independently verified."
+    },
+    "01_experimental_pipeline.png": {
+      "output_sha256": "be97192c90885ffabf5b739775d0bede31a216d87f7385cb2713e8421b03ee56",
+      "source_artifacts": [
+        {
+          "path": "docs/experiment_results/pv_matched_abc_v1/config.json",
+          "sha256": "9386bf5b2f7eb2001b37cd5913be2682682dec960b1716d74efbdf1904ddb5c6"
+        },
+        {
+          "path": "docs/experiment_results/plantdoc_external_frozen_v1/frozen_config.json",
+          "sha256": "ea4cc0f81561ec8117ac1bfd0b4c65b7651599e8db091383aeb6a67d9ac0d52f"
+        }
+      ],
+      "generating_script": "scripts/build_final_thesis_package.py",
+      "generating_script_sha256": "de006e524e59abe9ab341dfa00f373cb20418bef01b901dbff3c9aba125b2630",
+      "exact_config": [
+        {
+          "path": "docs/experiment_results/pv_matched_abc_v1/config.json",
+          "sha256": "9386bf5b2f7eb2001b37cd5913be2682682dec960b1716d74efbdf1904ddb5c6"
+        },
+        {
+          "path": "docs/experiment_results/pv_matched_controls_v1/config.json",
+          "sha256": "4936bf929ace2dd9b610c8c074df2bba0ee9b75b0a8adad0b2427794eafb3caa"
+        },
+        {
+          "path": "docs/experiment_results/pv_matched_exact_controls_v1/config.json",
+          "sha256": "d2ebe9bc06b8f8c157392ac3d60db0283303b6266160ec4b66de17b13993ea5c"
+        },
+        {
+          "path": "docs/experiment_results/plantdoc_external_frozen_v1/frozen_config.json",
+          "sha256": "ea4cc0f81561ec8117ac1bfd0b4c65b7651599e8db091383aeb6a67d9ac0d52f"
+        }
+      ],
+      "caption_draft": "Frozen source development and external evaluation pipeline.",
+      "interpretation_note": "Target evaluation follows source checkpoint selection.",
+      "limitation_note": "PlantDoc has prior project exposure; generated descriptions are not independently grounded."
+    },
+    "01_experimental_pipeline.svg": {
+      "output_sha256": "856a11d686f15227efe6b3816827ed68974134403249d24c923a56f16e5a879b",
+      "source_artifacts": [
+        {
+          "path": "docs/experiment_results/pv_matched_abc_v1/config.json",
+          "sha256": "9386bf5b2f7eb2001b37cd5913be2682682dec960b1716d74efbdf1904ddb5c6"
+        },
+        {
+          "path": "docs/experiment_results/plantdoc_external_frozen_v1/frozen_config.json",
+          "sha256": "ea4cc0f81561ec8117ac1bfd0b4c65b7651599e8db091383aeb6a67d9ac0d52f"
+        }
+      ],
+      "generating_script": "scripts/build_final_thesis_package.py",
+      "generating_script_sha256": "de006e524e59abe9ab341dfa00f373cb20418bef01b901dbff3c9aba125b2630",
+      "exact_config": [
+        {
+          "path": "docs/experiment_results/pv_matched_abc_v1/config.json",
+          "sha256": "9386bf5b2f7eb2001b37cd5913be2682682dec960b1716d74efbdf1904ddb5c6"
+        },
+        {
+          "path": "docs/experiment_results/pv_matched_controls_v1/config.json",
+          "sha256": "4936bf929ace2dd9b610c8c074df2bba0ee9b75b0a8adad0b2427794eafb3caa"
+        },
+        {
+          "path": "docs/experiment_results/pv_matched_exact_controls_v1/config.json",
+          "sha256": "d2ebe9bc06b8f8c157392ac3d60db0283303b6266160ec4b66de17b13993ea5c"
+        },
+        {
+          "path": "docs/experiment_results/plantdoc_external_frozen_v1/frozen_config.json",
+          "sha256": "ea4cc0f81561ec8117ac1bfd0b4c65b7651599e8db091383aeb6a67d9ac0d52f"
+        }
+      ],
+      "caption_draft": "Frozen source development and external evaluation pipeline.",
+      "interpretation_note": "Target evaluation follows source checkpoint selection.",
+      "limitation_note": "PlantDoc has prior project exposure; generated descriptions are not independently grounded."
+    },
+    "02_pv_abc.png": {
+      "output_sha256": "5df2e2f4988e7e598ef045c6f891cacba1c23aa5212ba5a6e241b96a81da9998",
+      "source_artifacts": [
+        {
+          "path": "docs/experiment_results/pv_matched_abc_v1/summary.json",
+          "sha256": "3d5496bfca7ed74fac4cd2ce94214c63c7244d4053f9187a73f78fe0ab1df102"
+        }
+      ],
+      "generating_script": "scripts/build_final_thesis_package.py",
+      "generating_script_sha256": "de006e524e59abe9ab341dfa00f373cb20418bef01b901dbff3c9aba125b2630",
+      "exact_config": [
+        {
+          "path": "docs/experiment_results/pv_matched_abc_v1/config.json",
+          "sha256": "9386bf5b2f7eb2001b37cd5913be2682682dec960b1716d74efbdf1904ddb5c6"
+        },
+        {
+          "path": "docs/experiment_results/pv_matched_controls_v1/config.json",
+          "sha256": "4936bf929ace2dd9b610c8c074df2bba0ee9b75b0a8adad0b2427794eafb3caa"
+        },
+        {
+          "path": "docs/experiment_results/pv_matched_exact_controls_v1/config.json",
+          "sha256": "d2ebe9bc06b8f8c157392ac3d60db0283303b6266160ec4b66de17b13993ea5c"
+        },
+        {
+          "path": "docs/experiment_results/plantdoc_external_frozen_v1/frozen_config.json",
+          "sha256": "ea4cc0f81561ec8117ac1bfd0b4c65b7651599e8db091383aeb6a67d9ac0d52f"
+        }
+      ],
+      "caption_draft": "Matched PV test macro-F1.",
+      "interpretation_note": "C exceeds A for each seed under the frozen training protocol.",
+      "limitation_note": "Head capacity differs. Seed observations reuse the same test images; no significance claim."
+    },
+    "02_pv_abc.svg": {
+      "output_sha256": "168d970cb0d178bd0c0abb4cb05b5f1b872dc49295ee68e9e6b3ff4a11778f5f",
+      "source_artifacts": [
+        {
+          "path": "docs/experiment_results/pv_matched_abc_v1/summary.json",
+          "sha256": "3d5496bfca7ed74fac4cd2ce94214c63c7244d4053f9187a73f78fe0ab1df102"
+        }
+      ],
+      "generating_script": "scripts/build_final_thesis_package.py",
+      "generating_script_sha256": "de006e524e59abe9ab341dfa00f373cb20418bef01b901dbff3c9aba125b2630",
+      "exact_config": [
+        {
+          "path": "docs/experiment_results/pv_matched_abc_v1/config.json",
+          "sha256": "9386bf5b2f7eb2001b37cd5913be2682682dec960b1716d74efbdf1904ddb5c6"
+        },
+        {
+          "path": "docs/experiment_results/pv_matched_controls_v1/config.json",
+          "sha256": "4936bf929ace2dd9b610c8c074df2bba0ee9b75b0a8adad0b2427794eafb3caa"
+        },
+        {
+          "path": "docs/experiment_results/pv_matched_exact_controls_v1/config.json",
+          "sha256": "d2ebe9bc06b8f8c157392ac3d60db0283303b6266160ec4b66de17b13993ea5c"
+        },
+        {
+          "path": "docs/experiment_results/plantdoc_external_frozen_v1/frozen_config.json",
+          "sha256": "ea4cc0f81561ec8117ac1bfd0b4c65b7651599e8db091383aeb6a67d9ac0d52f"
+        }
+      ],
+      "caption_draft": "Matched PV test macro-F1.",
+      "interpretation_note": "C exceeds A for each seed under the frozen training protocol.",
+      "limitation_note": "Head capacity differs. Seed observations reuse the same test images; no significance claim."
+    },
+    "03_capacity_controls.png": {
+      "output_sha256": "0dc39f615c21950e98dfb5c6df99d49c2cd15a530a4dbf33eefef2a2641c39a1",
+      "source_artifacts": [
+        {
+          "path": "docs/experiment_results/pv_matched_abc_v1/summary.json",
+          "sha256": "3d5496bfca7ed74fac4cd2ce94214c63c7244d4053f9187a73f78fe0ab1df102"
+        },
+        {
+          "path": "docs/experiment_results/pv_matched_controls_v1/summary.json",
+          "sha256": "a944e49c57446f818985b0751259b2b5c2eede9e30c62ab1f47ad5bc2126f741"
+        },
+        {
+          "path": "docs/experiment_results/pv_matched_exact_controls_v1/summary.json",
+          "sha256": "c4ecd14951ba18b306632b3b35063239ab8e5861bb3371c94615b498ba4d6225"
+        }
+      ],
+      "generating_script": "scripts/build_final_thesis_package.py",
+      "generating_script_sha256": "de006e524e59abe9ab341dfa00f373cb20418bef01b901dbff3c9aba125b2630",
+      "exact_config": [
+        {
+          "path": "docs/experiment_results/pv_matched_abc_v1/config.json",
+          "sha256": "9386bf5b2f7eb2001b37cd5913be2682682dec960b1716d74efbdf1904ddb5c6"
+        },
+        {
+          "path": "docs/experiment_results/pv_matched_controls_v1/config.json",
+          "sha256": "4936bf929ace2dd9b610c8c074df2bba0ee9b75b0a8adad0b2427794eafb3caa"
+        },
+        {
+          "path": "docs/experiment_results/pv_matched_exact_controls_v1/config.json",
+          "sha256": "d2ebe9bc06b8f8c157392ac3d60db0283303b6266160ec4b66de17b13993ea5c"
+        },
+        {
+          "path": "docs/experiment_results/plantdoc_external_frozen_v1/frozen_config.json",
+          "sha256": "ea4cc0f81561ec8117ac1bfd0b4c65b7651599e8db091383aeb6a67d9ac0d52f"
+        }
+      ],
+      "caption_draft": "PV A\u2013H capacity and modality controls.",
+      "interpretation_note": "Exact-architecture H/G narrow or remove the apparent advantage.",
+      "limitation_note": "The G zero-input branch has functionally inactive input weights. Seed observations reuse the same test images; no significance claim."
+    },
+    "03_capacity_controls.svg": {
+      "output_sha256": "8ef5d7a175c6930c0255b6053e3dde6a5018a4cea4e3a8f09ac08141b8dc8a3d",
+      "source_artifacts": [
+        {
+          "path": "docs/experiment_results/pv_matched_abc_v1/summary.json",
+          "sha256": "3d5496bfca7ed74fac4cd2ce94214c63c7244d4053f9187a73f78fe0ab1df102"
+        },
+        {
+          "path": "docs/experiment_results/pv_matched_controls_v1/summary.json",
+          "sha256": "a944e49c57446f818985b0751259b2b5c2eede9e30c62ab1f47ad5bc2126f741"
+        },
+        {
+          "path": "docs/experiment_results/pv_matched_exact_controls_v1/summary.json",
+          "sha256": "c4ecd14951ba18b306632b3b35063239ab8e5861bb3371c94615b498ba4d6225"
+        }
+      ],
+      "generating_script": "scripts/build_final_thesis_package.py",
+      "generating_script_sha256": "de006e524e59abe9ab341dfa00f373cb20418bef01b901dbff3c9aba125b2630",
+      "exact_config": [
+        {
+          "path": "docs/experiment_results/pv_matched_abc_v1/config.json",
+          "sha256": "9386bf5b2f7eb2001b37cd5913be2682682dec960b1716d74efbdf1904ddb5c6"
+        },
+        {
+          "path": "docs/experiment_results/pv_matched_controls_v1/config.json",
+          "sha256": "4936bf929ace2dd9b610c8c074df2bba0ee9b75b0a8adad0b2427794eafb3caa"
+        },
+        {
+          "path": "docs/experiment_results/pv_matched_exact_controls_v1/config.json",
+          "sha256": "d2ebe9bc06b8f8c157392ac3d60db0283303b6266160ec4b66de17b13993ea5c"
+        },
+        {
+          "path": "docs/experiment_results/plantdoc_external_frozen_v1/frozen_config.json",
+          "sha256": "ea4cc0f81561ec8117ac1bfd0b4c65b7651599e8db091383aeb6a67d9ac0d52f"
+        }
+      ],
+      "caption_draft": "PV A\u2013H capacity and modality controls.",
+      "interpretation_note": "Exact-architecture H/G narrow or remove the apparent advantage.",
+      "limitation_note": "The G zero-input branch has functionally inactive input weights. Seed observations reuse the same test images; no significance claim."
+    },
+    "04_domain_gap.png": {
+      "output_sha256": "95a265b791233171c74861e87a10cd079a03a61f00ec291e70b9a5fafb1db755",
+      "source_artifacts": [
+        {
+          "path": "docs/experiment_results/plantdoc_external_frozen_v1/evaluation_summary.json",
+          "sha256": "32c86f6e54a9821912a2be2cfdf9e85221e0cf866f3c498109923dffdff5ddce"
+        }
+      ],
+      "generating_script": "scripts/build_final_thesis_package.py",
+      "generating_script_sha256": "de006e524e59abe9ab341dfa00f373cb20418bef01b901dbff3c9aba125b2630",
+      "exact_config": [
+        {
+          "path": "docs/experiment_results/pv_matched_abc_v1/config.json",
+          "sha256": "9386bf5b2f7eb2001b37cd5913be2682682dec960b1716d74efbdf1904ddb5c6"
+        },
+        {
+          "path": "docs/experiment_results/pv_matched_controls_v1/config.json",
+          "sha256": "4936bf929ace2dd9b610c8c074df2bba0ee9b75b0a8adad0b2427794eafb3caa"
+        },
+        {
+          "path": "docs/experiment_results/pv_matched_exact_controls_v1/config.json",
+          "sha256": "d2ebe9bc06b8f8c157392ac3d60db0283303b6266160ec4b66de17b13993ea5c"
+        },
+        {
+          "path": "docs/experiment_results/plantdoc_external_frozen_v1/frozen_config.json",
+          "sha256": "ea4cc0f81561ec8117ac1bfd0b4c65b7651599e8db091383aeb6a67d9ac0d52f"
+        }
+      ],
+      "caption_draft": "Matched PV minus PlantDoc macro-F1 gap.",
+      "interpretation_note": "C has a larger mean gap than A.",
+      "limitation_note": "B starts from lower source performance; a smaller gap is not by itself robustness. Seed observations reuse the same test images; no significance claim."
+    },
+    "04_domain_gap.svg": {
+      "output_sha256": "51b796a26e6db550e3aafd098e23ebfb271a44ef915a088bc43cb133c7dd5ad3",
+      "source_artifacts": [
+        {
+          "path": "docs/experiment_results/plantdoc_external_frozen_v1/evaluation_summary.json",
+          "sha256": "32c86f6e54a9821912a2be2cfdf9e85221e0cf866f3c498109923dffdff5ddce"
+        }
+      ],
+      "generating_script": "scripts/build_final_thesis_package.py",
+      "generating_script_sha256": "de006e524e59abe9ab341dfa00f373cb20418bef01b901dbff3c9aba125b2630",
+      "exact_config": [
+        {
+          "path": "docs/experiment_results/pv_matched_abc_v1/config.json",
+          "sha256": "9386bf5b2f7eb2001b37cd5913be2682682dec960b1716d74efbdf1904ddb5c6"
+        },
+        {
+          "path": "docs/experiment_results/pv_matched_controls_v1/config.json",
+          "sha256": "4936bf929ace2dd9b610c8c074df2bba0ee9b75b0a8adad0b2427794eafb3caa"
+        },
+        {
+          "path": "docs/experiment_results/pv_matched_exact_controls_v1/config.json",
+          "sha256": "d2ebe9bc06b8f8c157392ac3d60db0283303b6266160ec4b66de17b13993ea5c"
+        },
+        {
+          "path": "docs/experiment_results/plantdoc_external_frozen_v1/frozen_config.json",
+          "sha256": "ea4cc0f81561ec8117ac1bfd0b4c65b7651599e8db091383aeb6a67d9ac0d52f"
+        }
+      ],
+      "caption_draft": "Matched PV minus PlantDoc macro-F1 gap.",
+      "interpretation_note": "C has a larger mean gap than A.",
+      "limitation_note": "B starts from lower source performance; a smaller gap is not by itself robustness. Seed observations reuse the same test images; no significance claim."
+    },
+    "05_plantdoc_abc.png": {
+      "output_sha256": "0697da7076ea65f35fb1cc73f2731ce71f891b91f08869ffa450e9ef5e7e588d",
+      "source_artifacts": [
+        {
+          "path": "docs/experiment_results/plantdoc_external_frozen_v1/evaluation_summary.json",
+          "sha256": "32c86f6e54a9821912a2be2cfdf9e85221e0cf866f3c498109923dffdff5ddce"
+        }
+      ],
+      "generating_script": "scripts/build_final_thesis_package.py",
+      "generating_script_sha256": "de006e524e59abe9ab341dfa00f373cb20418bef01b901dbff3c9aba125b2630",
+      "exact_config": [
+        {
+          "path": "docs/experiment_results/pv_matched_abc_v1/config.json",
+          "sha256": "9386bf5b2f7eb2001b37cd5913be2682682dec960b1716d74efbdf1904ddb5c6"
+        },
+        {
+          "path": "docs/experiment_results/pv_matched_controls_v1/config.json",
+          "sha256": "4936bf929ace2dd9b610c8c074df2bba0ee9b75b0a8adad0b2427794eafb3caa"
+        },
+        {
+          "path": "docs/experiment_results/pv_matched_exact_controls_v1/config.json",
+          "sha256": "d2ebe9bc06b8f8c157392ac3d60db0283303b6266160ec4b66de17b13993ea5c"
+        },
+        {
+          "path": "docs/experiment_results/plantdoc_external_frozen_v1/frozen_config.json",
+          "sha256": "ea4cc0f81561ec8117ac1bfd0b4c65b7651599e8db091383aeb6a67d9ac0d52f"
+        }
+      ],
+      "caption_draft": "Matched PlantDoc A/B/C macro-F1.",
+      "interpretation_note": "C is below A on average and above A in one seed.",
+      "limitation_note": "PlantDoc has prior project exposure. Seed observations reuse the same test images; no significance claim."
+    },
+    "05_plantdoc_abc.svg": {
+      "output_sha256": "94ea96afa9467cbe026853f3f3946f5d10b0d1de299638309f31a3fa32a8c3ff",
+      "source_artifacts": [
+        {
+          "path": "docs/experiment_results/plantdoc_external_frozen_v1/evaluation_summary.json",
+          "sha256": "32c86f6e54a9821912a2be2cfdf9e85221e0cf866f3c498109923dffdff5ddce"
+        }
+      ],
+      "generating_script": "scripts/build_final_thesis_package.py",
+      "generating_script_sha256": "de006e524e59abe9ab341dfa00f373cb20418bef01b901dbff3c9aba125b2630",
+      "exact_config": [
+        {
+          "path": "docs/experiment_results/pv_matched_abc_v1/config.json",
+          "sha256": "9386bf5b2f7eb2001b37cd5913be2682682dec960b1716d74efbdf1904ddb5c6"
+        },
+        {
+          "path": "docs/experiment_results/pv_matched_controls_v1/config.json",
+          "sha256": "4936bf929ace2dd9b610c8c074df2bba0ee9b75b0a8adad0b2427794eafb3caa"
+        },
+        {
+          "path": "docs/experiment_results/pv_matched_exact_controls_v1/config.json",
+          "sha256": "d2ebe9bc06b8f8c157392ac3d60db0283303b6266160ec4b66de17b13993ea5c"
+        },
+        {
+          "path": "docs/experiment_results/plantdoc_external_frozen_v1/frozen_config.json",
+          "sha256": "ea4cc0f81561ec8117ac1bfd0b4c65b7651599e8db091383aeb6a67d9ac0d52f"
+        }
+      ],
+      "caption_draft": "Matched PlantDoc A/B/C macro-F1.",
+      "interpretation_note": "C is below A on average and above A in one seed.",
+      "limitation_note": "PlantDoc has prior project exposure. Seed observations reuse the same test images; no significance claim."
+    },
+    "06_plantdoc_controls.png": {
+      "output_sha256": "bbfc1af8314b1dd35ebde96d3fa32878cb8b8ba984ac1f2629aab3b4aeea6162",
+      "source_artifacts": [
+        {
+          "path": "docs/experiment_results/plantdoc_external_frozen_v1/evaluation_summary.json",
+          "sha256": "32c86f6e54a9821912a2be2cfdf9e85221e0cf866f3c498109923dffdff5ddce"
+        }
+      ],
+      "generating_script": "scripts/build_final_thesis_package.py",
+      "generating_script_sha256": "de006e524e59abe9ab341dfa00f373cb20418bef01b901dbff3c9aba125b2630",
+      "exact_config": [
+        {
+          "path": "docs/experiment_results/pv_matched_abc_v1/config.json",
+          "sha256": "9386bf5b2f7eb2001b37cd5913be2682682dec960b1716d74efbdf1904ddb5c6"
+        },
+        {
+          "path": "docs/experiment_results/pv_matched_controls_v1/config.json",
+          "sha256": "4936bf929ace2dd9b610c8c074df2bba0ee9b75b0a8adad0b2427794eafb3caa"
+        },
+        {
+          "path": "docs/experiment_results/pv_matched_exact_controls_v1/config.json",
+          "sha256": "d2ebe9bc06b8f8c157392ac3d60db0283303b6266160ec4b66de17b13993ea5c"
+        },
+        {
+          "path": "docs/experiment_results/plantdoc_external_frozen_v1/frozen_config.json",
+          "sha256": "ea4cc0f81561ec8117ac1bfd0b4c65b7651599e8db091383aeb6a67d9ac0d52f"
+        }
+      ],
+      "caption_draft": "Matched PlantDoc exact-capacity controls.",
+      "interpretation_note": "C exceeds H/G/F in each reported seed.",
+      "limitation_note": "One semantic shuffle per F seed; no causal proof. Seed observations reuse the same test images; no significance claim."
+    },
+    "06_plantdoc_controls.svg": {
+      "output_sha256": "29caa0e10f7b52657ca904c404eef3b6451bd0c824cda390dc12af105240c38b",
+      "source_artifacts": [
+        {
+          "path": "docs/experiment_results/plantdoc_external_frozen_v1/evaluation_summary.json",
+          "sha256": "32c86f6e54a9821912a2be2cfdf9e85221e0cf866f3c498109923dffdff5ddce"
+        }
+      ],
+      "generating_script": "scripts/build_final_thesis_package.py",
+      "generating_script_sha256": "de006e524e59abe9ab341dfa00f373cb20418bef01b901dbff3c9aba125b2630",
+      "exact_config": [
+        {
+          "path": "docs/experiment_results/pv_matched_abc_v1/config.json",
+          "sha256": "9386bf5b2f7eb2001b37cd5913be2682682dec960b1716d74efbdf1904ddb5c6"
+        },
+        {
+          "path": "docs/experiment_results/pv_matched_controls_v1/config.json",
+          "sha256": "4936bf929ace2dd9b610c8c074df2bba0ee9b75b0a8adad0b2427794eafb3caa"
+        },
+        {
+          "path": "docs/experiment_results/pv_matched_exact_controls_v1/config.json",
+          "sha256": "d2ebe9bc06b8f8c157392ac3d60db0283303b6266160ec4b66de17b13993ea5c"
+        },
+        {
+          "path": "docs/experiment_results/plantdoc_external_frozen_v1/frozen_config.json",
+          "sha256": "ea4cc0f81561ec8117ac1bfd0b4c65b7651599e8db091383aeb6a67d9ac0d52f"
+        }
+      ],
+      "caption_draft": "Matched PlantDoc exact-capacity controls.",
+      "interpretation_note": "C exceeds H/G/F in each reported seed.",
+      "limitation_note": "One semantic shuffle per F seed; no causal proof. Seed observations reuse the same test images; no significance claim."
+    },
+    "07_per_class_recall_change.png": {
+      "output_sha256": "f7456f331182f3ae48140b4d680fad484bded4e9f539330a158806c8aab3b220",
+      "source_artifacts": [
+        {
+          "path": "docs/experiment_results/pv_matched_abc_v1/summary.json",
+          "sha256": "3d5496bfca7ed74fac4cd2ce94214c63c7244d4053f9187a73f78fe0ab1df102"
+        },
+        {
+          "path": "docs/experiment_results/plantdoc_external_frozen_v1/evaluation_summary.json",
+          "sha256": "32c86f6e54a9821912a2be2cfdf9e85221e0cf866f3c498109923dffdff5ddce"
+        }
+      ],
+      "generating_script": "scripts/build_final_thesis_package.py",
+      "generating_script_sha256": "de006e524e59abe9ab341dfa00f373cb20418bef01b901dbff3c9aba125b2630",
+      "exact_config": [
+        {
+          "path": "docs/experiment_results/pv_matched_abc_v1/config.json",
+          "sha256": "9386bf5b2f7eb2001b37cd5913be2682682dec960b1716d74efbdf1904ddb5c6"
+        },
+        {
+          "path": "docs/experiment_results/pv_matched_controls_v1/config.json",
+          "sha256": "4936bf929ace2dd9b610c8c074df2bba0ee9b75b0a8adad0b2427794eafb3caa"
+        },
+        {
+          "path": "docs/experiment_results/pv_matched_exact_controls_v1/config.json",
+          "sha256": "d2ebe9bc06b8f8c157392ac3d60db0283303b6266160ec4b66de17b13993ea5c"
+        },
+        {
+          "path": "docs/experiment_results/plantdoc_external_frozen_v1/frozen_config.json",
+          "sha256": "ea4cc0f81561ec8117ac1bfd0b4c65b7651599e8db091383aeb6a67d9ac0d52f"
+        }
+      ],
+      "caption_draft": "Per-class PlantDoc minus PV recall change for A/B/C.",
+      "interpretation_note": "The field-domain change differs across classes.",
+      "limitation_note": "Domains have different image and class distributions; paired seed averages reuse images."
+    },
+    "07_per_class_recall_change.svg": {
+      "output_sha256": "2cb7775534ed4aedf005a94030c74a984886448b583c4f2ebea58403c356c5e4",
+      "source_artifacts": [
+        {
+          "path": "docs/experiment_results/pv_matched_abc_v1/summary.json",
+          "sha256": "3d5496bfca7ed74fac4cd2ce94214c63c7244d4053f9187a73f78fe0ab1df102"
+        },
+        {
+          "path": "docs/experiment_results/plantdoc_external_frozen_v1/evaluation_summary.json",
+          "sha256": "32c86f6e54a9821912a2be2cfdf9e85221e0cf866f3c498109923dffdff5ddce"
+        }
+      ],
+      "generating_script": "scripts/build_final_thesis_package.py",
+      "generating_script_sha256": "de006e524e59abe9ab341dfa00f373cb20418bef01b901dbff3c9aba125b2630",
+      "exact_config": [
+        {
+          "path": "docs/experiment_results/pv_matched_abc_v1/config.json",
+          "sha256": "9386bf5b2f7eb2001b37cd5913be2682682dec960b1716d74efbdf1904ddb5c6"
+        },
+        {
+          "path": "docs/experiment_results/pv_matched_controls_v1/config.json",
+          "sha256": "4936bf929ace2dd9b610c8c074df2bba0ee9b75b0a8adad0b2427794eafb3caa"
+        },
+        {
+          "path": "docs/experiment_results/pv_matched_exact_controls_v1/config.json",
+          "sha256": "d2ebe9bc06b8f8c157392ac3d60db0283303b6266160ec4b66de17b13993ea5c"
+        },
+        {
+          "path": "docs/experiment_results/plantdoc_external_frozen_v1/frozen_config.json",
+          "sha256": "ea4cc0f81561ec8117ac1bfd0b4c65b7651599e8db091383aeb6a67d9ac0d52f"
+        }
+      ],
+      "caption_draft": "Per-class PlantDoc minus PV recall change for A/B/C.",
+      "interpretation_note": "The field-domain change differs across classes.",
+      "limitation_note": "Domains have different image and class distributions; paired seed averages reuse images."
+    },
+    "08_plantdoc_confusion.png": {
+      "output_sha256": "6df3d3633ea4f2dbf27b11d510aae09fcd95150f331bf62f392ee69b2bfcb9a9",
+      "source_artifacts": [
+        {
+          "path": "docs/experiment_results/plantdoc_external_frozen_v1/evaluation_summary.json",
+          "sha256": "32c86f6e54a9821912a2be2cfdf9e85221e0cf866f3c498109923dffdff5ddce"
+        }
+      ],
+      "generating_script": "scripts/build_final_thesis_package.py",
+      "generating_script_sha256": "de006e524e59abe9ab341dfa00f373cb20418bef01b901dbff3c9aba125b2630",
+      "exact_config": [
+        {
+          "path": "docs/experiment_results/pv_matched_abc_v1/config.json",
+          "sha256": "9386bf5b2f7eb2001b37cd5913be2682682dec960b1716d74efbdf1904ddb5c6"
+        },
+        {
+          "path": "docs/experiment_results/pv_matched_controls_v1/config.json",
+          "sha256": "4936bf929ace2dd9b610c8c074df2bba0ee9b75b0a8adad0b2427794eafb3caa"
+        },
+        {
+          "path": "docs/experiment_results/pv_matched_exact_controls_v1/config.json",
+          "sha256": "d2ebe9bc06b8f8c157392ac3d60db0283303b6266160ec4b66de17b13993ea5c"
+        },
+        {
+          "path": "docs/experiment_results/plantdoc_external_frozen_v1/frozen_config.json",
+          "sha256": "ea4cc0f81561ec8117ac1bfd0b4c65b7651599e8db091383aeb6a67d9ac0d52f"
+        }
+      ],
+      "caption_draft": "Row-normalized PlantDoc confusion counts pooled over three seeds.",
+      "interpretation_note": "Values are within-true-class fractions.",
+      "limitation_note": "Every test image is repeated for each seed; pooled counts are not independent observations."
+    },
+    "08_plantdoc_confusion.svg": {
+      "output_sha256": "68f6536de7687ead66a38555f66f7f2625b3841533ee69b1eed2d550ffe14e5e",
+      "source_artifacts": [
+        {
+          "path": "docs/experiment_results/plantdoc_external_frozen_v1/evaluation_summary.json",
+          "sha256": "32c86f6e54a9821912a2be2cfdf9e85221e0cf866f3c498109923dffdff5ddce"
+        }
+      ],
+      "generating_script": "scripts/build_final_thesis_package.py",
+      "generating_script_sha256": "de006e524e59abe9ab341dfa00f373cb20418bef01b901dbff3c9aba125b2630",
+      "exact_config": [
+        {
+          "path": "docs/experiment_results/pv_matched_abc_v1/config.json",
+          "sha256": "9386bf5b2f7eb2001b37cd5913be2682682dec960b1716d74efbdf1904ddb5c6"
+        },
+        {
+          "path": "docs/experiment_results/pv_matched_controls_v1/config.json",
+          "sha256": "4936bf929ace2dd9b610c8c074df2bba0ee9b75b0a8adad0b2427794eafb3caa"
+        },
+        {
+          "path": "docs/experiment_results/pv_matched_exact_controls_v1/config.json",
+          "sha256": "d2ebe9bc06b8f8c157392ac3d60db0283303b6266160ec4b66de17b13993ea5c"
+        },
+        {
+          "path": "docs/experiment_results/plantdoc_external_frozen_v1/frozen_config.json",
+          "sha256": "ea4cc0f81561ec8117ac1bfd0b4c65b7651599e8db091383aeb6a67d9ac0d52f"
+        }
+      ],
+      "caption_draft": "Row-normalized PlantDoc confusion counts pooled over three seeds.",
+      "interpretation_note": "Values are within-true-class fractions.",
+      "limitation_note": "Every test image is repeated for each seed; pooled counts are not independent observations."
+    },
+    "09_semantic_coverage_flow.png": {
+      "output_sha256": "4acac331688ae26a9c4a2a94b182c4c869141ab7e33122511ce89ed88fd0c032",
+      "source_artifacts": [
+        {
+          "path": "docs/experiment_results/pv_v2_matched_semantic_dataset/summary.json",
+          "sha256": "02b3beb2b1d4f83cdf588c5d8ce7c4fbbf405e19662e267de858ed3f80375921"
+        },
+        {
+          "path": "docs/experiment_results/plantdoc_external_frozen_v1/semantic_coverage_status.json",
+          "sha256": "7abb0d5a4726fee81cb25ac49c879e282d5bd2b6d8e0be47aa39be1ced1579f1"
+        }
+      ],
+      "generating_script": "scripts/build_final_thesis_package.py",
+      "generating_script_sha256": "de006e524e59abe9ab341dfa00f373cb20418bef01b901dbff3c9aba125b2630",
+      "exact_config": [
+        {
+          "path": "docs/experiment_results/pv_matched_abc_v1/config.json",
+          "sha256": "9386bf5b2f7eb2001b37cd5913be2682682dec960b1716d74efbdf1904ddb5c6"
+        },
+        {
+          "path": "docs/experiment_results/pv_matched_controls_v1/config.json",
+          "sha256": "4936bf929ace2dd9b610c8c074df2bba0ee9b75b0a8adad0b2427794eafb3caa"
+        },
+        {
+          "path": "docs/experiment_results/pv_matched_exact_controls_v1/config.json",
+          "sha256": "d2ebe9bc06b8f8c157392ac3d60db0283303b6266160ec4b66de17b13993ea5c"
+        },
+        {
+          "path": "docs/experiment_results/plantdoc_external_frozen_v1/frozen_config.json",
+          "sha256": "ea4cc0f81561ec8117ac1bfd0b4c65b7651599e8db091383aeb6a67d9ac0d52f"
+        }
+      ],
+      "caption_draft": "Semantic coverage and exclusions in each domain.",
+      "interpretation_note": "Matched comparisons use validated semantic records only.",
+      "limitation_note": "Exclusions may not be random and validator success is not independent grounding."
+    },
+    "09_semantic_coverage_flow.svg": {
+      "output_sha256": "823106aa68358a3e2943731de658d779a5983300415e05250c34a3e20e74b446",
+      "source_artifacts": [
+        {
+          "path": "docs/experiment_results/pv_v2_matched_semantic_dataset/summary.json",
+          "sha256": "02b3beb2b1d4f83cdf588c5d8ce7c4fbbf405e19662e267de858ed3f80375921"
+        },
+        {
+          "path": "docs/experiment_results/plantdoc_external_frozen_v1/semantic_coverage_status.json",
+          "sha256": "7abb0d5a4726fee81cb25ac49c879e282d5bd2b6d8e0be47aa39be1ced1579f1"
+        }
+      ],
+      "generating_script": "scripts/build_final_thesis_package.py",
+      "generating_script_sha256": "de006e524e59abe9ab341dfa00f373cb20418bef01b901dbff3c9aba125b2630",
+      "exact_config": [
+        {
+          "path": "docs/experiment_results/pv_matched_abc_v1/config.json",
+          "sha256": "9386bf5b2f7eb2001b37cd5913be2682682dec960b1716d74efbdf1904ddb5c6"
+        },
+        {
+          "path": "docs/experiment_results/pv_matched_controls_v1/config.json",
+          "sha256": "4936bf929ace2dd9b610c8c074df2bba0ee9b75b0a8adad0b2427794eafb3caa"
+        },
+        {
+          "path": "docs/experiment_results/pv_matched_exact_controls_v1/config.json",
+          "sha256": "d2ebe9bc06b8f8c157392ac3d60db0283303b6266160ec4b66de17b13993ea5c"
+        },
+        {
+          "path": "docs/experiment_results/plantdoc_external_frozen_v1/frozen_config.json",
+          "sha256": "ea4cc0f81561ec8117ac1bfd0b4c65b7651599e8db091383aeb6a67d9ac0d52f"
+        }
+      ],
+      "caption_draft": "Semantic coverage and exclusions in each domain.",
+      "interpretation_note": "Matched comparisons use validated semantic records only.",
+      "limitation_note": "Exclusions may not be random and validator success is not independent grounding."
+    }
+  },
+  "summary_paths": [
+    "final_study_summary.json",
+    "final_scientific_summary.md"
+  ]
+}

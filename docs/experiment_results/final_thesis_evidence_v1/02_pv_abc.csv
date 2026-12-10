@@ -1,0 +1,4 @@
+arm,method,parameters,macro_f1_mean_sd,balanced_accuracy_mean_sd,accuracy_mean_sd
+A,DINO linear,4614,0.9798 ± 0.0052,0.9775 ± 0.0061,0.9779 ± 0.0054
+B,Semantic linear,4614,0.4357 ± 0.0059,0.4418 ± 0.0040,0.5435 ± 0.0022
+C,Aligned fusion,527622,0.9941 ± 0.0045,0.9929 ± 0.0053,0.9936 ± 0.0053

@@ -1,0 +1,15 @@
+{
+  "max_supported_length": 8192,
+  "maximum_tokenized_length": 82,
+  "would_truncate": 0,
+  "actually_truncated": 0,
+  "encoder": "gte",
+  "model": "Alibaba-NLP/gte-base-en-v1.5",
+  "revision": "a829fd0e060bb84554da0dfd354d0de0f7712b7f",
+  "dimension": 768,
+  "tokenizer_class": "BertTokenizerFast",
+  "prefix": "",
+  "pooling": "last hidden state first CLS token then L2",
+  "embedding_sha256": "3213f3486b7ec5e8398d5517259f83e797a2e32fb7abf8fc783b3cb376fb6448",
+  "source_sha256": "58e8da6bcf6cf73db1f7f1a05681d42dda24fd375787fa93764fd36a93c7f42d"
+}

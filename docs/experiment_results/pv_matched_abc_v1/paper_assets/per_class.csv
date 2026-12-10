@@ -1,0 +1,19 @@
+class,method,recall_mean_sd,f1_mean_sd
+Tomato___Bacterial_spot,DINO CLS,0.9801 ± 0.0065,0.9770 ± 0.0040
+Tomato___Bacterial_spot,SigLIP text,0.6384 ± 0.0000,0.5983 ± 0.0066
+Tomato___Bacterial_spot,Fusion,1.0000 ± 0.0000,0.9917 ± 0.0089
+Tomato___Early_blight,DINO CLS,0.9287 ± 0.0319,0.9538 ± 0.0167
+Tomato___Early_blight,SigLIP text,0.1080 ± 0.0105,0.1820 ± 0.0137
+Tomato___Early_blight,Fusion,0.9770 ± 0.0174,0.9883 ± 0.0089
+Tomato___Late_blight,DINO CLS,0.9905 ± 0.0074,0.9864 ± 0.0051
+Tomato___Late_blight,SigLIP text,0.7473 ± 0.0062,0.6435 ± 0.0008
+Tomato___Late_blight,Fusion,1.0000 ± 0.0000,0.9994 ± 0.0010
+Tomato___Leaf_Mold,DINO CLS,0.9860 ± 0.0000,0.9895 ± 0.0000
+Tomato___Leaf_Mold,SigLIP text,0.5128 ± 0.0081,0.5282 ± 0.0025
+Tomato___Leaf_Mold,Fusion,0.9930 ± 0.0000,0.9942 ± 0.0020
+Tomato___Septoria_leaf_spot,DINO CLS,0.9798 ± 0.0058,0.9719 ± 0.0065
+Tomato___Septoria_leaf_spot,SigLIP text,0.5669 ± 0.0058,0.5255 ± 0.0009
+Tomato___Septoria_leaf_spot,Fusion,0.9874 ± 0.0153,0.9911 ± 0.0073
+Tomato___Tomato_mosaic_virus,DINO CLS,1.0000 ± 0.0000,1.0000 ± 0.0000
+Tomato___Tomato_mosaic_virus,SigLIP text,0.0774 ± 0.0103,0.1367 ± 0.0169
+Tomato___Tomato_mosaic_virus,Fusion,1.0000 ± 0.0000,1.0000 ± 0.0000

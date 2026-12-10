@@ -1,0 +1,15 @@
+{
+  "status": "pass",
+  "free_gib": 21.513675689697266,
+  "minimum_free_gib": 20,
+  "hf_auth_configured": true,
+  "gate_check": "authenticated HEAD of exact DINOv3-L model.safetensors succeeded",
+  "pinned_revisions": {
+    "dinov2_b": {"model": "facebook/dinov2-base", "revision": "f9e44c814b77203eaa57a6bdbbd535f21ede1415", "weight_bytes": 346345912},
+    "dinov2_l": {"model": "facebook/dinov2-large", "revision": "47b73eefe95e8d44ec3623f8890bd894b6ea2d6c", "weight_bytes": 1217522888},
+    "dinov3_l": {"model": "facebook/dinov3-vitl16-pretrain-lvd1689m", "revision": "ea8dc2863c51be0a264bab82070e3e8836b02d51", "weight_bytes": 1212559808},
+    "clip_l": {"model": "openai/clip-vit-large-patch14", "revision": "32bd64288804d66eefd0ccbe215aa642df71cc41", "weight_bytes": 1710540580}
+  },
+  "revision_check": "all exact revisions returned matching commit hashes and file sizes via authenticated Hugging Face metadata",
+  "no_plantdoc_use": true
+}

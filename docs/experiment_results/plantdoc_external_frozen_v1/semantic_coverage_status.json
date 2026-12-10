@@ -1,0 +1,26 @@
+{
+  "total": 603,
+  "valid": 599,
+  "unresolved": 4,
+  "reasons": {
+    "exhausted_validation_failures": 4
+  },
+  "valid_by_class": {
+    "Tomato___Septoria_leaf_spot": 150,
+    "Tomato___Tomato_mosaic_virus": 54,
+    "Tomato___Bacterial_spot": 107,
+    "Tomato___Leaf_Mold": 91,
+    "Tomato___Early_blight": 88,
+    "Tomato___Late_blight": 109
+  },
+  "unresolved_by_class": {
+    "Tomato___Late_blight": 2,
+    "Tomato___Bacterial_spot": 2
+  },
+  "journal_sha256": "1d04891461ae74efc88d361571a2bba5ba520fe3fd521f953e14f3a6a3f29244",
+  "cohort_sha256": "edc62b79ba33714baeb4534c459f857b38352a2191200cea22eb50c2d700b4bc",
+  "limitations": [
+    "Missingness is not assumed random.",
+    "Validation does not independently establish visual grounding."
+  ]
+}

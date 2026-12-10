@@ -1,0 +1,9 @@
+{
+  "repository": "Alibaba-NLP/new-impl",
+  "revision": "40ced75c3017eb27626c9d4ea981bde21a2662f4",
+  "file_sha256": {
+    "configuration.py": "3411088045ffb8a9a0aa9936eae275896b39983a2ee5b08f091b44e6289e4fe4",
+    "modeling.py": "374670b416fcc82f081c9cd28b5fd61c2bd91bbe18eb4798fcc48a81f9c250a0"
+  },
+  "review": "Static inspection of imports and potentially executing/network APIs; no network/process/eval/open calls found; optional xformers import disabled by model config."
+}

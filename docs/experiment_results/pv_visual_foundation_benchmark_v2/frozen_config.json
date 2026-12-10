@@ -1,0 +1,23 @@
+{
+  "experiment_id": "pv_visual_foundation_benchmark_v2",
+  "scope": "matched PlantVillage only; no PlantDoc access or selection",
+  "cohort_sha256": "58e8da6bcf6cf73db1f7f1a05681d42dda24fd375787fa93764fd36a93c7f42d",
+  "split_counts": {"train": 5670, "validation": 1219, "test": 1207},
+  "models": {
+    "dinov2_b": {"id":"facebook/dinov2-base","revision":"f9e44c814b77203eaa57a6bdbbd535f21ede1415","dimension":768,"pooling":"last hidden state CLS"},
+    "dinov2_l": {"id":"facebook/dinov2-large","revision":"47b73eefe95e8d44ec3623f8890bd894b6ea2d6c","dimension":1024,"pooling":"last hidden state CLS"},
+    "dinov3_l": {"id":"facebook/dinov3-vitl16-pretrain-lvd1689m","revision":"ea8dc2863c51be0a264bab82070e3e8836b02d51","dimension":1024,"pooling":"last hidden state CLS"},
+    "clip_l": {"id":"openai/clip-vit-large-patch14","revision":"32bd64288804d66eefd0ccbe215aa642df71cc41","dimension":768,"pooling":"CLIP projected global image embedding"}
+  },
+  "candidates": {"dinov2_b":["dinov2_b"],"dinov2_l":["dinov2_l"],"dinov3_l":["dinov3_l"],"clip_l":["clip_l"],"dinov2_l_clip_l":["dinov2_l","clip_l"],"dinov2_l_dinov3_l_clip_l":["dinov2_l","dinov3_l","clip_l"]},
+  "single_feature_normalization": "none; use raw standard global outputs, matching the current A2 use of raw DINO CLS",
+  "fusion_normalization": "independently row-wise L2-normalize each backbone then concatenate, no additional normalization",
+  "classifier": "Linear(input_dim,256), LayerNorm(256), GELU, Linear(256,6)",
+  "optimizer":"AdamW", "learning_rate":0.001, "weight_decay":0.0001, "batch_size":256,
+  "max_epochs":100, "patience":10, "seeds":[42,0,1], "device":"cpu", "threads":1, "deterministic_algorithms":true,
+  "previous_protocol_difference":"Earlier pooled source controls used 50 epochs and patience 5; this corrected benchmark fixes 100/10 for every candidate before training, as requested. Earlier normalized linear-probe baseline is excluded.",
+  "capacity_control": "If a fusion beats the best single backbone by >=0.005 mean validation macro-F1, duplicate the best single backbone's individually L2-normalized feature, repeating and truncating to exactly the fusion dimension; run the same mapper/seeds/protocol. The control is diagnostic and is not a selection candidate.",
+  "selection": "Mean validation macro-F1 primary; if top fusion exceeds best single by less than 0.001, select best single as a predeclared trivial-gain complexity preference; otherwise select top mean. Exact mean ties use lower sample SD, then higher worst-class mean F1, then lexicographic candidate ID. Report class-level tradeoffs.",
+  "test_policy": "evaluate PV test only after all candidates and triggered capacity controls finish and all checkpoint selections plus canonical visual choice are locked",
+  "aggregation":"mean and sample SD ddof=1"
+}

@@ -1,0 +1,5 @@
+arm,method,trainable_parameters,input_branch_1,input_branch_2
+C,Aligned fusion,527622,DINO CLS,aligned semantic
+H,Duplicated DINO,527622,DINO CLS,same DINO CLS
+G,Zero semantic,527622,DINO CLS,all-zero vector
+F,Shuffled semantic,527622,DINO CLS,within-split shuffled semantic

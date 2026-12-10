@@ -1,0 +1,434 @@
+{
+  "status": "completed_pass_with_concerns",
+  "supported_n": 603,
+  "valid_semantics": 599,
+  "excluded": 4,
+  "exclusion_by_class": {
+    "Tomato___Late_blight": 2,
+    "Tomato___Bacterial_spot": 2
+  },
+  "exclusion_details": [
+    {
+      "source_image_id": "plantdoc_5405f05e524d98d1afaffd42a0d86d9ba9dfb5065bda713a65c90fce065fd88b",
+      "neutral_id": "pd_eval_00198",
+      "class_name": "Tomato___Late_blight",
+      "reason": "exhausted_validation_failures",
+      "attempts": 3,
+      "attempt_errors": [
+        [
+          "over_150_words"
+        ],
+        [
+          "over_150_words"
+        ],
+        [
+          "over_150_words"
+        ]
+      ],
+      "attempt_word_counts": [
+        156,
+        162,
+        166
+      ]
+    },
+    {
+      "source_image_id": "plantdoc_a1f75720b0ee3c9ce3cef425cf6699f92cae073c91e513ada342ee775937000e",
+      "neutral_id": "pd_eval_00381",
+      "class_name": "Tomato___Bacterial_spot",
+      "reason": "exhausted_validation_failures",
+      "attempts": 3,
+      "attempt_errors": [
+        [
+          "over_150_words"
+        ],
+        [
+          "over_150_words"
+        ],
+        [
+          "over_150_words"
+        ]
+      ],
+      "attempt_word_counts": [
+        159,
+        154,
+        154
+      ]
+    },
+    {
+      "source_image_id": "plantdoc_e2cbf254eef5f366e495521878cd62822c50a8923bc8711d74dcb22d586567f7",
+      "neutral_id": "pd_eval_00530",
+      "class_name": "Tomato___Bacterial_spot",
+      "reason": "exhausted_validation_failures",
+      "attempts": 3,
+      "attempt_errors": [
+        [
+          "over_150_words"
+        ],
+        [
+          "explicit_diagnosis_language"
+        ],
+        [
+          "over_150_words"
+        ]
+      ],
+      "attempt_word_counts": [
+        161,
+        127,
+        160
+      ]
+    },
+    {
+      "source_image_id": "plantdoc_e7ba1657975f7628fdb6425a9108ef937e6d1290af10568d9b232fc356c46900",
+      "neutral_id": "pd_eval_00547",
+      "class_name": "Tomato___Late_blight",
+      "reason": "exhausted_validation_failures",
+      "attempts": 3,
+      "attempt_errors": [
+        [
+          "over_150_words"
+        ],
+        [
+          "over_150_words"
+        ],
+        [
+          "over_150_words"
+        ]
+      ],
+      "attempt_word_counts": [
+        159,
+        164,
+        151
+      ]
+    }
+  ],
+  "matched_n": 599,
+  "dino_sha256": "12dc720549a03a98cdf9cfd8cdda3db3b5a5a575b8874155ca3ef0109a91edf7",
+  "semantic_sha256": "63a811553ec151d0766e88aace442467bfdd1edb45c9854b80e4eab6a1970180",
+  "journal_sha256": "1d04891461ae74efc88d361571a2bba5ba520fe3fd521f953e14f3a6a3f29244",
+  "aggregates": {
+    "A": {
+      "pv_macro_f1": {
+        "mean": 0.9797576363077569,
+        "std": 0.0052059138018836024
+      },
+      "plantdoc_macro_f1": {
+        "mean": 0.28502467889199035,
+        "std": 0.01603295627466061
+      },
+      "gap": {
+        "mean": 0.6947329574157667,
+        "std": 0.021208937588512673
+      },
+      "plantdoc_balanced_accuracy": {
+        "mean": 0.3379359981042891,
+        "std": 0.017239597020044822
+      },
+      "plantdoc_accuracy": {
+        "mean": 0.37117417918753476,
+        "std": 0.02374689849009668
+      }
+    },
+    "B": {
+      "pv_macro_f1": {
+        "mean": 0.4356907542362913,
+        "std": 0.0059349552185580376
+      },
+      "plantdoc_macro_f1": {
+        "mean": 0.29862880927713803,
+        "std": 0.0033588576146251345
+      },
+      "gap": {
+        "mean": 0.1370619449591532,
+        "std": 0.002635365869535743
+      },
+      "plantdoc_balanced_accuracy": {
+        "mean": 0.3236870311257976,
+        "std": 0.002334673337924389
+      },
+      "plantdoc_accuracy": {
+        "mean": 0.3823038397328882,
+        "std": 0.002891570630332036
+      }
+    },
+    "C": {
+      "pv_macro_f1": {
+        "mean": 0.994120419213614,
+        "std": 0.004508747065855821
+      },
+      "plantdoc_macro_f1": {
+        "mean": 0.2719616424081079,
+        "std": 0.014258730657637097
+      },
+      "gap": {
+        "mean": 0.7221587768055061,
+        "std": 0.018740113300671112
+      },
+      "plantdoc_balanced_accuracy": {
+        "mean": 0.3358969950408688,
+        "std": 0.011507642363156146
+      },
+      "plantdoc_accuracy": {
+        "mean": 0.36393989983305514,
+        "std": 0.008674711890996044
+      }
+    },
+    "H": {
+      "pv_macro_f1": {
+        "mean": 0.9942247991933786,
+        "std": 0.003193070832601923
+      },
+      "plantdoc_macro_f1": {
+        "mean": 0.2651326459857443,
+        "std": 0.01517675465279282
+      },
+      "gap": {
+        "mean": 0.7290921532076342,
+        "std": 0.01832485755626394
+      },
+      "plantdoc_balanced_accuracy": {
+        "mean": 0.3355635501228164,
+        "std": 0.012923582212226167
+      },
+      "plantdoc_accuracy": {
+        "mean": 0.36727879799666113,
+        "std": 0.010154862321032077
+      }
+    },
+    "G": {
+      "pv_macro_f1": {
+        "mean": 0.9957419791356941,
+        "std": 0.0007294459912401156
+      },
+      "plantdoc_macro_f1": {
+        "mean": 0.26101716064637337,
+        "std": 0.009337845077808589
+      },
+      "gap": {
+        "mean": 0.7347248184893207,
+        "std": 0.009922798683225681
+      },
+      "plantdoc_balanced_accuracy": {
+        "mean": 0.3328438585856393,
+        "std": 0.007944319013092973
+      },
+      "plantdoc_accuracy": {
+        "mean": 0.36282693377851977,
+        "std": 0.010862115356673988
+      }
+    },
+    "F": {
+      "pv_macro_f1": {
+        "mean": 0.9894978701692644,
+        "std": 0.0036487970539743272
+      },
+      "plantdoc_macro_f1": {
+        "mean": 0.26228116868500123,
+        "std": 0.01869957635969864
+      },
+      "gap": {
+        "mean": 0.7272167014842633,
+        "std": 0.017485623421947826
+      },
+      "plantdoc_balanced_accuracy": {
+        "mean": 0.33113612546098475,
+        "std": 0.013013800416797665
+      },
+      "plantdoc_accuracy": {
+        "mean": 0.36282693377851977,
+        "std": 0.009782078926681653
+      }
+    }
+  },
+  "paired_C_minus_controls": {
+    "42": {
+      "A": -0.026748963477759458,
+      "H": 0.0038353836607453173,
+      "G": 0.006886354359137148,
+      "F": 0.01818798862864815
+    },
+    "0": {
+      "A": -0.033412204889294916,
+      "H": 0.010817309602718927,
+      "G": 0.00940648423279905,
+      "F": 0.003979785383636469
+    },
+    "1": {
+      "A": 0.020972058915406933,
+      "H": 0.0058342960036263936,
+      "G": 0.016540606693267235,
+      "F": 0.006873647157035256
+    }
+  },
+  "per_class_recall_deltas": [
+    {
+      "class_name": "Tomato___Bacterial_spot",
+      "recall_C_minus_controls": {
+        "A": [
+          0.018691588785046728,
+          -0.009345794392523364,
+          0.0
+        ],
+        "H": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "G": [
+          0.0,
+          0.0,
+          -0.009345794392523364
+        ],
+        "F": [
+          0.0,
+          0.0,
+          -0.009345794392523364
+        ]
+      },
+      "mean_C_minus_A": 0.003115264797507788
+    },
+    {
+      "class_name": "Tomato___Early_blight",
+      "recall_C_minus_controls": {
+        "A": [
+          0.07954545454545453,
+          0.11363636363636365,
+          0.12499999999999994
+        ],
+        "H": [
+          -0.03409090909090906,
+          -0.022727272727272707,
+          -0.09090909090909094
+        ],
+        "G": [
+          -0.045454545454545414,
+          -0.10227272727272729,
+          -0.06818181818181823
+        ],
+        "F": [
+          0.06818181818181818,
+          -0.13636363636363635,
+          -0.05681818181818188
+        ]
+      },
+      "mean_C_minus_A": 0.10606060606060604
+    },
+    {
+      "class_name": "Tomato___Late_blight",
+      "recall_C_minus_controls": {
+        "A": [
+          0.01834862385321101,
+          -0.00917431192660556,
+          0.04587155963302747
+        ],
+        "H": [
+          0.00917431192660545,
+          0.01834862385321101,
+          0.06422018348623848
+        ],
+        "G": [
+          0.02752293577981646,
+          0.04587155963302747,
+          0.06422018348623848
+        ],
+        "F": [
+          -0.00917431192660556,
+          0.06422018348623848,
+          0.1009174311926605
+        ]
+      },
+      "mean_C_minus_A": 0.018348623853210972
+    },
+    {
+      "class_name": "Tomato___Leaf_Mold",
+      "recall_C_minus_controls": {
+        "A": [
+          -0.05494505494505496,
+          -0.0769230769230769,
+          0.0
+        ],
+        "H": [
+          0.0,
+          0.06593406593406595,
+          0.021978021978021983
+        ],
+        "G": [
+          0.0,
+          0.010989010989011005,
+          0.021978021978021983
+        ],
+        "F": [
+          0.04395604395604395,
+          -0.010989010989010978,
+          0.0
+        ]
+      },
+      "mean_C_minus_A": -0.043956043956043946
+    },
+    {
+      "class_name": "Tomato___Septoria_leaf_spot",
+      "recall_C_minus_controls": {
+        "A": [
+          -0.12000000000000005,
+          -0.10666666666666669,
+          0.013333333333333308
+        ],
+        "H": [
+          0.0,
+          -0.06,
+          -0.040000000000000036
+        ],
+        "G": [
+          -0.020000000000000018,
+          0.03999999999999998,
+          -0.040000000000000036
+        ],
+        "F": [
+          -0.07333333333333336,
+          0.04666666666666669,
+          -0.053333333333333344
+        ]
+      },
+      "mean_C_minus_A": -0.07111111111111114
+    },
+    {
+      "class_name": "Tomato___Tomato_mosaic_virus",
+      "recall_C_minus_controls": {
+        "A": [
+          -0.037037037037037035,
+          -0.037037037037037035,
+          0.0
+        ],
+        "H": [
+          0.018518518518518517,
+          0.018518518518518517,
+          0.037037037037037035
+        ],
+        "G": [
+          0.037037037037037035,
+          0.018518518518518517,
+          0.07407407407407407
+        ],
+        "F": [
+          0.037037037037037035,
+          0.018518518518518517,
+          0.05555555555555555
+        ]
+      },
+      "mean_C_minus_A": -0.024691358024691357
+    }
+  ],
+  "historical_exposure": "PlantDoc was historically used for visual baselines and domain-shift diagnostics; not used for current prompt/semantic representation/ontology/fusion/control/hyperparameter/distillation design.",
+  "interpretation": "Aligned C is lower than A on average PlantDoc macro-F1 and has a larger mean source-to-target gap; the prespecified criterion for improved robustness versus A is not met. C exceeds H/G/F in each target seed, suggestive of a semantic effect relative to those controls, with no causal or visual-grounding proof.",
+  "distillation_recommendation": "Do not recommend based on these results; C underperforms the original visual baseline on mean PlantDoc macro-F1.",
+  "limitations": [
+    "Historical PlantDoc exposure through visual baselines and domain-shift diagnostics.",
+    "Four semantic exclusions may not be missing at random.",
+    "Three seeds reuse a single target set and do not establish significance.",
+    "F uses one fixed shuffle per seed.",
+    "Validation is not independent evidence of visual grounding."
+  ],
+  "primary_phase_frozen": true,
+  "final_evidence_package": "docs/experiment_results/final_thesis_evidence_v1/",
+  "final_scientific_summary": "docs/experiment_results/final_thesis_evidence_v1/final_scientific_summary.md",
+  "distillation_decision": "Not scientifically justified by current evidence; no distillation performed."
+}

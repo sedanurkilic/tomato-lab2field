@@ -1,0 +1,14 @@
+{
+  "cohort_sha256": "edc62b79ba33714baeb4534c459f857b38352a2191200cea22eb50c2d700b4bc",
+  "config_sha256": "ea4cc0f81561ec8117ac1bfd0b4c65b7651599e8db091383aeb6a67d9ac0d52f",
+  "runner_sha256": "35dabcebcf49c59b0bc9101b4f018d98db9dab612928205f09d16255bc060527",
+  "model": "gpt-4.1-mini-2025-04-14",
+  "prompt_sha256": "4a5150a8b66d27b132a0be35816b9fcf15592531fb552538886312fbd770935c",
+  "selected_field": "overall_summary",
+  "retry_policy": "At most 3 attempts; retry only completed exact-snapshot validation failure; never retry transport, incomplete, mismatch or unknown outcome automatically.",
+  "request_content": "unchanged frozen prompt, neutral production ID, cleaned RGB PNG image bytes only; no labels, image paths or source IDs",
+  "image_cleaning": "existing encode_image: EXIF transpose, RGB, clean PNG at original oriented dimensions",
+  "sdk_retries": 0,
+  "timeout_seconds": 60,
+  "status": "frozen_no_requests"
+}

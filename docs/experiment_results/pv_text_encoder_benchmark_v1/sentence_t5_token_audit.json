@@ -1,0 +1,15 @@
+{
+  "max_supported_length": 256,
+  "maximum_tokenized_length": 91,
+  "would_truncate": 0,
+  "actually_truncated": 0,
+  "encoder": "sentence_t5",
+  "model": "sentence-transformers/sentence-t5-base",
+  "revision": "fc5d4628481afbbaaacd7af6bb07cf9d3865f781",
+  "dimension": 768,
+  "tokenizer_class": "T5TokenizerFast",
+  "prefix": "",
+  "pooling": "official SentenceTransformer full module pipeline then L2",
+  "embedding_sha256": "f53971b1b3a682345a1c644e2052fc12b7240aaae2627f8b87c7e426c3c2c5bb",
+  "source_sha256": "58e8da6bcf6cf73db1f7f1a05681d42dda24fd375787fa93764fd36a93c7f42d"
+}

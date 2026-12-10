@@ -1,0 +1,28 @@
+{
+  "status": "pass",
+  "rows": 8096,
+  "dino_shape": [
+    8096,
+    257,
+    768
+  ],
+  "gte_shape": [
+    8096,
+    82,
+    768
+  ],
+  "mask_shape": [
+    8096,
+    82
+  ],
+  "artifact_sha256": {
+    "dino_tokens.npy": "faf62a21f1e95b9ba8318622c95dedd32d72190c763c6e6d51413f86e39a9512",
+    "gte_tokens.npy": "79a8d1556efeb94404c148badb97a0484aed6e9a5ac3d1750838dcc13dd79af1",
+    "gte_masks.npy": "63ac3eb6baafb116fae0856d68e49d4c31b82866a098a524b2583d3dae9605f1"
+  },
+  "gte_pooled_reference_sha256": "3213f3486b7ec5e8398d5517259f83e797a2e32fb7abf8fc783b3cb376fb6448",
+  "gte_cls_cosine_min": 0.9999995827674866,
+  "gte_cls_max_abs_difference": 3.5762786865234375e-07,
+  "masks_match_all_token_lengths": true,
+  "source_and_text_alignment": "pass"
+}

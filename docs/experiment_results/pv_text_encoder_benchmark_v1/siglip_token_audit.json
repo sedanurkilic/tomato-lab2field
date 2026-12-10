@@ -1,0 +1,13 @@
+{
+  "encoder": "siglip",
+  "model": "google/siglip-base-patch16-224",
+  "revision": "7fd15f0689c79d79e38b1c2e2e2370a7bf2761ed",
+  "dimension": 768,
+  "max_supported_length": 64,
+  "maximum_tokenized_length": 76,
+  "would_truncate": 84,
+  "actually_truncated": 0,
+  "resolution": "existing lossless chunking, no discarded content tokens",
+  "embedding_sha256": "36729f33302de7267e3cf2cf7a2fc21df2ebc99d6c250f9eca6127d5fa59e2c2",
+  "source_sha256": "58e8da6bcf6cf73db1f7f1a05681d42dda24fd375787fa93764fd36a93c7f42d"
+}

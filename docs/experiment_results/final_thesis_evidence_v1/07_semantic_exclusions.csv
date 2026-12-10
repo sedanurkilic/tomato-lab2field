@@ -1,0 +1,13 @@
+domain,class,total,valid,excluded
+PlantVillage,Tomato___Bacterial_spot,2127,2122,5
+PlantVillage,Tomato___Early_blight,1000,988,12
+PlantVillage,Tomato___Late_blight,1909,1893,16
+PlantVillage,Tomato___Leaf_Mold,952,952,0
+PlantVillage,Tomato___Septoria_leaf_spot,1771,1768,3
+PlantVillage,Tomato___Tomato_mosaic_virus,373,373,0
+PlantDoc,Tomato___Bacterial_spot,109,107,2
+PlantDoc,Tomato___Early_blight,88,88,0
+PlantDoc,Tomato___Late_blight,111,109,2
+PlantDoc,Tomato___Leaf_Mold,91,91,0
+PlantDoc,Tomato___Septoria_leaf_spot,150,150,0
+PlantDoc,Tomato___Tomato_mosaic_virus,54,54,0

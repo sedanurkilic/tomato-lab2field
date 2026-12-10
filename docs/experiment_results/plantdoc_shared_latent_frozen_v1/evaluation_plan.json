@@ -1,0 +1,15 @@
+{
+  "scope": "post-hoc exploratory frozen PlantDoc evaluation; no training, checkpoint selection, tuning, GPT calls or distillation",
+  "primary_cohort": "existing 599-image valid frozen PlantDoc morphology subset, identical IDs for A2 and T",
+  "sensitivity_cohort": "A2 over all 603 supported PlantDoc images",
+  "seeds": [42, 0, 1],
+  "models": ["A2", "T", "B2", "TS"],
+  "optional_controls": "B2 on 599; TS on 599 using one deterministic PlantDoc-only label-independent derangement, seed 2026",
+  "dino_model": "facebook/dinov2-base", "dino_revision": "f9e44c814b77203eaa57a6bdbbd535f21ede1415",
+  "gte_model": "Alibaba-NLP/gte-base-en-v1.5", "gte_revision": "a829fd0e060bb84554da0dfd354d0de0f7712b7f",
+  "gte_procedure": "existing overall_summary only; no prefix; no truncation; last hidden state first CLS token, row-wise L2 normalization, float32",
+  "checkpoint_selection": "reuse PV validation selection lock; no PlantDoc-driven choice",
+  "primary_metric": "six-class macro F1; paired T minus A2 and gap A2 minus gap T using each seed's frozen matched PV test macro F1",
+  "metrics": "macro F1, balanced accuracy, accuracy, per-class recall and F1, confusion matrix; mean and sample standard deviation",
+  "historical_exposure": "PlantDoc is historically exposed; this is not an untouched confirmatory evaluation"
+}

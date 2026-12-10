@@ -1,0 +1,93 @@
+{
+  "config_sha256": "8ed530dcac9f36c1c2b57d94cfadeec1f8b0630ab1f836c644b7d3d7f097808a",
+  "permutation_sha256": "261b153e7e3dd8597f45cb0e2ed2c00045557821c7060d337e002d1d18c29a1a",
+  "training_code_sha256": "23de85599684aa27778fb0f1f30e82c3f8610ee23587243720b0289d92378980",
+  "model_code_sha256": "23c00d0f0363d6bc823108850ee632647c4d75f62774ec80ec4d83d68c68534c",
+  "selection_rule": "strict validation macro-F1 improvement; earliest epoch on ties; patience five; joint head for T/TS and own head for A2/B2",
+  "models": [
+    {
+      "kind": "A2",
+      "seed": 42,
+      "epoch": 14,
+      "checkpoint": "artifacts/pv_shared_latent_teacher_v1/checkpoints/A2_seed_42.pt",
+      "sha256": "d5deca012c113d0d12919a7e7f05ce6975f7042287d4afe564cba9254c8d639c"
+    },
+    {
+      "kind": "A2",
+      "seed": 0,
+      "epoch": 22,
+      "checkpoint": "artifacts/pv_shared_latent_teacher_v1/checkpoints/A2_seed_0.pt",
+      "sha256": "ba2a3ef0d9532823ce1f8850c261d15cb97544d9cda3c464022c14c6e0536a31"
+    },
+    {
+      "kind": "A2",
+      "seed": 1,
+      "epoch": 15,
+      "checkpoint": "artifacts/pv_shared_latent_teacher_v1/checkpoints/A2_seed_1.pt",
+      "sha256": "f8f6c719a3bbce03cdfdb2c58117ce9ab719cdcbd01bd34279305680ad659bef"
+    },
+    {
+      "kind": "B2",
+      "seed": 42,
+      "epoch": 14,
+      "checkpoint": "artifacts/pv_shared_latent_teacher_v1/checkpoints/B2_seed_42.pt",
+      "sha256": "41f4ebc6b51203a4d8878d645321ae543e7c88623ad6264a40f34892376fb53a"
+    },
+    {
+      "kind": "B2",
+      "seed": 0,
+      "epoch": 12,
+      "checkpoint": "artifacts/pv_shared_latent_teacher_v1/checkpoints/B2_seed_0.pt",
+      "sha256": "dcad08e509ff0e7c81424f1214d711ee1d00af0b3652ffd60b091456538416f2"
+    },
+    {
+      "kind": "B2",
+      "seed": 1,
+      "epoch": 9,
+      "checkpoint": "artifacts/pv_shared_latent_teacher_v1/checkpoints/B2_seed_1.pt",
+      "sha256": "d38d992a716995b7e8aac124345c8b905aa1f0f54c994741ec6e69d0f9365da7"
+    },
+    {
+      "kind": "T",
+      "seed": 42,
+      "epoch": 11,
+      "checkpoint": "artifacts/pv_shared_latent_teacher_v1/checkpoints/T_seed_42.pt",
+      "sha256": "c0bbe76fb0f86c50547525d86d7d91ac8e34e1e72d31181ea9d6db3f68658f4b"
+    },
+    {
+      "kind": "T",
+      "seed": 0,
+      "epoch": 6,
+      "checkpoint": "artifacts/pv_shared_latent_teacher_v1/checkpoints/T_seed_0.pt",
+      "sha256": "5beaf8ae3eb11f8440654e4e549419f03ae176a881a2d19e69af7e907f7a8bf3"
+    },
+    {
+      "kind": "T",
+      "seed": 1,
+      "epoch": 17,
+      "checkpoint": "artifacts/pv_shared_latent_teacher_v1/checkpoints/T_seed_1.pt",
+      "sha256": "cfa6d35d5659874f0a2c2115d87c8cd79c8aed61b8e5c3f3bd7426b387deaf7c"
+    },
+    {
+      "kind": "TS",
+      "seed": 42,
+      "epoch": 3,
+      "checkpoint": "artifacts/pv_shared_latent_teacher_v1/checkpoints/TS_seed_42.pt",
+      "sha256": "d97ce9e9f1d700f6eb50b15c7630748aecc62da066a68839621d8485d17a3a4e"
+    },
+    {
+      "kind": "TS",
+      "seed": 0,
+      "epoch": 10,
+      "checkpoint": "artifacts/pv_shared_latent_teacher_v1/checkpoints/TS_seed_0.pt",
+      "sha256": "b6f4d6599c372bd8834d9089907dd4be996d5268dcfc31f089d19bf403ecd810"
+    },
+    {
+      "kind": "TS",
+      "seed": 1,
+      "epoch": 10,
+      "checkpoint": "artifacts/pv_shared_latent_teacher_v1/checkpoints/TS_seed_1.pt",
+      "sha256": "9e102f05d1c0d08a87f9c5ba07023acf8c30df86975b6ed2249009f1572a4288"
+    }
+  ]
+}

@@ -1,0 +1,88 @@
+{
+  "exact_capacity_results.csv": {
+    "source": [
+      "../summary.json",
+      "../../pv_matched_controls_v1/summary.json",
+      "../../pv_matched_exact_controls_v1/summary.json",
+      "../../pv_matched_exact_controls_v1/verification.json"
+    ],
+    "configuration": [
+      "../config.json",
+      "../../pv_matched_controls_v1/config.json",
+      "../../pv_matched_exact_controls_v1/config.json"
+    ],
+    "generator": "scripts/build_pv_exact_control_assets.py",
+    "caption": "Matched PV test scores for aligned fusion and exact-architecture controls.",
+    "interpretation": "All four arms have 527,622 parameters.",
+    "limitation": "Three seeds reuse the same PV test images."
+  },
+  "exact_capacity_parameters.csv": {
+    "source": [
+      "../summary.json",
+      "../../pv_matched_controls_v1/summary.json",
+      "../../pv_matched_exact_controls_v1/summary.json",
+      "../../pv_matched_exact_controls_v1/verification.json"
+    ],
+    "configuration": [
+      "../config.json",
+      "../../pv_matched_controls_v1/config.json",
+      "../../pv_matched_exact_controls_v1/config.json"
+    ],
+    "generator": "scripts/build_pv_exact_control_assets.py",
+    "caption": "Trainable parameter counts and branch inputs for C/H/G/F.",
+    "interpretation": "Branches use the same architecture; H has independent DINO projections.",
+    "limitation": "Same parameter count does not imply identical optimization."
+  },
+  "exact_capacity_seed_deltas.csv": {
+    "source": [
+      "../summary.json",
+      "../../pv_matched_controls_v1/summary.json",
+      "../../pv_matched_exact_controls_v1/summary.json",
+      "../../pv_matched_exact_controls_v1/verification.json"
+    ],
+    "configuration": [
+      "../config.json",
+      "../../pv_matched_controls_v1/config.json",
+      "../../pv_matched_exact_controls_v1/config.json"
+    ],
+    "generator": "scripts/build_pv_exact_control_assets.py",
+    "caption": "Paired aligned-fusion minus control macro-F1 by seed.",
+    "interpretation": "Positive values favor aligned fusion.",
+    "limitation": "One fixed semantic shuffle per F seed."
+  },
+  "exact_capacity_seed_deltas": {
+    "source": [
+      "../summary.json",
+      "../../pv_matched_controls_v1/summary.json",
+      "../../pv_matched_exact_controls_v1/summary.json",
+      "../../pv_matched_exact_controls_v1/verification.json"
+    ],
+    "configuration": [
+      "../config.json",
+      "../../pv_matched_controls_v1/config.json",
+      "../../pv_matched_exact_controls_v1/config.json"
+    ],
+    "generator": "scripts/build_pv_exact_control_assets.py",
+    "caption": "Paired test macro-F1 differences; points are seeds and bars mean \u00b1 sample SD.",
+    "interpretation": "Positive values favor aligned fusion.",
+    "limitation": "No significance inference from three reused test-set seeds."
+  },
+  "exact_capacity_class_deltas": {
+    "source": [
+      "../summary.json",
+      "../../pv_matched_controls_v1/summary.json",
+      "../../pv_matched_exact_controls_v1/summary.json",
+      "../../pv_matched_exact_controls_v1/verification.json"
+    ],
+    "configuration": [
+      "../config.json",
+      "../../pv_matched_controls_v1/config.json",
+      "../../pv_matched_exact_controls_v1/config.json"
+    ],
+    "generator": "scripts/build_pv_exact_control_assets.py",
+    "caption": "Per-class recall differences of C versus H/G/F; bars are mean \u00b1 sample SD.",
+    "interpretation": "Positive values favor aligned fusion.",
+    "limitation": "Class-level results are descriptive; same test set and three seeds."
+  },
+  "_generator_sha256": "8b72b53b7125157636603e1b988b7dff7fbd96280b14fce71eca4826b1baf12f"
+}

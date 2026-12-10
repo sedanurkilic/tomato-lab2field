@@ -1,0 +1,19 @@
+{
+  "experiment_id": "pv_text_encoder_benchmark_v1",
+  "cohort_sha256": "58e8da6bcf6cf73db1f7f1a05681d42dda24fd375787fa93764fd36a93c7f42d",
+  "split_counts": {"train": 5670, "validation": 1219, "test": 1207},
+  "selected_field": "overall_summary",
+  "seeds": [42, 0, 1],
+  "selection": "mean validation macro-F1 across 3 seeds; ties broken lexicographically by model ID; test evaluation only after durable winner lock",
+  "probe_protocol_source": "docs/experiment_results/pv_matched_abc_v1/config.json",
+  "probe_protocol_sha256": "9386bf5b2f7eb2001b37cd5913be2682682dec960b1716d74efbdf1904ddb5c6",
+  "model_revisions": {
+    "siglip": {"id": "google/siglip-base-patch16-224", "revision": "7fd15f0689c79d79e38b1c2e2e2370a7bf2761ed", "pooling": "existing lossless token chunks, chunk L2, equal mean, final L2", "prefix": "", "existing_tensor_sha256": "36729f33302de7267e3cf2cf7a2fc21df2ebc99d6c250f9eca6127d5fa59e2c2"},
+    "e5": {"id": "intfloat/e5-base-v2", "revision": "f52bf8ec8c7124536f0efb74aca902b2995e5bcd", "pooling": "attention-masked mean of last hidden states then L2", "prefix": "query: "},
+    "bge": {"id": "BAAI/bge-base-en-v1.5", "revision": "a5beb1e3e68b9ab74eb54cfd186867f64f240e1a", "pooling": "last hidden state first CLS token then L2", "prefix": ""},
+    "gte": {"id": "Alibaba-NLP/gte-base-en-v1.5", "revision": "a829fd0e060bb84554da0dfd354d0de0f7712b7f", "pooling": "last hidden state first CLS token then L2", "prefix": "", "compatibility": "legacy pinned model code, review before execution; transformers 4.57.1"},
+    "sentence_t5": {"id": "sentence-transformers/sentence-t5-base", "revision": "fc5d4628481afbbaaacd7af6bb07cf9d3865f781", "pooling": "official SentenceTransformer full module pipeline then L2", "prefix": ""}
+  },
+  "truncation": "audit full untruncated input before extraction; fail closed if exceeds model supported limit; never truncate",
+  "scope": "PV-only; no target domain, image inputs, fusion or DINO features"
+}

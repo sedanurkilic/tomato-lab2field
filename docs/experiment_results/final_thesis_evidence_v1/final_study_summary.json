@@ -1,0 +1,184 @@
+{
+  "status": "frozen_primary_evidence",
+  "primary_question": "Does image-specific semantic morphology reduce the PlantVillage-to-PlantDoc gap versus frozen DINO-only?",
+  "primary_conclusion": "The investigated aligned fusion did not improve overall lab-to-field robustness relative to the DINO-only baseline.",
+  "distillation": "Not scientifically justified on current evidence; no distillation performed.",
+  "counts": {
+    "pv_total": 8132,
+    "pv_matched": 8096,
+    "pv_excluded": 36,
+    "pv_split": {
+      "train": 5670,
+      "validation": 1219,
+      "test": 1207
+    },
+    "plantdoc_total": 603,
+    "plantdoc_matched": 599,
+    "plantdoc_excluded": 4
+  },
+  "aggregates": {
+    "A": {
+      "pv_macro_f1": {
+        "mean": 0.9797576363077569,
+        "std": 0.0052059138018836024
+      },
+      "plantdoc_macro_f1": {
+        "mean": 0.28502467889199035,
+        "std": 0.01603295627466061
+      },
+      "gap": {
+        "mean": 0.6947329574157667,
+        "std": 0.021208937588512673
+      },
+      "plantdoc_balanced_accuracy": {
+        "mean": 0.3379359981042891,
+        "std": 0.017239597020044822
+      },
+      "plantdoc_accuracy": {
+        "mean": 0.37117417918753476,
+        "std": 0.02374689849009668
+      }
+    },
+    "B": {
+      "pv_macro_f1": {
+        "mean": 0.4356907542362913,
+        "std": 0.0059349552185580376
+      },
+      "plantdoc_macro_f1": {
+        "mean": 0.29862880927713803,
+        "std": 0.0033588576146251345
+      },
+      "gap": {
+        "mean": 0.1370619449591532,
+        "std": 0.002635365869535743
+      },
+      "plantdoc_balanced_accuracy": {
+        "mean": 0.3236870311257976,
+        "std": 0.002334673337924389
+      },
+      "plantdoc_accuracy": {
+        "mean": 0.3823038397328882,
+        "std": 0.002891570630332036
+      }
+    },
+    "C": {
+      "pv_macro_f1": {
+        "mean": 0.994120419213614,
+        "std": 0.004508747065855821
+      },
+      "plantdoc_macro_f1": {
+        "mean": 0.2719616424081079,
+        "std": 0.014258730657637097
+      },
+      "gap": {
+        "mean": 0.7221587768055061,
+        "std": 0.018740113300671112
+      },
+      "plantdoc_balanced_accuracy": {
+        "mean": 0.3358969950408688,
+        "std": 0.011507642363156146
+      },
+      "plantdoc_accuracy": {
+        "mean": 0.36393989983305514,
+        "std": 0.008674711890996044
+      }
+    },
+    "H": {
+      "pv_macro_f1": {
+        "mean": 0.9942247991933786,
+        "std": 0.003193070832601923
+      },
+      "plantdoc_macro_f1": {
+        "mean": 0.2651326459857443,
+        "std": 0.01517675465279282
+      },
+      "gap": {
+        "mean": 0.7290921532076342,
+        "std": 0.01832485755626394
+      },
+      "plantdoc_balanced_accuracy": {
+        "mean": 0.3355635501228164,
+        "std": 0.012923582212226167
+      },
+      "plantdoc_accuracy": {
+        "mean": 0.36727879799666113,
+        "std": 0.010154862321032077
+      }
+    },
+    "G": {
+      "pv_macro_f1": {
+        "mean": 0.9957419791356941,
+        "std": 0.0007294459912401156
+      },
+      "plantdoc_macro_f1": {
+        "mean": 0.26101716064637337,
+        "std": 0.009337845077808589
+      },
+      "gap": {
+        "mean": 0.7347248184893207,
+        "std": 0.009922798683225681
+      },
+      "plantdoc_balanced_accuracy": {
+        "mean": 0.3328438585856393,
+        "std": 0.007944319013092973
+      },
+      "plantdoc_accuracy": {
+        "mean": 0.36282693377851977,
+        "std": 0.010862115356673988
+      }
+    },
+    "F": {
+      "pv_macro_f1": {
+        "mean": 0.9894978701692644,
+        "std": 0.0036487970539743272
+      },
+      "plantdoc_macro_f1": {
+        "mean": 0.26228116868500123,
+        "std": 0.01869957635969864
+      },
+      "gap": {
+        "mean": 0.7272167014842633,
+        "std": 0.017485623421947826
+      },
+      "plantdoc_balanced_accuracy": {
+        "mean": 0.33113612546098475,
+        "std": 0.013013800416797665
+      },
+      "plantdoc_accuracy": {
+        "mean": 0.36282693377851977,
+        "std": 0.009782078926681653
+      }
+    }
+  },
+  "limitations": [
+    "Historical PlantDoc exposure in earlier visual baselines and domain-shift diagnostics.",
+    "Three seeds reuse one target set; no significance claim.",
+    "Semantic exclusions may be nonrandom.",
+    "Descriptions are not independently verified as visually grounded.",
+    "One target semantic shuffle per seed.",
+    "Field labels and domain distributions may differ from laboratory data."
+  ],
+  "future_work": "A separately specified study may investigate visual grounding, class-specific failures, and independent external validation; none was tested or tuned here.",
+  "source_artifact_hashes": {
+    "pv_results": "3d5496bfca7ed74fac4cd2ce94214c63c7244d4053f9187a73f78fe0ab1df102",
+    "pv_config": "9386bf5b2f7eb2001b37cd5913be2682682dec960b1716d74efbdf1904ddb5c6",
+    "controls": "a944e49c57446f818985b0751259b2b5c2eede9e30c62ab1f47ad5bc2126f741",
+    "control_config": "4936bf929ace2dd9b610c8c074df2bba0ee9b75b0a8adad0b2427794eafb3caa",
+    "exact_controls": "c4ecd14951ba18b306632b3b35063239ab8e5861bb3371c94615b498ba4d6225",
+    "exact_config": "d2ebe9bc06b8f8c157392ac3d60db0283303b6266160ec4b66de17b13993ea5c",
+    "pd_results": "32c86f6e54a9821912a2be2cfdf9e85221e0cf866f3c498109923dffdff5ddce",
+    "pd_verification": "104ea337d542a4b1f81094a184a6e01ddbebb4cce07ca41f54d69b385b25a568",
+    "pd_config": "ea4cc0f81561ec8117ac1bfd0b4c65b7651599e8db091383aeb6a67d9ac0d52f",
+    "pd_coverage": "7abb0d5a4726fee81cb25ac49c879e282d5bd2b6d8e0be47aa39be1ced1579f1",
+    "pd_semantic_verification": "f1c4781a10de0727ace9c35e302b582f38d75828e4ffbed61ad543a4fdb636ae",
+    "pv_coverage": "02b3beb2b1d4f83cdf588c5d8ce7c4fbbf405e19662e267de858ed3f80375921",
+    "pv_matched": "58e8da6bcf6cf73db1f7f1a05681d42dda24fd375787fa93764fd36a93c7f42d",
+    "pv_excluded": "9449f9b7c487d76a765f0fa058ff377af76b446c6d17007c31f2d52b0edaa357",
+    "pd_cohort": "edc62b79ba33714baeb4534c459f857b38352a2191200cea22eb50c2d700b4bc",
+    "pd_semantic_meta": "9e903d97b1ebc513d181a72147f292b6a9ec77e285ed5ce5e56c167c813e415c",
+    "dino_provenance": "1d2ad65a7caada57435330966299a5be3f902472e6b39f5f4894668ebffaa2a1",
+    "pv_siglip": "dec205f6fb79a3db02dc52b0fe858b80893ce0a473942d5f670427b59ca1613b",
+    "pd_dino": "93ab80df190c35762cc1aceded3df6540f01ac14a3ccb68fecbb8e0cdf020d19",
+    "pv_generation": "cbb5f3b137e3ec37382e4b014f35fd373d319aab584084dac120455a560c19be"
+  }
+}

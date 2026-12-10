@@ -1,0 +1,105 @@
+{
+  "pv_plantdoc_results.csv": {
+    "source": [
+      "../evaluation_summary.json",
+      "../semantic_coverage_status.json",
+      "../frozen_config.json"
+    ],
+    "generator": "scripts/build_plantdoc_external_assets.py",
+    "caption": "Matched PV and PlantDoc macro-F1 and gaps.",
+    "interpretation": "All arms use the same valid target IDs.",
+    "limitation": "Target has historical exposure; no causal claim."
+  },
+  "full_matched_sensitivity.csv": {
+    "source": [
+      "../evaluation_summary.json",
+      "../semantic_coverage_status.json",
+      "../frozen_config.json"
+    ],
+    "generator": "scripts/build_plantdoc_external_assets.py",
+    "caption": "DINO full versus matched PlantDoc test.",
+    "interpretation": "Uses identical frozen A checkpoints.",
+    "limitation": "Semantic exclusion may be nonrandom."
+  },
+  "per_class_pv_pd_delta.csv": {
+    "source": [
+      "../evaluation_summary.json",
+      "../semantic_coverage_status.json",
+      "../frozen_config.json",
+      "../../pv_matched_abc_v1/summary.json",
+      "../../pv_matched_controls_v1/summary.json",
+      "../../pv_matched_exact_controls_v1/summary.json"
+    ],
+    "generator": "scripts/build_plantdoc_external_assets.py",
+    "caption": "Per-class source and target recall and difference.",
+    "interpretation": "Class means are descriptive.",
+    "limitation": "Different images and class distributions across domains."
+  },
+  "pv_pd_gap": {
+    "source": [
+      "../evaluation_summary.json",
+      "../semantic_coverage_status.json",
+      "../frozen_config.json"
+    ],
+    "generator": "scripts/build_plantdoc_external_assets.py",
+    "caption": "PV minus PlantDoc macro-F1, points indicate seeds.",
+    "interpretation": "A smaller gap is descriptive.",
+    "limitation": "Target previously exposed; gap alone is not causality."
+  },
+  "plantdoc_abc": {
+    "source": [
+      "../evaluation_summary.json",
+      "../semantic_coverage_status.json",
+      "../frozen_config.json"
+    ],
+    "generator": "scripts/build_plantdoc_external_assets.py",
+    "caption": "Matched PlantDoc A/B/C macro-F1.",
+    "interpretation": "Points are seeds.",
+    "limitation": "Shared target set; 3 seeds do not establish significance."
+  },
+  "plantdoc_capacity_controls": {
+    "source": [
+      "../evaluation_summary.json",
+      "../semantic_coverage_status.json",
+      "../frozen_config.json"
+    ],
+    "generator": "scripts/build_plantdoc_external_assets.py",
+    "caption": "Matched PlantDoc aligned and capacity controls.",
+    "interpretation": "Compare C to H/G/F.",
+    "limitation": "F uses one seeded shuffle per run."
+  },
+  "plantdoc_per_class_recall": {
+    "source": [
+      "../evaluation_summary.json",
+      "../semantic_coverage_status.json",
+      "../frozen_config.json"
+    ],
+    "generator": "scripts/build_plantdoc_external_assets.py",
+    "caption": "Matched PlantDoc A/B/C per-class recall.",
+    "interpretation": "Bars mean \u00b1 sample SD.",
+    "limitation": "No independent test samples across seeds."
+  },
+  "plantdoc_confusion_matrices": {
+    "source": [
+      "../evaluation_summary.json",
+      "../semantic_coverage_status.json",
+      "../frozen_config.json"
+    ],
+    "generator": "scripts/build_plantdoc_external_assets.py",
+    "caption": "Row-normalized confusion counts pooled over seeds.",
+    "interpretation": "Each target image contributes once per seed.",
+    "limitation": "Pooled observations are not independent."
+  },
+  "plantdoc_semantic_coverage": {
+    "source": [
+      "../evaluation_summary.json",
+      "../semantic_coverage_status.json",
+      "../frozen_config.json"
+    ],
+    "generator": "scripts/build_plantdoc_external_assets.py",
+    "caption": "PlantDoc semantic inclusion and exclusions.",
+    "interpretation": "No manual repairs.",
+    "limitation": "Missingness may be nonrandom."
+  },
+  "_generator_sha256": "70581c2a20d93903bef426371c3443d66a05bec39284e7d2378bec70f5e1884a"
+}

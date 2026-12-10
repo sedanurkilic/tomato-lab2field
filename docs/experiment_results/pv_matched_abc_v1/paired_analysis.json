@@ -1,0 +1,97 @@
+{
+  "prediction_artifacts_verified": 9,
+  "exact_checkpoint_validation_and_test_replay": true,
+  "paired_correctness": {
+    "42": {
+      "both_correct": 1180,
+      "visual_only_correct": 0,
+      "fusion_only_correct": 24,
+      "both_wrong": 3
+    },
+    "0": {
+      "both_correct": 1173,
+      "visual_only_correct": 1,
+      "fusion_only_correct": 29,
+      "both_wrong": 4
+    },
+    "1": {
+      "both_correct": 1182,
+      "visual_only_correct": 5,
+      "fusion_only_correct": 10,
+      "both_wrong": 10
+    }
+  },
+  "per_class": [
+    {
+      "class_name": "Tomato___Bacterial_spot",
+      "n": 318,
+      "visual_recall_mean": 0.9800838574423479,
+      "fusion_recall_mean": 1.0,
+      "fusion_minus_visual_recall_mean": 0.01991614255765199
+    },
+    {
+      "class_name": "Tomato___Early_blight",
+      "n": 145,
+      "visual_recall_mean": 0.9287356321839081,
+      "fusion_recall_mean": 0.9770114942528735,
+      "fusion_minus_visual_recall_mean": 0.04827586206896547
+    },
+    {
+      "class_name": "Tomato___Late_blight",
+      "n": 281,
+      "visual_recall_mean": 0.9905100830367735,
+      "fusion_recall_mean": 1.0,
+      "fusion_minus_visual_recall_mean": 0.009489916963226578
+    },
+    {
+      "class_name": "Tomato___Leaf_Mold",
+      "n": 143,
+      "visual_recall_mean": 0.9860139860139862,
+      "fusion_recall_mean": 0.993006993006993,
+      "fusion_minus_visual_recall_mean": 0.006993006993006978
+    },
+    {
+      "class_name": "Tomato___Septoria_leaf_spot",
+      "n": 264,
+      "visual_recall_mean": 0.9797979797979798,
+      "fusion_recall_mean": 0.9873737373737373,
+      "fusion_minus_visual_recall_mean": 0.007575757575757569
+    },
+    {
+      "class_name": "Tomato___Tomato_mosaic_virus",
+      "n": 56,
+      "visual_recall_mean": 1.0,
+      "fusion_recall_mean": 1.0,
+      "fusion_minus_visual_recall_mean": 0.0
+    }
+  ],
+  "sensitivity": [
+    {
+      "seed": 42,
+      "full_macro_f1": 0.9795386585128867,
+      "matched_macro_f1": 0.9791857730511891,
+      "full_minus_matched": 0.00035288546169753854
+    },
+    {
+      "seed": 0,
+      "full_macro_f1": 0.9752993191028612,
+      "matched_macro_f1": 0.974861264604077,
+      "full_minus_matched": 0.00043805449878420166
+    },
+    {
+      "seed": 1,
+      "full_macro_f1": 0.9854351051489951,
+      "matched_macro_f1": 0.9852258712680045,
+      "full_minus_matched": 0.00020923388099058915
+    }
+  ],
+  "source_test_counts": {
+    "0": 318,
+    "2": 281,
+    "1": 145,
+    "3": 143,
+    "4": 264,
+    "5": 56
+  },
+  "interpretation": "Descriptive paired source-test diagnostics; seeds reuse images and do not form independent test datasets."
+}

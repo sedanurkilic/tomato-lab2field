@@ -1,0 +1,14 @@
+{
+  "config_sha256": "d2ebe9bc06b8f8c157392ac3d60db0283303b6266160ec4b66de17b13993ea5c",
+  "primary_config_sha256": "9386bf5b2f7eb2001b37cd5913be2682682dec960b1716d74efbdf1904ddb5c6",
+  "script_sha256": "d3c62d110dac444632d1743b49640f591a1fb5052e81c79e0a3bcf9451e9d756",
+  "python": "3.13.2",
+  "torch": "2.9.0",
+  "numpy": "2.2.4",
+  "sklearn": "1.6.1",
+  "input_hashes": {
+    "pv_cls_features.pt": "0cce93ea82f1584bc4b18c9c848170517db060fa9600b567672de830792060c8",
+    "siglip_embeddings.pt": "36729f33302de7267e3cf2cf7a2fc21df2ebc99d6c250f9eca6127d5fa59e2c2",
+    "matched_records.jsonl": "58e8da6bcf6cf73db1f7f1a05681d42dda24fd375787fa93764fd36a93c7f42d"
+  }
+}

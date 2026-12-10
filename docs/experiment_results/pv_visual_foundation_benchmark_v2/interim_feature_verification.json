@@ -1,0 +1,12 @@
+{
+  "scope": "PV-only; completed features so far",
+  "source_ids": 8096,
+  "all_source_ids_unique_and_ordered": true,
+  "all_tensors_float32_finite_nonzero": true,
+  "features": {
+    "dinov2_b": {"shape": [8096, 768], "sha256": "5e6ae9e7e4e49586440a3fa42993ea257f78c4f2062d8157a34cdca7d761f8d4"},
+    "dinov2_l": {"shape": [8096, 1024], "sha256": "bc11d9b6753bd705b3754581df235f36585b8aed083ed35bd14224f9e056e85f"},
+    "dinov3_l": {"shape": [8096, 1024], "sha256": "9c9b17865ebd0f7ae92d770503e75b4c905a6331f02985abae5a2c1fa4bfe37e"}
+  },
+  "clip_l": "extraction in progress"
+}

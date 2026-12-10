@@ -1,0 +1,7 @@
+{
+  "validated_prediction_files": 30,
+  "validation_rows_each": 1219,
+  "test_rows_each": 1207,
+  "metrics_and_confusion_matrices_recomputed": true,
+  "selection_sha256": "8d8a7556473f9ff00baad702ce089b2ad7671837420d7c1dcc0d6dc7ec722bc8"
+}

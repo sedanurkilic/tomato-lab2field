@@ -1,0 +1,16 @@
+{
+  "tensor": "artifacts/plantdoc_external_frozen_v1/dino_cls.pt",
+  "metadata": "artifacts/plantdoc_external_frozen_v1/dino_cls_metadata.json",
+  "sha256": "12dc720549a03a98cdf9cfd8cdda3db3b5a5a575b8874155ca3ef0109a91edf7",
+  "shape": [
+    603,
+    768
+  ],
+  "dtype": "torch.float32",
+  "finite": true,
+  "nonzero": true,
+  "cohort_order_exact": true,
+  "preprocessing_equal_to_pv_canonical": true,
+  "repeat_first_batch_exact": true,
+  "classification_metrics_computed": false
+}
