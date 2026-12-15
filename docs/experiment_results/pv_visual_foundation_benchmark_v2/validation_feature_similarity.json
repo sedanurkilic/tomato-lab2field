@@ -1,0 +1,13 @@
+{
+  "metric": "centered linear CKA",
+  "subset": "PV validation only",
+  "values": {
+    "dinov2_b__dinov2_l": 0.8080653741205693,
+    "dinov2_b__dinov3_l": 0.7533657991972383,
+    "dinov2_b__clip_l": 0.4608994906592101,
+    "dinov2_l__dinov3_l": 0.7809948799591816,
+    "dinov2_l__clip_l": 0.42490776525478025,
+    "dinov3_l__clip_l": 0.4496644096633764
+  },
+  "diagnostic_only": true
+}

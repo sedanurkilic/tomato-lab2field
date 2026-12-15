@@ -1,0 +1,43 @@
+field,class,n,summary_marker_n,summary_marker_rate,summary_no_marker_n,structured_marker_n,structured_marker_rate,structured_marker_summary_no_marker_n,ambiguity_negation_unknown,example_marker_wording
+lesion_count,ALL,300,188,0.626667,112,243,0.81,57,not assessed; markers can be negated or unrelated,scattered; multiple; numerous; single; one
+lesion_count,Bacterial spot,50,42,0.84,8,46,0.92,4,not assessed; markers can be negated or unrelated,scattered; multiple; numerous
+lesion_count,Early blight,50,34,0.68,16,46,0.92,13,not assessed; markers can be negated or unrelated,multiple; single; scattered; numerous; one
+lesion_count,Late blight,50,18,0.36,32,36,0.72,18,not assessed; markers can be negated or unrelated,multiple; scattered; single; numerous; two
+lesion_count,Leaf Mold,50,27,0.54,23,35,0.7,8,not assessed; markers can be negated or unrelated,scattered; numerous; multiple; single; one
+lesion_count,Septoria leaf spot,50,38,0.76,12,49,0.98,12,not assessed; markers can be negated or unrelated,multiple; scattered; numerous; one
+lesion_count,Tomato mosaic virus,50,29,0.58,21,31,0.62,2,not assessed; markers can be negated or unrelated,scattered; numerous; multiple; many
+lesion_relative_size,ALL,300,116,0.386667,184,208,0.693333,95,not assessed; markers can be negated or unrelated,small; large; varying size
+lesion_relative_size,Bacterial spot,50,27,0.54,23,45,0.9,18,not assessed; markers can be negated or unrelated,small; large; varying size
+lesion_relative_size,Early blight,50,10,0.2,40,29,0.58,21,not assessed; markers can be negated or unrelated,large; varying size; small
+lesion_relative_size,Late blight,50,17,0.34,33,37,0.74,20,not assessed; markers can be negated or unrelated,large; small
+lesion_relative_size,Leaf Mold,50,19,0.38,31,23,0.46,5,not assessed; markers can be negated or unrelated,small; varying size
+lesion_relative_size,Septoria leaf spot,50,18,0.36,32,43,0.86,25,not assessed; markers can be negated or unrelated,small; varying size
+lesion_relative_size,Tomato mosaic virus,50,25,0.5,25,31,0.62,6,not assessed; markers can be negated or unrelated,small
+symptom_distribution,ALL,300,283,0.943333,17,299,0.996667,16,not assessed; markers can be negated or unrelated,scattered; margins; mainly; primarily; distributed
+symptom_distribution,Bacterial spot,50,49,0.98,1,50,1.0,1,not assessed; markers can be negated or unrelated,scattered; margins; edges; mainly; mostly
+symptom_distribution,Early blight,50,45,0.9,5,49,0.98,4,not assessed; markers can be negated or unrelated,scattered; margins; primarily; edges; localized
+symptom_distribution,Late blight,50,44,0.88,6,50,1.0,6,not assessed; markers can be negated or unrelated,margins; distribution; scattered; edge; tip
+symptom_distribution,Leaf Mold,50,48,0.96,2,50,1.0,2,not assessed; markers can be negated or unrelated,scattered; primarily; mainly; margins; edges
+symptom_distribution,Septoria leaf spot,50,50,1.0,0,50,1.0,0,not assessed; markers can be negated or unrelated,scattered; margins; distributed; widespread; mainly
+symptom_distribution,Tomato mosaic virus,50,47,0.94,3,50,1.0,3,not assessed; markers can be negated or unrelated,scattered; mostly; mainly; primarily; distributed
+lesion_organization,ALL,300,2,0.006667,298,33,0.11,31,not assessed; markers can be negated or unrelated,clustered; clustering
+lesion_organization,Bacterial spot,50,0,0.0,50,6,0.12,6,not assessed; markers can be negated or unrelated,
+lesion_organization,Early blight,50,0,0.0,50,10,0.2,10,not assessed; markers can be negated or unrelated,
+lesion_organization,Late blight,50,0,0.0,50,4,0.08,4,not assessed; markers can be negated or unrelated,
+lesion_organization,Leaf Mold,50,1,0.02,49,6,0.12,5,not assessed; markers can be negated or unrelated,clustered
+lesion_organization,Septoria leaf spot,50,1,0.02,49,5,0.1,4,not assessed; markers can be negated or unrelated,clustering
+lesion_organization,Tomato mosaic virus,50,0,0.0,50,2,0.04,2,not assessed; markers can be negated or unrelated,
+boundary_definition,ALL,300,12,0.04,288,42,0.14,33,not assessed; markers can be negated or unrelated,diffuse; distinct borders; well-defined; distinct margins
+boundary_definition,Bacterial spot,50,1,0.02,49,2,0.04,1,not assessed; markers can be negated or unrelated,diffuse
+boundary_definition,Early blight,50,3,0.06,47,2,0.04,1,not assessed; markers can be negated or unrelated,well-defined; diffuse
+boundary_definition,Late blight,50,3,0.06,47,11,0.22,9,not assessed; markers can be negated or unrelated,diffuse; distinct margins
+boundary_definition,Leaf Mold,50,4,0.08,46,16,0.32,12,not assessed; markers can be negated or unrelated,diffuse; distinct borders
+boundary_definition,Septoria leaf spot,50,0,0.0,50,2,0.04,2,not assessed; markers can be negated or unrelated,
+boundary_definition,Tomato mosaic virus,50,1,0.02,49,9,0.18,8,not assessed; markers can be negated or unrelated,distinct borders
+mottling_scale,ALL,300,9,0.03,291,5,0.016667,5,not assessed; markers can be negated or unrelated,mottled yellow-green discoloration with scattered small; mottling and numerous small; mottled lighter green areas and numerous small; mottled yellow-green discoloration with numerous small; mottled color pattern with scattered small
+mottling_scale,Bacterial spot,50,0,0.0,50,0,0.0,0,not assessed; markers can be negated or unrelated,
+mottling_scale,Early blight,50,0,0.0,50,1,0.02,1,not assessed; markers can be negated or unrelated,
+mottling_scale,Late blight,50,0,0.0,50,2,0.04,2,not assessed; markers can be negated or unrelated,
+mottling_scale,Leaf Mold,50,4,0.08,46,0,0.0,0,not assessed; markers can be negated or unrelated,mottling and numerous small; mottled lighter green areas and numerous small; mottled yellow and green pattern with numerous small; mottled yellow-green discoloration with scattered small
+mottling_scale,Septoria leaf spot,50,0,0.0,50,2,0.04,2,not assessed; markers can be negated or unrelated,
+mottling_scale,Tomato mosaic virus,50,5,0.1,45,0,0.0,0,not assessed; markers can be negated or unrelated,mottled yellow-green discoloration with scattered small; mottled yellow-green discoloration with numerous small; mottled color pattern with scattered small; mottled yellow-green color with numerous small; mottled green color with scattered small

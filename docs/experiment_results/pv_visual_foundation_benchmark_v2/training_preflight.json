@@ -1,0 +1,19 @@
+{
+  "status": "pass",
+  "free_bytes": 22986346496,
+  "minimum_free_bytes": 21474836480,
+  "config_sha256": "e08bd734fa4ab61632ec31935d2d25890afec8cdcd6091621dece717a3ae5514",
+  "feature_sha256": {
+    "dinov2_b": "5e6ae9e7e4e49586440a3fa42993ea257f78c4f2062d8157a34cdca7d761f8d4",
+    "dinov2_l": "bc11d9b6753bd705b3754581df235f36585b8aed083ed35bd14224f9e056e85f",
+    "dinov3_l": "9c9b17865ebd0f7ae92d770503e75b4c905a6331f02985abae5a2c1fa4bfe37e",
+    "clip_l": "dfa8ad8c9ec5187554a58d162efa89fe2b0eab29ddb6ce20d889482b39c98d9a"
+  },
+  "models_verified": [
+    "dinov2_b",
+    "dinov2_l",
+    "dinov3_l",
+    "clip_l"
+  ],
+  "no_plantdoc": true
+}

@@ -1,0 +1,121 @@
+{
+  "purpose": "Resume and backup inventory; hashes recomputed; no remote backup claimed",
+  "cohort_source": "docs/experiment_results/pv_v2_matched_semantic_dataset/matched_records.jsonl",
+  "PV_cohort_sha256": "58e8da6bcf6cf73db1f7f1a05681d42dda24fd375787fa93764fd36a93c7f42d",
+  "artifacts": [
+    {
+      "name": "PV DINOv2-B",
+      "path": "artifacts/pv_visual_foundation_benchmark_v2/features/dinov2_b.pt",
+      "expected_shape": [
+        8096,
+        768
+      ],
+      "shape_evidence": "prior frozen verification; no tensor reload in this checkpoint",
+      "size_bytes": 26176937,
+      "sha256": "5e6ae9e7e4e49586440a3fa42993ea257f78c4f2062d8157a34cdca7d761f8d4",
+      "sha256_matches_frozen_record": true,
+      "model": "facebook/dinov2-base",
+      "revision": "f9e44c814b77203eaa57a6bdbbd535f21ede1415",
+      "git_ignored": true,
+      "independent_backup_verified": false
+    },
+    {
+      "name": "PV DINOv2-L",
+      "path": "artifacts/pv_visual_foundation_benchmark_v2/features/dinov2_l.pt",
+      "expected_shape": [
+        8096,
+        1024
+      ],
+      "shape_evidence": "prior frozen verification; no tensor reload in this checkpoint",
+      "size_bytes": 34467241,
+      "sha256": "bc11d9b6753bd705b3754581df235f36585b8aed083ed35bd14224f9e056e85f",
+      "sha256_matches_frozen_record": true,
+      "model": "facebook/dinov2-large",
+      "revision": "47b73eefe95e8d44ec3623f8890bd894b6ea2d6c",
+      "git_ignored": true,
+      "independent_backup_verified": false
+    },
+    {
+      "name": "PV DINOv3-L",
+      "path": "artifacts/pv_visual_foundation_benchmark_v2/features/dinov3_l.pt",
+      "expected_shape": [
+        8096,
+        1024
+      ],
+      "shape_evidence": "prior frozen verification; no tensor reload in this checkpoint",
+      "size_bytes": 34467433,
+      "sha256": "9c9b17865ebd0f7ae92d770503e75b4c905a6331f02985abae5a2c1fa4bfe37e",
+      "sha256_matches_frozen_record": true,
+      "model": "facebook/dinov3-vitl16-pretrain-lvd1689m",
+      "revision": "ea8dc2863c51be0a264bab82070e3e8836b02d51",
+      "git_ignored": true,
+      "independent_backup_verified": false
+    },
+    {
+      "name": "PV CLIP-L",
+      "path": "artifacts/pv_visual_foundation_benchmark_v2/features/clip_l.pt",
+      "expected_shape": [
+        8096,
+        768
+      ],
+      "shape_evidence": "prior frozen verification; no tensor reload in this checkpoint",
+      "size_bytes": 26176937,
+      "sha256": "dfa8ad8c9ec5187554a58d162efa89fe2b0eab29ddb6ce20d889482b39c98d9a",
+      "sha256_matches_frozen_record": true,
+      "model": "openai/clip-vit-large-patch14",
+      "revision": "32bd64288804d66eefd0ccbe215aa642df71cc41",
+      "git_ignored": true,
+      "independent_backup_verified": false
+    },
+    {
+      "name": "PV selected fusion",
+      "path": "artifacts/pv_visual_foundation_benchmark_v2/features/dinov2_l_dinov3_l_clip_l_canonical.pt",
+      "expected_shape": [
+        8096,
+        2816
+      ],
+      "shape_evidence": "prior frozen verification; no tensor reload in this checkpoint",
+      "size_bytes": 91899561,
+      "sha256": "e678b87b2f28ad2623a6a26f87bd6318cb7f31cc98cd114daac2ba19def01428",
+      "sha256_matches_frozen_record": true,
+      "model": "DINOv2-L + DINOv3-L + CLIP-L",
+      "revision": "component revisions above",
+      "git_ignored": true,
+      "independent_backup_verified": false
+    },
+    {
+      "name": "PV GTE",
+      "path": "artifacts/pv_text_encoder_benchmark_v1/gte_embeddings.pt",
+      "expected_shape": [
+        8096,
+        768
+      ],
+      "shape_evidence": "prior frozen verification; no tensor reload in this checkpoint",
+      "size_bytes": 26194153,
+      "sha256": "3213f3486b7ec5e8398d5517259f83e797a2e32fb7abf8fc783b3cb376fb6448",
+      "sha256_matches_frozen_record": true,
+      "model": "Alibaba-NLP/gte-base-en-v1.5",
+      "revision": "a829fd0e060bb84554da0dfd354d0de0f7712b7f",
+      "git_ignored": true,
+      "independent_backup_verified": false
+    },
+    {
+      "name": "historical PlantDoc GTE",
+      "path": "artifacts/plantdoc_shared_latent_frozen_v1/gte_embeddings.pt",
+      "expected_shape": [
+        599,
+        768
+      ],
+      "shape_evidence": "prior frozen verification; no tensor reload in this checkpoint",
+      "size_bytes": 1938729,
+      "sha256": "f0fb71ddcb21491a482a92faa8332bc036b5887cc8cb60f2d668addfe7432f75",
+      "sha256_matches_frozen_record": true,
+      "model": "Alibaba-NLP/gte-base-en-v1.5",
+      "revision": "a829fd0e060bb84554da0dfd354d0de0f7712b7f",
+      "git_ignored": true,
+      "independent_backup_verified": false
+    }
+  ],
+  "warning": "git ignores artifacts/; independent copy not verified",
+  "no_training_or_generation": true
+}

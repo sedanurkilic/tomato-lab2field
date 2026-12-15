@@ -1,0 +1,471 @@
+{
+  "decision": "A",
+  "decision_description": "Stop visual architecture expansion; retain the already selected three-backbone representation and proceed to PV-only semantic information-gap analysis.",
+  "cohort": "matched PlantVillage validation",
+  "denominator_per_seed": 1219,
+  "seeds": [
+    42,
+    0,
+    1
+  ],
+  "source_id_and_class_alignment": "PASS: unique and identical to matched validation records for all six prediction files",
+  "canonical_artifact": "artifacts/pv_visual_foundation_benchmark_v2/features/dinov2_l_dinov3_l_clip_l_canonical.pt",
+  "canonical_artifact_sha256": "e678b87b2f28ad2623a6a26f87bd6318cb7f31cc98cd114daac2ba19def01428",
+  "input_sha256": {
+    "docs/experiment_results/pv_v2_matched_semantic_dataset/matched_records.jsonl": "58e8da6bcf6cf73db1f7f1a05681d42dda24fd375787fa93764fd36a93c7f42d",
+    "docs/experiment_results/pv_visual_foundation_benchmark_v2/dinov2_b_seed_42_validation_predictions.csv": "a85572e1ce2edd3c83a3ee0f18daacb1ea37fe4ddba8f5b9b17d739c539830aa",
+    "docs/experiment_results/pv_visual_foundation_benchmark_v2/dinov2_l_dinov3_l_clip_l_seed_42_validation_predictions.csv": "59a7d122784873e9e01c5a3ab7e1391157da6c036c3c2cd6286c8fbca8ed0e67",
+    "docs/experiment_results/pv_visual_foundation_benchmark_v2/dinov2_b_seed_0_validation_predictions.csv": "3c8be6c5c23f72a680658a8031d2235309d7c4688c19cde06a801756884d4fbb",
+    "docs/experiment_results/pv_visual_foundation_benchmark_v2/dinov2_l_dinov3_l_clip_l_seed_0_validation_predictions.csv": "59a7d122784873e9e01c5a3ab7e1391157da6c036c3c2cd6286c8fbca8ed0e67",
+    "docs/experiment_results/pv_visual_foundation_benchmark_v2/dinov2_b_seed_1_validation_predictions.csv": "2cdf0cd386b94fdd540449763f737b05be39a49457ca36b64ee9b2d20b884816",
+    "docs/experiment_results/pv_visual_foundation_benchmark_v2/dinov2_l_dinov3_l_clip_l_seed_1_validation_predictions.csv": "920c2d06fc1120f91dc05e2c9df987ae4f07460226a6b1128a0bcc021cab1d7e",
+    "docs/experiment_results/pv_visual_foundation_benchmark_v2/validation_selection_lock.json": "acfdffb5c424d643b8c39f225cb95506d3b759c5fe42d8672821d8567e502915",
+    "docs/experiment_results/pv_shared_latent_teacher_v1/B2_seed_42_validation_predictions.csv": "65c75b082629dbb4e1bf4047b09fc507856f02345b172aded76c8f159bccd6c1",
+    "docs/experiment_results/pv_shared_latent_teacher_v1/B2_seed_0_validation_predictions.csv": "1cdd60f136d6d7ab3d732606b1a8273a7f16fb0f4b99b1b2fd003523e8c25ade",
+    "docs/experiment_results/pv_shared_latent_teacher_v1/B2_seed_1_validation_predictions.csv": "a29542f4a18a9783979fad7779209440fae25f5f7e594278e7a7eea0cb3e6cc9"
+  },
+  "seed_results": {
+    "42": {
+      "comparison_counts": {
+        "both_correct": 1205,
+        "fixed": 9,
+        "both_wrong": 3,
+        "regressed": 2
+      },
+      "baseline_error_count": 12,
+      "fusion_error_count": 5,
+      "fusion_error_pairs": [
+        {
+          "true_class": "Early blight",
+          "predicted_class": "Late blight",
+          "count": 1
+        },
+        {
+          "true_class": "Early blight",
+          "predicted_class": "Septoria leaf spot",
+          "count": 1
+        },
+        {
+          "true_class": "Early blight",
+          "predicted_class": "Tomato mosaic virus",
+          "count": 1
+        },
+        {
+          "true_class": "Late blight",
+          "predicted_class": "Early blight",
+          "count": 1
+        },
+        {
+          "true_class": "Septoria leaf spot",
+          "predicted_class": "Bacterial spot",
+          "count": 1
+        }
+      ],
+      "fixed_baseline_error_pairs": [
+        {
+          "true_class": "Early blight",
+          "predicted_class": "Bacterial spot",
+          "count": 1
+        },
+        {
+          "true_class": "Early blight",
+          "predicted_class": "Late blight",
+          "count": 3
+        },
+        {
+          "true_class": "Late blight",
+          "predicted_class": "Early blight",
+          "count": 1
+        },
+        {
+          "true_class": "Late blight",
+          "predicted_class": "Septoria leaf spot",
+          "count": 1
+        },
+        {
+          "true_class": "Septoria leaf spot",
+          "predicted_class": "Early blight",
+          "count": 3
+        }
+      ],
+      "regression_pairs": [
+        {
+          "true_class": "Early blight",
+          "predicted_class": "Late blight",
+          "count": 1
+        },
+        {
+          "true_class": "Late blight",
+          "predicted_class": "Early blight",
+          "count": 1
+        }
+      ],
+      "source_ids": {
+        "fixed": [
+          "plantvillage_1279dc6419fe7afeb06407b8988ed5e8b6b52719a936b656e1f85e65d97c7d81",
+          "plantvillage_5e3d0b72b3228177c18fd1491ddefca26790db90690f46887596ae67ec49057e",
+          "plantvillage_60d8a54042a72ef60b2e530607a9271229fa1073aeb37977ef0f4e1413c54b77",
+          "plantvillage_8c33008f4b6a69acb81aba71404f46ba6e9cb39e04734a185f5bc1135a6f7442",
+          "plantvillage_a0b91e8f92da14663ec3184ab502f635331840e85d92f1f21a0ae074a161ccee",
+          "plantvillage_ae99dfd54b3ae74ea1f4ae1831fe2dd025353f0e813369b7c7c8af632a367a98",
+          "plantvillage_d65afb9d5d9cd595eb49eaeadbd56b70c54a4f0a0da6528c27dc0acf0bee836d",
+          "plantvillage_f167368003814e51c6cdbb4fdbb3b1dc3ae1e6befecef4485d3af671eb2fc34b",
+          "plantvillage_f8ec7f116b303072ea35b11d7fe9ef0855a18fcc729c46e4d01701c4e5689ffb"
+        ],
+        "regressed": [
+          "plantvillage_60e0b3a3e78bc1691fd935dac2c5184b1cef85a44012f1f683f5fe64889d8a9d",
+          "plantvillage_92a167f0ed0ec7f763e186ff9cd4b12cdeed7602605328fa1175be332876a4bd"
+        ],
+        "both_wrong": [
+          "plantvillage_12d446714b5bac68acf83bfe08283e3f2e014499c80e7cf2b75c20aae233ebdd",
+          "plantvillage_52a8729d2f0c9a0fb3deb623c4cd9035b4c068487b03b924ae526803b1891e60",
+          "plantvillage_73bbdca4bc93a73aafe43a831d68666ee1c9dab3000ec88790cab48b90fae191"
+        ],
+        "fusion_errors": [
+          "plantvillage_12d446714b5bac68acf83bfe08283e3f2e014499c80e7cf2b75c20aae233ebdd",
+          "plantvillage_52a8729d2f0c9a0fb3deb623c4cd9035b4c068487b03b924ae526803b1891e60",
+          "plantvillage_60e0b3a3e78bc1691fd935dac2c5184b1cef85a44012f1f683f5fe64889d8a9d",
+          "plantvillage_73bbdca4bc93a73aafe43a831d68666ee1c9dab3000ec88790cab48b90fae191",
+          "plantvillage_92a167f0ed0ec7f763e186ff9cd4b12cdeed7602605328fa1175be332876a4bd"
+        ]
+      },
+      "historical_B2_semantic_correct_on_fusion_errors": 2
+    },
+    "0": {
+      "comparison_counts": {
+        "both_correct": 1204,
+        "fixed": 10,
+        "both_wrong": 4,
+        "regressed": 1
+      },
+      "baseline_error_count": 14,
+      "fusion_error_count": 5,
+      "fusion_error_pairs": [
+        {
+          "true_class": "Early blight",
+          "predicted_class": "Late blight",
+          "count": 1
+        },
+        {
+          "true_class": "Early blight",
+          "predicted_class": "Septoria leaf spot",
+          "count": 1
+        },
+        {
+          "true_class": "Early blight",
+          "predicted_class": "Tomato mosaic virus",
+          "count": 1
+        },
+        {
+          "true_class": "Late blight",
+          "predicted_class": "Early blight",
+          "count": 1
+        },
+        {
+          "true_class": "Septoria leaf spot",
+          "predicted_class": "Bacterial spot",
+          "count": 1
+        }
+      ],
+      "fixed_baseline_error_pairs": [
+        {
+          "true_class": "Early blight",
+          "predicted_class": "Bacterial spot",
+          "count": 1
+        },
+        {
+          "true_class": "Early blight",
+          "predicted_class": "Late blight",
+          "count": 3
+        },
+        {
+          "true_class": "Late blight",
+          "predicted_class": "Early blight",
+          "count": 2
+        },
+        {
+          "true_class": "Late blight",
+          "predicted_class": "Septoria leaf spot",
+          "count": 1
+        },
+        {
+          "true_class": "Septoria leaf spot",
+          "predicted_class": "Early blight",
+          "count": 3
+        }
+      ],
+      "regression_pairs": [
+        {
+          "true_class": "Late blight",
+          "predicted_class": "Early blight",
+          "count": 1
+        }
+      ],
+      "source_ids": {
+        "fixed": [
+          "plantvillage_1279dc6419fe7afeb06407b8988ed5e8b6b52719a936b656e1f85e65d97c7d81",
+          "plantvillage_38258b2105399b63f524a4269b3bd2448428780f15cf40a4d7c2803e12da8d63",
+          "plantvillage_5e3d0b72b3228177c18fd1491ddefca26790db90690f46887596ae67ec49057e",
+          "plantvillage_60d8a54042a72ef60b2e530607a9271229fa1073aeb37977ef0f4e1413c54b77",
+          "plantvillage_7e944f67cf2421fb58e1a059fb3673cb9dad4b2e28dd1c296745f2043a27af2c",
+          "plantvillage_8c33008f4b6a69acb81aba71404f46ba6e9cb39e04734a185f5bc1135a6f7442",
+          "plantvillage_a0b91e8f92da14663ec3184ab502f635331840e85d92f1f21a0ae074a161ccee",
+          "plantvillage_ae99dfd54b3ae74ea1f4ae1831fe2dd025353f0e813369b7c7c8af632a367a98",
+          "plantvillage_d65afb9d5d9cd595eb49eaeadbd56b70c54a4f0a0da6528c27dc0acf0bee836d",
+          "plantvillage_f8ec7f116b303072ea35b11d7fe9ef0855a18fcc729c46e4d01701c4e5689ffb"
+        ],
+        "regressed": [
+          "plantvillage_92a167f0ed0ec7f763e186ff9cd4b12cdeed7602605328fa1175be332876a4bd"
+        ],
+        "both_wrong": [
+          "plantvillage_12d446714b5bac68acf83bfe08283e3f2e014499c80e7cf2b75c20aae233ebdd",
+          "plantvillage_52a8729d2f0c9a0fb3deb623c4cd9035b4c068487b03b924ae526803b1891e60",
+          "plantvillage_60e0b3a3e78bc1691fd935dac2c5184b1cef85a44012f1f683f5fe64889d8a9d",
+          "plantvillage_73bbdca4bc93a73aafe43a831d68666ee1c9dab3000ec88790cab48b90fae191"
+        ],
+        "fusion_errors": [
+          "plantvillage_12d446714b5bac68acf83bfe08283e3f2e014499c80e7cf2b75c20aae233ebdd",
+          "plantvillage_52a8729d2f0c9a0fb3deb623c4cd9035b4c068487b03b924ae526803b1891e60",
+          "plantvillage_60e0b3a3e78bc1691fd935dac2c5184b1cef85a44012f1f683f5fe64889d8a9d",
+          "plantvillage_73bbdca4bc93a73aafe43a831d68666ee1c9dab3000ec88790cab48b90fae191",
+          "plantvillage_92a167f0ed0ec7f763e186ff9cd4b12cdeed7602605328fa1175be332876a4bd"
+        ]
+      },
+      "historical_B2_semantic_correct_on_fusion_errors": 2
+    },
+    "1": {
+      "comparison_counts": {
+        "both_correct": 1203,
+        "fixed": 10,
+        "both_wrong": 3,
+        "regressed": 3
+      },
+      "baseline_error_count": 13,
+      "fusion_error_count": 6,
+      "fusion_error_pairs": [
+        {
+          "true_class": "Early blight",
+          "predicted_class": "Late blight",
+          "count": 1
+        },
+        {
+          "true_class": "Early blight",
+          "predicted_class": "Septoria leaf spot",
+          "count": 1
+        },
+        {
+          "true_class": "Early blight",
+          "predicted_class": "Tomato mosaic virus",
+          "count": 1
+        },
+        {
+          "true_class": "Late blight",
+          "predicted_class": "Bacterial spot",
+          "count": 1
+        },
+        {
+          "true_class": "Late blight",
+          "predicted_class": "Early blight",
+          "count": 1
+        },
+        {
+          "true_class": "Septoria leaf spot",
+          "predicted_class": "Bacterial spot",
+          "count": 1
+        }
+      ],
+      "fixed_baseline_error_pairs": [
+        {
+          "true_class": "Early blight",
+          "predicted_class": "Bacterial spot",
+          "count": 1
+        },
+        {
+          "true_class": "Early blight",
+          "predicted_class": "Late blight",
+          "count": 3
+        },
+        {
+          "true_class": "Late blight",
+          "predicted_class": "Early blight",
+          "count": 1
+        },
+        {
+          "true_class": "Late blight",
+          "predicted_class": "Septoria leaf spot",
+          "count": 1
+        },
+        {
+          "true_class": "Septoria leaf spot",
+          "predicted_class": "Early blight",
+          "count": 3
+        },
+        {
+          "true_class": "Septoria leaf spot",
+          "predicted_class": "Tomato mosaic virus",
+          "count": 1
+        }
+      ],
+      "regression_pairs": [
+        {
+          "true_class": "Early blight",
+          "predicted_class": "Late blight",
+          "count": 1
+        },
+        {
+          "true_class": "Late blight",
+          "predicted_class": "Bacterial spot",
+          "count": 1
+        },
+        {
+          "true_class": "Late blight",
+          "predicted_class": "Early blight",
+          "count": 1
+        }
+      ],
+      "source_ids": {
+        "fixed": [
+          "plantvillage_00a8e3a04be37652d60de9949593398455d7605f24645ff371c327cd0392d6c2",
+          "plantvillage_1279dc6419fe7afeb06407b8988ed5e8b6b52719a936b656e1f85e65d97c7d81",
+          "plantvillage_60d8a54042a72ef60b2e530607a9271229fa1073aeb37977ef0f4e1413c54b77",
+          "plantvillage_8c33008f4b6a69acb81aba71404f46ba6e9cb39e04734a185f5bc1135a6f7442",
+          "plantvillage_9609c7c9d439052ec9a12bac3493785b04ac31cecddbc94e9357c16499f0e812",
+          "plantvillage_a0b91e8f92da14663ec3184ab502f635331840e85d92f1f21a0ae074a161ccee",
+          "plantvillage_ae99dfd54b3ae74ea1f4ae1831fe2dd025353f0e813369b7c7c8af632a367a98",
+          "plantvillage_d65afb9d5d9cd595eb49eaeadbd56b70c54a4f0a0da6528c27dc0acf0bee836d",
+          "plantvillage_f167368003814e51c6cdbb4fdbb3b1dc3ae1e6befecef4485d3af671eb2fc34b",
+          "plantvillage_f8ec7f116b303072ea35b11d7fe9ef0855a18fcc729c46e4d01701c4e5689ffb"
+        ],
+        "regressed": [
+          "plantvillage_60e0b3a3e78bc1691fd935dac2c5184b1cef85a44012f1f683f5fe64889d8a9d",
+          "plantvillage_7e944f67cf2421fb58e1a059fb3673cb9dad4b2e28dd1c296745f2043a27af2c",
+          "plantvillage_92a167f0ed0ec7f763e186ff9cd4b12cdeed7602605328fa1175be332876a4bd"
+        ],
+        "both_wrong": [
+          "plantvillage_12d446714b5bac68acf83bfe08283e3f2e014499c80e7cf2b75c20aae233ebdd",
+          "plantvillage_52a8729d2f0c9a0fb3deb623c4cd9035b4c068487b03b924ae526803b1891e60",
+          "plantvillage_73bbdca4bc93a73aafe43a831d68666ee1c9dab3000ec88790cab48b90fae191"
+        ],
+        "fusion_errors": [
+          "plantvillage_12d446714b5bac68acf83bfe08283e3f2e014499c80e7cf2b75c20aae233ebdd",
+          "plantvillage_52a8729d2f0c9a0fb3deb623c4cd9035b4c068487b03b924ae526803b1891e60",
+          "plantvillage_60e0b3a3e78bc1691fd935dac2c5184b1cef85a44012f1f683f5fe64889d8a9d",
+          "plantvillage_73bbdca4bc93a73aafe43a831d68666ee1c9dab3000ec88790cab48b90fae191",
+          "plantvillage_7e944f67cf2421fb58e1a059fb3673cb9dad4b2e28dd1c296745f2043a27af2c",
+          "plantvillage_92a167f0ed0ec7f763e186ff9cd4b12cdeed7602605328fa1175be332876a4bd"
+        ]
+      },
+      "historical_B2_semantic_correct_on_fusion_errors": 3
+    }
+  },
+  "unique_fusion_error_images": 6,
+  "fusion_error_images_all_three_seeds": 5,
+  "fusion_error_images_one_seed_only": 1,
+  "fusion_error_images": [
+    {
+      "source_image_id": "plantvillage_12d446714b5bac68acf83bfe08283e3f2e014499c80e7cf2b75c20aae233ebdd",
+      "image_path": "data/processed/tomato_plantvillage/tomato_leaf_early_blight/f4d4fe0b-d711-4a2c-b331-213787eda9b0___RS_Erly.B 6665.JPG",
+      "true_class": "Early blight",
+      "fusion_predictions": {
+        "42": "Septoria leaf spot",
+        "0": "Septoria leaf spot",
+        "1": "Septoria leaf spot"
+      },
+      "baseline_predictions": {
+        "42": "Septoria leaf spot",
+        "0": "Septoria leaf spot",
+        "1": "Septoria leaf spot"
+      }
+    },
+    {
+      "source_image_id": "plantvillage_52a8729d2f0c9a0fb3deb623c4cd9035b4c068487b03b924ae526803b1891e60",
+      "image_path": "data/processed/tomato_plantvillage/tomato_septoria_leaf_spot/80737668-73b1-4dfc-a7ad-76f996ba72b7___Matt.S_CG 5996.JPG",
+      "true_class": "Septoria leaf spot",
+      "fusion_predictions": {
+        "42": "Bacterial spot",
+        "0": "Bacterial spot",
+        "1": "Bacterial spot"
+      },
+      "baseline_predictions": {
+        "42": "Bacterial spot",
+        "0": "Bacterial spot",
+        "1": "Bacterial spot"
+      }
+    },
+    {
+      "source_image_id": "plantvillage_60e0b3a3e78bc1691fd935dac2c5184b1cef85a44012f1f683f5fe64889d8a9d",
+      "image_path": "data/processed/tomato_plantvillage/tomato_leaf_early_blight/3d8e1f90-be34-4da7-b124-a98eddb346d1___RS_Erly.B 7414.JPG",
+      "true_class": "Early blight",
+      "fusion_predictions": {
+        "42": "Late blight",
+        "0": "Late blight",
+        "1": "Late blight"
+      },
+      "baseline_predictions": {
+        "42": "Early blight",
+        "0": "Late blight",
+        "1": "Early blight"
+      }
+    },
+    {
+      "source_image_id": "plantvillage_73bbdca4bc93a73aafe43a831d68666ee1c9dab3000ec88790cab48b90fae191",
+      "image_path": "data/processed/tomato_plantvillage/tomato_leaf_early_blight/cd76ee4d-d516-4189-b40b-12959dc02f91___RS_Erly.B 7798.JPG",
+      "true_class": "Early blight",
+      "fusion_predictions": {
+        "42": "Tomato mosaic virus",
+        "0": "Tomato mosaic virus",
+        "1": "Tomato mosaic virus"
+      },
+      "baseline_predictions": {
+        "42": "Tomato mosaic virus",
+        "0": "Tomato mosaic virus",
+        "1": "Tomato mosaic virus"
+      }
+    },
+    {
+      "source_image_id": "plantvillage_92a167f0ed0ec7f763e186ff9cd4b12cdeed7602605328fa1175be332876a4bd",
+      "image_path": "data/processed/tomato_plantvillage/tomato_leaf_late_blight/df7775b2-73f3-4708-86d5-a56e2bbb3337___RS_Late.B 5378.JPG",
+      "true_class": "Late blight",
+      "fusion_predictions": {
+        "42": "Early blight",
+        "0": "Early blight",
+        "1": "Early blight"
+      },
+      "baseline_predictions": {
+        "42": "Late blight",
+        "0": "Late blight",
+        "1": "Late blight"
+      }
+    },
+    {
+      "source_image_id": "plantvillage_7e944f67cf2421fb58e1a059fb3673cb9dad4b2e28dd1c296745f2043a27af2c",
+      "image_path": "data/processed/tomato_plantvillage/tomato_leaf_late_blight/03a15d38-e1b5-4586-b763-2bad2d268290___RS_Late.B 5207.JPG",
+      "true_class": "Late blight",
+      "fusion_predictions": {
+        "1": "Bacterial spot"
+      },
+      "baseline_predictions": {
+        "1": "Late blight"
+      }
+    }
+  ],
+  "image_inspection": {
+    "method": "Direct visual review of four selected PV validation error images, non-blinded and descriptive; no masks, perturbations or inference of causes.",
+    "source_id_prefixes": [
+      "12d44671",
+      "52a8729d",
+      "73bbdca4",
+      "92a167f0"
+    ]
+  },
+  "historical_spatial_background_status": "DINOv2-B attention experiments completed; kernel guidance deferred, RAW-vs-leaf and foreground/background reliance not found completed in reviewed records.",
+  "limitations": [
+    "PV validation is near ceiling and repeatedly inspected; six unique errors do not establish mechanisms or field robustness.",
+    "No matched capacity control; difference versus single backbone cannot be attributed to complementarity.",
+    "Historical PlantDoc outcomes are contextual only and were not used for this decision."
+  ],
+  "next_task": "PV-only visual\u2013semantic disagreement and information-gap audit using frozen predictions and descriptions; evaluate whether the already-frozen V3 pilot is justified without modifying the prompt.",
+  "no_new_training": true,
+  "plantdoc_used_for_decision": false,
+  "no_gpt_calls": true
+}

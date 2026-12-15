@@ -1,0 +1,150 @@
+{
+  "selection_rule": "Mean validation macro-F1 primary; if top fusion exceeds best single by less than 0.001, select best single as a predeclared trivial-gain complexity preference; otherwise select top mean. Exact mean ties use lower sample SD, then higher worst-class mean F1, then lexicographic candidate ID. Report class-level tradeoffs.",
+  "selected_candidate": "dinov2_l_dinov3_l_clip_l",
+  "mean_validation_macro_f1": {
+    "dinov2_b": 0.9878721497017847,
+    "dinov2_l": 0.9918327439801671,
+    "dinov3_l": 0.9918945395081521,
+    "clip_l": 0.9882133712149324,
+    "dinov2_l_clip_l": 0.9917575554026918,
+    "dinov2_l_dinov3_l_clip_l": 0.9946183832507249
+  },
+  "capacity_controls": [],
+  "config_sha256": "e08bd734fa4ab61632ec31935d2d25890afec8cdcd6091621dece717a3ae5514",
+  "feature_sha256": {
+    "dinov2_b": "5e6ae9e7e4e49586440a3fa42993ea257f78c4f2062d8157a34cdca7d761f8d4",
+    "dinov2_l": "bc11d9b6753bd705b3754581df235f36585b8aed083ed35bd14224f9e056e85f",
+    "dinov3_l": "9c9b17865ebd0f7ae92d770503e75b4c905a6331f02985abae5a2c1fa4bfe37e",
+    "clip_l": "dfa8ad8c9ec5187554a58d162efa89fe2b0eab29ddb6ce20d889482b39c98d9a"
+  },
+  "model_code_sha256": "900d259ec1f1602d04188bdf818eb19d570b2a565f467c041a2ae05a399ebc07",
+  "training_code_sha256": "9b78259a724c410b959f49d3eef740b249f18a82d3827fb79f1e06f8cacaf0c7",
+  "selected_checkpoints": [
+    {
+      "candidate": "dinov2_b",
+      "seed": 42,
+      "epoch": 20,
+      "path": "artifacts/pv_visual_foundation_benchmark_v2/checkpoints/dinov2_b_seed_42.pt",
+      "sha256": "3e933946d7aaecc660bf7f0edeebbf76ba8ebf9a17980f51f89efabf96c9b7d4"
+    },
+    {
+      "candidate": "dinov2_b",
+      "seed": 0,
+      "epoch": 31,
+      "path": "artifacts/pv_visual_foundation_benchmark_v2/checkpoints/dinov2_b_seed_0.pt",
+      "sha256": "ba9b5060456d13e6baa21e43bf55e5b86d84ebd6335bad5180b424d11d6c42aa"
+    },
+    {
+      "candidate": "dinov2_b",
+      "seed": 1,
+      "epoch": 15,
+      "path": "artifacts/pv_visual_foundation_benchmark_v2/checkpoints/dinov2_b_seed_1.pt",
+      "sha256": "c2bcac7021bb90a6e13e32e1ea02fb5abaa79a03ced54263510f089a80209463"
+    },
+    {
+      "candidate": "dinov2_l",
+      "seed": 42,
+      "epoch": 24,
+      "path": "artifacts/pv_visual_foundation_benchmark_v2/checkpoints/dinov2_l_seed_42.pt",
+      "sha256": "f81a0462751c8256b6b84380ecb6c241e832a596aa31636e8959ddbcb1a5f058"
+    },
+    {
+      "candidate": "dinov2_l",
+      "seed": 0,
+      "epoch": 20,
+      "path": "artifacts/pv_visual_foundation_benchmark_v2/checkpoints/dinov2_l_seed_0.pt",
+      "sha256": "e9a79b47a8c136ede8aa5860646b1c14344a17f77aeb24082efed80fd520277c"
+    },
+    {
+      "candidate": "dinov2_l",
+      "seed": 1,
+      "epoch": 34,
+      "path": "artifacts/pv_visual_foundation_benchmark_v2/checkpoints/dinov2_l_seed_1.pt",
+      "sha256": "d286755f9861472f1b123708994809d03643bd2ea8ba5e6f96ad67fc59c7e99e"
+    },
+    {
+      "candidate": "dinov3_l",
+      "seed": 42,
+      "epoch": 31,
+      "path": "artifacts/pv_visual_foundation_benchmark_v2/checkpoints/dinov3_l_seed_42.pt",
+      "sha256": "e0cf46cf73124658f3b6ca8f694ca2e91bc7c1006496974b7e25b3f16b9ed443"
+    },
+    {
+      "candidate": "dinov3_l",
+      "seed": 0,
+      "epoch": 15,
+      "path": "artifacts/pv_visual_foundation_benchmark_v2/checkpoints/dinov3_l_seed_0.pt",
+      "sha256": "dcaee68d39a1e40824f5b66964874318025e2905c013f045cd69f18b30b85967"
+    },
+    {
+      "candidate": "dinov3_l",
+      "seed": 1,
+      "epoch": 28,
+      "path": "artifacts/pv_visual_foundation_benchmark_v2/checkpoints/dinov3_l_seed_1.pt",
+      "sha256": "0fb3291fa8b9391e699632558a80bfac4db1242a988cc74344fac362709f848c"
+    },
+    {
+      "candidate": "clip_l",
+      "seed": 42,
+      "epoch": 25,
+      "path": "artifacts/pv_visual_foundation_benchmark_v2/checkpoints/clip_l_seed_42.pt",
+      "sha256": "fd4d440dcb6415d0522e69d4c5a1db622d6ac48709747d3ef3a1718fb2730f16"
+    },
+    {
+      "candidate": "clip_l",
+      "seed": 0,
+      "epoch": 19,
+      "path": "artifacts/pv_visual_foundation_benchmark_v2/checkpoints/clip_l_seed_0.pt",
+      "sha256": "02e2fc34dc5a4fab5cb467b89afe56a15b414e197526946cbf22408b9740c43f"
+    },
+    {
+      "candidate": "clip_l",
+      "seed": 1,
+      "epoch": 11,
+      "path": "artifacts/pv_visual_foundation_benchmark_v2/checkpoints/clip_l_seed_1.pt",
+      "sha256": "8632cee559a29e8d7f4e9d216b34d437d3113bec3bc9a940b22ee095189fdb33"
+    },
+    {
+      "candidate": "dinov2_l_clip_l",
+      "seed": 42,
+      "epoch": 8,
+      "path": "artifacts/pv_visual_foundation_benchmark_v2/checkpoints/dinov2_l_clip_l_seed_42.pt",
+      "sha256": "bfb77720c6a9ff4f60c53c2ca8c2881b4bb7a4b25188a1875eb0b616c93f898b"
+    },
+    {
+      "candidate": "dinov2_l_clip_l",
+      "seed": 0,
+      "epoch": 22,
+      "path": "artifacts/pv_visual_foundation_benchmark_v2/checkpoints/dinov2_l_clip_l_seed_0.pt",
+      "sha256": "738f4819739724e652e706059f900dabad7021acb517aac0782205a8179d5368"
+    },
+    {
+      "candidate": "dinov2_l_clip_l",
+      "seed": 1,
+      "epoch": 14,
+      "path": "artifacts/pv_visual_foundation_benchmark_v2/checkpoints/dinov2_l_clip_l_seed_1.pt",
+      "sha256": "731d14ae81bced21f0ef1239c282a83e823ab6183254ed38caa7f32fc79030d5"
+    },
+    {
+      "candidate": "dinov2_l_dinov3_l_clip_l",
+      "seed": 42,
+      "epoch": 16,
+      "path": "artifacts/pv_visual_foundation_benchmark_v2/checkpoints/dinov2_l_dinov3_l_clip_l_seed_42.pt",
+      "sha256": "734d02901bfe759fcdc7ef1856cbb571a919528ed60c96d744e19e75228c2840"
+    },
+    {
+      "candidate": "dinov2_l_dinov3_l_clip_l",
+      "seed": 0,
+      "epoch": 21,
+      "path": "artifacts/pv_visual_foundation_benchmark_v2/checkpoints/dinov2_l_dinov3_l_clip_l_seed_0.pt",
+      "sha256": "751cf837a15b1416dacf1ae5666c4df9835025b29f835f33bed8a60233bfde72"
+    },
+    {
+      "candidate": "dinov2_l_dinov3_l_clip_l",
+      "seed": 1,
+      "epoch": 26,
+      "path": "artifacts/pv_visual_foundation_benchmark_v2/checkpoints/dinov2_l_dinov3_l_clip_l_seed_1.pt",
+      "sha256": "fed62aa2611f594237defab159d80afb041513325ad214c8361d292677612f40"
+    }
+  ]
+}

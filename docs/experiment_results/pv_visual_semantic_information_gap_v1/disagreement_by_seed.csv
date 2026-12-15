@@ -1,0 +1,4 @@
+seed,n,visual_correct_semantic_correct,visual_correct_semantic_wrong,visual_wrong_semantic_correct,visual_wrong_semantic_wrong
+42,1219,806,408,2,3
+0,1219,802,412,2,3
+1,1219,796,417,3,3

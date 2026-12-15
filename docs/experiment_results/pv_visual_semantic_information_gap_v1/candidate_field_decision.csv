@@ -1,0 +1,7 @@
+field,status,rationale
+lesion_count,STILL JUSTIFIED,Recurring visual errors contain single vs multiple mentions; Septoria structured field adds numerous not preserved literally in summary; marker proxy 188/300.
+lesion_relative_size,STILL JUSTIFIED,Size descriptors appear on error cases; structured small-to-medium and additional smaller spots can be compressed in summary; marker proxy 116/300.
+symptom_distribution,WEAKLY JUSTIFIED,"Locations are present in all recurring cases and summary marker proxy 283/300; structured schema might standardize wording, but these errors do not prove a missing distribution signal."
+lesion_organization,WEAKLY JUSTIFIED,Structured field describes merging in the Septoria error but summary omits that literal descriptor; marker proxy 2/300 summary versus 33/300 other fields; not a validated information-loss measure.
+boundary_definition,WEAKLY JUSTIFIED,"Center/margin colors exist in several summaries, but distinctness/sharpness is not reliably explicit; marker proxy 12/300. It is not proven that sharpness was visible or useful."
+mottling_scale,CANNOT ASSESS BECAUSE VISUAL ERRORS ARE TOO FEW,"One Early-to-Mosaic summary states no visible mottling, but cannot assess scale from this absence; marker proxy 9/300 and no manual grounding."

@@ -1,0 +1,99 @@
+{
+  "status": "PASS",
+  "matched_validation_rows": 1219,
+  "unique_ids": 1219,
+  "missing_cohort_ids": 0,
+  "duplicate_cohort_ids": 0,
+  "missing_structured_records": 0,
+  "duplicate_structured_records": 0,
+  "summary_mismatches": 0,
+  "class_mismatches": 0,
+  "pilot_rows": 300,
+  "pilot_class_counts": {
+    "0": 50,
+    "1": 50,
+    "2": 50,
+    "3": 50,
+    "4": 50,
+    "5": 50
+  },
+  "pilot_summary_hash_mismatches": 0,
+  "seeds": {
+    "42": {
+      "missing_visual": 0,
+      "missing_semantic": 0,
+      "extra_visual": 0,
+      "extra_semantic": 0,
+      "duplicate_visual": 0,
+      "duplicate_semantic": 0,
+      "class_mismatch": 0,
+      "text_source_mismatch": 0,
+      "visual_order_equals_cohort": true,
+      "semantic_order_equals_cohort": true,
+      "visual_order_equals_semantic": true
+    },
+    "0": {
+      "missing_visual": 0,
+      "missing_semantic": 0,
+      "extra_visual": 0,
+      "extra_semantic": 0,
+      "duplicate_visual": 0,
+      "duplicate_semantic": 0,
+      "class_mismatch": 0,
+      "text_source_mismatch": 0,
+      "visual_order_equals_cohort": true,
+      "semantic_order_equals_cohort": true,
+      "visual_order_equals_semantic": true
+    },
+    "1": {
+      "missing_visual": 0,
+      "missing_semantic": 0,
+      "extra_visual": 0,
+      "extra_semantic": 0,
+      "duplicate_visual": 0,
+      "duplicate_semantic": 0,
+      "class_mismatch": 0,
+      "text_source_mismatch": 0,
+      "visual_order_equals_cohort": true,
+      "semantic_order_equals_cohort": true,
+      "visual_order_equals_semantic": true
+    }
+  },
+  "canonical_artifact_hashes": {
+    "visual": {
+      "path": "artifacts/pv_visual_foundation_benchmark_v2/features/dinov2_l_dinov3_l_clip_l_canonical.pt",
+      "sha256": "e678b87b2f28ad2623a6a26f87bd6318cb7f31cc98cd114daac2ba19def01428"
+    },
+    "gte": {
+      "path": "artifacts/pv_text_encoder_benchmark_v1/gte_embeddings.pt",
+      "sha256": "3213f3486b7ec5e8398d5517259f83e797a2e32fb7abf8fc783b3cb376fb6448"
+    },
+    "v2_prompt": {
+      "path": "data/pv_vlm_description_prompt_structured.txt",
+      "sha256": "4a5150a8b66d27b132a0be35816b9fcf15592531fb552538886312fbd770935c"
+    },
+    "v3_prompt": {
+      "path": "docs/experiment_results/pv_morphology_v3_pilot_v1/prompt.txt",
+      "sha256": "f42b34b78bbee134e22f7aca9ada79bc1c7794a915c1e736645e09c264341f84"
+    },
+    "pilot": {
+      "path": "docs/experiment_results/pv_morphology_v3_pilot_v1/cohort.csv",
+      "sha256": "90e5ef91df562f588ee308a4b41322de3b11abd847f8225100fec69e0c08ef5c"
+    },
+    "matched": {
+      "path": "docs/experiment_results/pv_v2_matched_semantic_dataset/matched_records.jsonl",
+      "sha256": "58e8da6bcf6cf73db1f7f1a05681d42dda24fd375787fa93764fd36a93c7f42d"
+    }
+  },
+  "source_input_sha256": {
+    "docs/experiment_results/pv_v2_full_semantic_coverage/attempts.jsonl": "a6c7fb293ddb521afc17df4612a9d8f5387fd54f3d17967ac895f2196ee2c368",
+    "docs/experiment_results/pv_visual_foundation_benchmark_v2/dinov2_l_dinov3_l_clip_l_seed_42_validation_predictions.csv": "59a7d122784873e9e01c5a3ab7e1391157da6c036c3c2cd6286c8fbca8ed0e67",
+    "docs/experiment_results/pv_shared_latent_teacher_v1/B2_seed_42_validation_predictions.csv": "65c75b082629dbb4e1bf4047b09fc507856f02345b172aded76c8f159bccd6c1",
+    "docs/experiment_results/pv_visual_foundation_benchmark_v2/dinov2_l_dinov3_l_clip_l_seed_0_validation_predictions.csv": "59a7d122784873e9e01c5a3ab7e1391157da6c036c3c2cd6286c8fbca8ed0e67",
+    "docs/experiment_results/pv_shared_latent_teacher_v1/B2_seed_0_validation_predictions.csv": "1cdd60f136d6d7ab3d732606b1a8273a7f16fb0f4b99b1b2fd003523e8c25ade",
+    "docs/experiment_results/pv_visual_foundation_benchmark_v2/dinov2_l_dinov3_l_clip_l_seed_1_validation_predictions.csv": "920c2d06fc1120f91dc05e2c9df987ae4f07460226a6b1128a0bcc021cab1d7e",
+    "docs/experiment_results/pv_shared_latent_teacher_v1/B2_seed_1_validation_predictions.csv": "a29542f4a18a9783979fad7779209440fae25f5f7e594278e7a7eea0cb3e6cc9"
+  },
+  "join_rule": "source_image_id; exact class and summary equality; no positional join",
+  "semantic_classifier": "existing B2 GTE shared-latent semantic-only classifier; independent frozen seeds 42/0/1; validation-selected; no retraining"
+}

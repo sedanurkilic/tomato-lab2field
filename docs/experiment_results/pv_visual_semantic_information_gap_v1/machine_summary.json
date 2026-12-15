@@ -1,0 +1,178 @@
+{
+  "decision": "S2",
+  "decision_rationale": "Existing V2 descriptions have plausible case-level cues and examples where structured details are omitted from overall_summary; the frozen PV-only pilot can test grounding and information quality. Very few visual errors prevent reliable complementarity estimates; S2 does not imply V3 helps field robustness.",
+  "matched_validation_rows": 1219,
+  "semantic_model": "Existing B2 shared-latent semantic-only GTE classifier, validation-selected seed-matched checkpoints; no retraining",
+  "seeds": [
+    {
+      "seed": "42",
+      "n": "1219",
+      "visual_correct_semantic_correct": "806",
+      "visual_correct_semantic_wrong": "408",
+      "visual_wrong_semantic_correct": "2",
+      "visual_wrong_semantic_wrong": "3"
+    },
+    {
+      "seed": "0",
+      "n": "1219",
+      "visual_correct_semantic_correct": "802",
+      "visual_correct_semantic_wrong": "412",
+      "visual_wrong_semantic_correct": "2",
+      "visual_wrong_semantic_wrong": "3"
+    },
+    {
+      "seed": "1",
+      "n": "1219",
+      "visual_correct_semantic_correct": "796",
+      "visual_correct_semantic_wrong": "417",
+      "visual_wrong_semantic_correct": "3",
+      "visual_wrong_semantic_wrong": "3"
+    }
+  ],
+  "pooled_repeated_image_seed_observations": {
+    "n": 3657,
+    "visual_correct_semantic_correct": 2404,
+    "visual_correct_semantic_wrong": 1237,
+    "visual_wrong_semantic_correct": 7,
+    "visual_wrong_semantic_wrong": 9
+  },
+  "unique_visual_error_images": 6,
+  "all_three_seeds_visual_error_images": 5,
+  "unique_visual_wrong_semantic_correct_images": 3,
+  "pilot_cohort_n": 300,
+  "pilot_class_counts": {
+    "0": 50,
+    "1": 50,
+    "2": 50,
+    "3": 50,
+    "4": 50,
+    "5": 50
+  },
+  "pilot_visual_error_images_in_cohort": 4,
+  "pilot_generation_status_as_last_recorded": "0 attempted; 0 generated; 300 pending. No generation in this audit.",
+  "coverage_method": "Unvalidated case-insensitive regex marker proxies; strings and code in scripts/audit_pv_visual_semantic_information_gap_v1.py. Counts include potentially negated, unrelated or ambiguous markers; no matches are not evidence of absence; no annotation of image grounding, unknown status, or actual information loss. Pilot enriched and nonrepresentative.",
+  "coverage_all": [
+    {
+      "field": "lesion_count",
+      "class": "ALL",
+      "n": "300",
+      "summary_marker_n": "188",
+      "summary_marker_rate": "0.626667",
+      "summary_no_marker_n": "112",
+      "structured_marker_n": "243",
+      "structured_marker_rate": "0.81",
+      "structured_marker_summary_no_marker_n": "57",
+      "ambiguity_negation_unknown": "not assessed; markers can be negated or unrelated",
+      "example_marker_wording": "scattered; multiple; numerous; single; one"
+    },
+    {
+      "field": "lesion_relative_size",
+      "class": "ALL",
+      "n": "300",
+      "summary_marker_n": "116",
+      "summary_marker_rate": "0.386667",
+      "summary_no_marker_n": "184",
+      "structured_marker_n": "208",
+      "structured_marker_rate": "0.693333",
+      "structured_marker_summary_no_marker_n": "95",
+      "ambiguity_negation_unknown": "not assessed; markers can be negated or unrelated",
+      "example_marker_wording": "small; large; varying size"
+    },
+    {
+      "field": "symptom_distribution",
+      "class": "ALL",
+      "n": "300",
+      "summary_marker_n": "283",
+      "summary_marker_rate": "0.943333",
+      "summary_no_marker_n": "17",
+      "structured_marker_n": "299",
+      "structured_marker_rate": "0.996667",
+      "structured_marker_summary_no_marker_n": "16",
+      "ambiguity_negation_unknown": "not assessed; markers can be negated or unrelated",
+      "example_marker_wording": "scattered; margins; mainly; primarily; distributed"
+    },
+    {
+      "field": "lesion_organization",
+      "class": "ALL",
+      "n": "300",
+      "summary_marker_n": "2",
+      "summary_marker_rate": "0.006667",
+      "summary_no_marker_n": "298",
+      "structured_marker_n": "33",
+      "structured_marker_rate": "0.11",
+      "structured_marker_summary_no_marker_n": "31",
+      "ambiguity_negation_unknown": "not assessed; markers can be negated or unrelated",
+      "example_marker_wording": "clustered; clustering"
+    },
+    {
+      "field": "boundary_definition",
+      "class": "ALL",
+      "n": "300",
+      "summary_marker_n": "12",
+      "summary_marker_rate": "0.04",
+      "summary_no_marker_n": "288",
+      "structured_marker_n": "42",
+      "structured_marker_rate": "0.14",
+      "structured_marker_summary_no_marker_n": "33",
+      "ambiguity_negation_unknown": "not assessed; markers can be negated or unrelated",
+      "example_marker_wording": "diffuse; distinct borders; well-defined; distinct margins"
+    },
+    {
+      "field": "mottling_scale",
+      "class": "ALL",
+      "n": "300",
+      "summary_marker_n": "9",
+      "summary_marker_rate": "0.03",
+      "summary_no_marker_n": "291",
+      "structured_marker_n": "5",
+      "structured_marker_rate": "0.016667",
+      "structured_marker_summary_no_marker_n": "5",
+      "ambiguity_negation_unknown": "not assessed; markers can be negated or unrelated",
+      "example_marker_wording": "mottled yellow-green discoloration with scattered small; mottling and numerous small; mottled lighter green areas and numerous small; mottled yellow-green discoloration with numerous small; mottled color pattern with scattered small"
+    }
+  ],
+  "candidate_fields": [
+    {
+      "field": "lesion_count",
+      "status": "STILL JUSTIFIED",
+      "rationale": "Recurring visual errors contain single vs multiple mentions; Septoria structured field adds numerous not preserved literally in summary; marker proxy 188/300."
+    },
+    {
+      "field": "lesion_relative_size",
+      "status": "STILL JUSTIFIED",
+      "rationale": "Size descriptors appear on error cases; structured small-to-medium and additional smaller spots can be compressed in summary; marker proxy 116/300."
+    },
+    {
+      "field": "symptom_distribution",
+      "status": "WEAKLY JUSTIFIED",
+      "rationale": "Locations are present in all recurring cases and summary marker proxy 283/300; structured schema might standardize wording, but these errors do not prove a missing distribution signal."
+    },
+    {
+      "field": "lesion_organization",
+      "status": "WEAKLY JUSTIFIED",
+      "rationale": "Structured field describes merging in the Septoria error but summary omits that literal descriptor; marker proxy 2/300 summary versus 33/300 other fields; not a validated information-loss measure."
+    },
+    {
+      "field": "boundary_definition",
+      "status": "WEAKLY JUSTIFIED",
+      "rationale": "Center/margin colors exist in several summaries, but distinctness/sharpness is not reliably explicit; marker proxy 12/300. It is not proven that sharpness was visible or useful."
+    },
+    {
+      "field": "mottling_scale",
+      "status": "CANNOT ASSESS BECAUSE VISUAL ERRORS ARE TOO FEW",
+      "rationale": "One Early-to-Mosaic summary states no visible mottling, but cannot assess scale from this absence; marker proxy 9/300 and no manual grounding."
+    }
+  ],
+  "next_step": "Subject to separate authorization, run the unchanged frozen 300-image PV-only V3 pilot; complete the independent blinded grounding audit before any comparison, then apply frozen protocol. Do not use PlantDoc for tuning.",
+  "limitations": [
+    "Near-ceiling validation and only six unique visual errors; paired seeds reuse images.",
+    "Existing B2 is a separately trained V2 semantic classifier; it is not a causal test that semantics corrected vision.",
+    "Pilot was selected using historical A2/B2 seed 42 and is enriched; it contains four of six new visual-error images.",
+    "Coverage is lexical and not human-validated, ground-truth visibility or predictive utility.",
+    "Frozen prompt does not guarantee fields are visible, correct, or useful."
+  ],
+  "no_training": true,
+  "no_GPT_calls": true,
+  "no_plantdoc_for_selection": true,
+  "no_distillation": true
+}

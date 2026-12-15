@@ -1,0 +1,25 @@
+{
+  "candidate": "dinov2_l_dinov3_l_clip_l",
+  "components": [
+    "dinov2_l",
+    "dinov3_l",
+    "clip_l"
+  ],
+  "shape": [
+    8096,
+    2816
+  ],
+  "dtype": "torch.float32",
+  "normalization": "independently row-wise L2-normalize each backbone then concatenate, no additional normalization",
+  "cohort_sha256": "58e8da6bcf6cf73db1f7f1a05681d42dda24fd375787fa93764fd36a93c7f42d",
+  "component_sha256": {
+    "dinov2_l": "bc11d9b6753bd705b3754581df235f36585b8aed083ed35bd14224f9e056e85f",
+    "dinov3_l": "9c9b17865ebd0f7ae92d770503e75b4c905a6331f02985abae5a2c1fa4bfe37e",
+    "clip_l": "dfa8ad8c9ec5187554a58d162efa89fe2b0eab29ddb6ce20d889482b39c98d9a"
+  },
+  "selection_lock_sha256": "acfdffb5c424d643b8c39f225cb95506d3b759c5fe42d8672821d8567e502915",
+  "config_sha256": "e08bd734fa4ab61632ec31935d2d25890afec8cdcd6091621dece717a3ae5514",
+  "artifact": "artifacts/pv_visual_foundation_benchmark_v2/features/dinov2_l_dinov3_l_clip_l_canonical.pt",
+  "artifact_sha256": "e678b87b2f28ad2623a6a26f87bd6318cb7f31cc98cd114daac2ba19def01428",
+  "source_id_count": 8096
+}
